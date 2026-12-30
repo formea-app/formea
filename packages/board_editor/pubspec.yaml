@@ -1,0 +1,16 @@
+name: board_editor
+description: "Pure-Dart editor logic: controller, selection, tools, snapping, commands."
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  board_core: any
+  board_shapes: any
+
+dev_dependencies:
+  lints: any
+  test: any

@@ -1,0 +1,23 @@
+name: boards_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+workspace:
+  - packages/board_core
+  - packages/board_shapes
+  - packages/board_editor
+  - packages/board_io
+  - packages/board_view
+  - packages/board_ui
+  - packages/board_packs
+  - packages/board_sync
+  - packages/board_ai
+  - app
+  - tools/stencil_pack
+  - tools/board_mcp
+
+dev_dependencies:
+  lints: any
+  test: any

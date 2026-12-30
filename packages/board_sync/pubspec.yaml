@@ -1,0 +1,15 @@
+name: board_sync
+description: "Pure-Dart sync engine: keeps a document replica in step with a server that orders final transactions."
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  board_core:
+
+dev_dependencies:
+  lints: any
+  test: any

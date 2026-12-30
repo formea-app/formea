@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "拍攝照片並加入你的頁面。";
+"NSMicrophoneUsageDescription" = "錄製聲音，和你的筆記本頁面一起儲存。";
+"NSPhotoLibraryUsageDescription" = "選擇圖片並加入你的頁面。";
+"NSPhotoLibraryAddUsageDescription" = "將你從 Formea 匯出的圖片和影片儲存到照片中。";

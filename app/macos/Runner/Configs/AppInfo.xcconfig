@@ -1,0 +1,5 @@
+PRODUCT_NAME = Formea
+
+PRODUCT_BUNDLE_IDENTIFIER = com.filetech.formea
+
+PRODUCT_COPYRIGHT = Copyright © 2026 CuentaTe. AGPL-3.0-or-later.

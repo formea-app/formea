@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "forms": {
+        "text/html": {"text": "<html><body><!--StartFragment--><p>Boards are <b>fast</b> and <i>free</i>.</p><!--EndFragment--></body></html>"},
+        "text/plain": {"text": "Boards are fast and free."}
+      }
+    }
+  ]
+}

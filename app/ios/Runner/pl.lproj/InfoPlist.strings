@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Zrób zdjęcie, aby dodać je do strony.";
+"NSMicrophoneUsageDescription" = "Nagrywaj dźwięk, który zostanie przy stronie zeszytu.";
+"NSPhotoLibraryUsageDescription" = "Wybierz obrazy, które chcesz dodać do strony.";
+"NSPhotoLibraryAddUsageDescription" = "Zapisuje w Twoich zdjęciach obrazy i filmy eksportowane z Formea.";

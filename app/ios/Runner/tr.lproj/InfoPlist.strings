@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Sayfanıza eklemek üzere fotoğraf çekmek için.";
+"NSMicrophoneUsageDescription" = "Defter sayfanızla birlikte saklanacak ses kaydı yapmak için.";
+"NSPhotoLibraryUsageDescription" = "Sayfanıza eklenecek resimleri seçmek için.";
+"NSPhotoLibraryAddUsageDescription" = "Formea’dan dışa aktardığınız resim ve videoları fotoğraflarınıza kaydetmek için.";

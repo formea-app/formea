@@ -1,0 +1,36 @@
+{
+  "name": "formea",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  },
+  "backend": {
+    "auth": {
+      "appName": "Formea",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 10,
+        "maxPasswordLength": 128
+      },
+      "account": {
+        "accountLinking": { "enabled": false }
+      },
+      "socialProviders": {
+        "google": {
+          "clientId": "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+          "clientSecret": "${env:GOOGLE_CLIENT_SECRET}"
+        },
+        "apple": {
+          "clientId": "com.filetech.formea.signin",
+          "clientSecret": "${env:APPLE_CLIENT_SECRET}",
+          "appBundleIdentifier": "com.filetech.formea"
+        }
+      }
+    }
+  },
+  "env": {
+    "preview": {},
+    "production": {}
+  }
+}

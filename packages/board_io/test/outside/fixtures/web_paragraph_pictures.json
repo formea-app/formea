@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "forms": {
+        "text/html": {"text": "<!--StartFragment--><p>Two diagrams:</p><img src=\"https://example.org/a.png\" width=\"320\" height=\"200\"><img src=\"https://example.org/b.png\" width=\"320\" height=\"200\"><!--EndFragment-->"},
+        "text/plain": {"text": "Two diagrams:\n"}
+      }
+    }
+  ]
+}

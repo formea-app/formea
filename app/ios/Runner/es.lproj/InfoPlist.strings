@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Toma una foto para añadirla a tu página.";
+"NSMicrophoneUsageDescription" = "Graba audio para guardarlo con tu página del cuaderno.";
+"NSPhotoLibraryUsageDescription" = "Elige imágenes para añadirlas a tu página.";
+"NSPhotoLibraryAddUsageDescription" = "Guarda en tus fotos las imágenes y los videos que exportas desde Formea.";

@@ -1,0 +1,20 @@
+Kubernetes icons (stencil pack "k8s")
+
+This pack contains the Kubernetes Icons Set, Copyright The Kubernetes
+Authors, from the official repository
+https://github.com/kubernetes/community (folder icons/), commit
+a620d469b204a55912856084eae1f92a299b4852 of 2026-11-18.
+
+The Kubernetes Icons Set is licensed under a choice of either Apache-2.0 or
+CC-BY-4.0. This pack is distributed under the Apache License, Version 2.0;
+the full text is in k8s.LICENSE.
+
+Modifications: the SVG files were converted to vector paths in this pack's
+own format (k8s.boardpack). The drawings are otherwise unchanged; text drawn
+inside the labeled control-plane icons, dashed outlines and some stroke
+joins could not be represented and are left out or drawn solid.
+
+Kubernetes is a registered trademark of The Linux Foundation. The Kubernetes
+logo is not part of this pack. Use of the marks is subject to The Linux
+Foundation's Trademark Usage Guidelines at
+https://www.linuxfoundation.org/trademark-usage/.

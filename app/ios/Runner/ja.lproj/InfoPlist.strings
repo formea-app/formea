@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "撮影した写真をページに追加するために使用します。";
+"NSMicrophoneUsageDescription" = "ノートのページと一緒に残す音声を録音するために使用します。";
+"NSPhotoLibraryUsageDescription" = "選んだ画像をページに追加するために使用します。";
+"NSPhotoLibraryAddUsageDescription" = "Formeaから書き出した画像やビデオを写真に保存するために使用します。";

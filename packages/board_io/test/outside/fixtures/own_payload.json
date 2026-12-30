@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "forms": {
+        "application/x-board-clipboard+json": {"text": "{\"boardClipboard\":1,\"nodes\":[{\"id\":\"a1\",\"kind\":\"shape\",\"parent\":\"L1\",\"order\":\"a0\",\"x\":200,\"y\":100,\"w\":120,\"h\":60,\"text\":\"Client\"},{\"id\":\"b2\",\"kind\":\"shape\",\"parent\":\"L1\",\"order\":\"a1\",\"x\":400,\"y\":160,\"w\":120,\"h\":60,\"text\":\"Server\"},{\"id\":\"c3\",\"kind\":\"connector\",\"parent\":\"L1\",\"order\":\"a2\",\"from\":{\"node\":\"a1\",\"anchor\":\"auto\",\"x\":320,\"y\":130},\"to\":{\"node\":\"b2\",\"anchor\":\"auto\",\"x\":400,\"y\":190}}],\"assets\":[]}"},
+        "text/html": {"text": "<div><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAACCAYAAACddGYaAAAAEUlEQVR4nGP4z8DwH4YZkDkAm34L9XKwuTwAAAAASUVORK5CYII=\"></div>"},
+        "image/png": {"png": [656, 304, 144]},
+        "text/plain": {"text": "Client\nServer"}
+      }
+    }
+  ]
+}

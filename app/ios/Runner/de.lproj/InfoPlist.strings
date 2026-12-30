@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Nimm ein Foto auf, um es auf deiner Seite einzufügen.";
+"NSMicrophoneUsageDescription" = "Nimm Ton auf, der bei der Seite deines Notizbuchs bleibt.";
+"NSPhotoLibraryUsageDescription" = "Wähle Bilder aus, um sie auf deiner Seite einzufügen.";
+"NSPhotoLibraryAddUsageDescription" = "Speichert die Bilder und Videos, die du aus Formea exportierst, in deinen Fotos.";

@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "forms": {
+        "text/html": {"text": "<meta charset='utf-8'><img src=\"https://images.example.org/cat.png\" alt=\"A cat\"/>"},
+        "image/png": {"base64": "iVBORw0KGgoAAAANSUhEUgAAAAMAAAACCAYAAACddGYaAAAAEUlEQVR4nGP4z8DwH4YZkDkAm34L9XKwuTwAAAAASUVORK5CYII="}
+      }
+    }
+  ]
+}

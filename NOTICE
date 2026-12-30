@@ -1,0 +1,52 @@
+# Third-party notices
+
+Formea includes the following third-party material. Packages installed by
+`pub` and `npm` carry their own licences.
+
+## Fonts
+
+- Inter, Caveat and JetBrains Mono: SIL Open Font License 1.1. Texts in
+  `packages/board_view/assets/fonts/LICENSES`.
+- Roboto (Apache License 2.0) and the Noto families (SIL Open Font License
+  1.1): details in `app/web/fallback-fonts/README.txt`.
+
+## Kubernetes icons
+
+Copyright The Kubernetes Authors, Apache License 2.0. Details in
+`packages/board_packs/assets/packs/k8s.NOTICE` and `k8s.LICENSE`.
+
+## Hershey fonts
+
+`app/test/support/hershey_script.dart` contains test data only.
+
+- The Hershey Fonts were originally created by Dr. A. V. Hershey while working
+  at the U. S. National Bureau of Standards.
+- The format of the Font data in this distribution was originally created by
+  James Hurt, Cognition, Inc., 900 Technology Park Drive, Billerica, MA 01821
+  (mit-eddie!ci-dandelion!hurt).
+
+## irondash engine context
+
+`app/android/app/src/main/cpp/engine_context.c` provides the interface of
+`irondash_engine_context` (https://github.com/irondash/irondash).
+
+Copyright (c) 2022 Matej Knopp and the contributors
+
+MIT LICENSE
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

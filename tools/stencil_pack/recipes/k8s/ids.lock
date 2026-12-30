@@ -1,0 +1,255 @@
+{
+  "format": "boardpack-ids",
+  "version": 1,
+  "pack": "k8s",
+  "entries": [
+    {
+      "key": "icons/svg/control_plane_components/labeled/api.svg",
+      "id": "k8s.apiServer",
+      "name": "API server",
+      "art": "3d770223d1480e80"
+    },
+    {
+      "key": "icons/svg/control_plane_components/labeled/c-c-m.svg",
+      "id": "k8s.cloudControllerManager",
+      "name": "Cloud controller manager",
+      "art": "3d770223d1480e80"
+    },
+    {
+      "key": "icons/svg/control_plane_components/labeled/c-m.svg",
+      "id": "k8s.controllerManager",
+      "name": "Controller manager",
+      "art": "3d770223d1480e80"
+    },
+    {
+      "key": "icons/svg/control_plane_components/labeled/k-proxy.svg",
+      "id": "k8s.kubeProxy",
+      "name": "kube-proxy",
+      "art": "a7291e9ea08248ec"
+    },
+    {
+      "key": "icons/svg/control_plane_components/labeled/kubelet.svg",
+      "id": "k8s.kubelet",
+      "name": "kubelet",
+      "art": "a7291e9ea08248ec"
+    },
+    {
+      "key": "icons/svg/control_plane_components/labeled/sched.svg",
+      "id": "k8s.scheduler",
+      "name": "Scheduler",
+      "art": "3d770223d1480e80"
+    },
+    {
+      "key": "icons/svg/infrastructure_components/unlabeled/ca.svg",
+      "id": "k8s.certificateAuthority",
+      "name": "Certificate authority",
+      "art": "a292f9b78f2b2744"
+    },
+    {
+      "key": "icons/svg/infrastructure_components/unlabeled/control-plane.svg",
+      "id": "k8s.controlPlane",
+      "name": "Control plane",
+      "art": "112ee8ae45137839"
+    },
+    {
+      "key": "icons/svg/infrastructure_components/unlabeled/etcd.svg",
+      "id": "k8s.etcd",
+      "name": "etcd",
+      "art": "149689e4edd0623a"
+    },
+    {
+      "key": "icons/svg/infrastructure_components/unlabeled/node.svg",
+      "id": "k8s.node",
+      "name": "Node",
+      "art": "98b549b1a7f57753"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/c-role.svg",
+      "id": "k8s.clusterRole",
+      "name": "ClusterRole",
+      "art": "a571d0d80cd6b4c1"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/cm.svg",
+      "id": "k8s.configMap",
+      "name": "ConfigMap",
+      "art": "5eaad72df1c63cd0"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/crb.svg",
+      "id": "k8s.clusterRoleBinding",
+      "name": "ClusterRoleBinding",
+      "art": "e4161ddf3db1aea8"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/crd.svg",
+      "id": "k8s.customResourceDefinition",
+      "name": "CustomResourceDefinition",
+      "art": "6a35369a2dbde02b"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/cronjob.svg",
+      "id": "k8s.cronJob",
+      "name": "CronJob",
+      "art": "c479b42e50d7449f"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/deploy.svg",
+      "id": "k8s.deployment",
+      "name": "Deployment",
+      "art": "19db059d875b01bb"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/ds.svg",
+      "id": "k8s.daemonSet",
+      "name": "DaemonSet",
+      "art": "4f80865ddd9691b4"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/ep.svg",
+      "id": "k8s.endpoints",
+      "name": "Endpoints",
+      "art": "f16ab7584cf68390"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/group.svg",
+      "id": "k8s.group",
+      "name": "Group",
+      "art": "adf8ec83a311265d"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/hpa.svg",
+      "id": "k8s.horizontalPodAutoscaler",
+      "name": "HorizontalPodAutoscaler",
+      "art": "cc5283eb2d127196"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/ing.svg",
+      "id": "k8s.ingress",
+      "name": "Ingress",
+      "art": "06bc1613f5988f4a"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/job.svg",
+      "id": "k8s.job",
+      "name": "Job",
+      "art": "866b9ef8251f03fa"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/limits.svg",
+      "id": "k8s.limitRange",
+      "name": "LimitRange",
+      "art": "7dc68979c1ac881a"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/netpol.svg",
+      "id": "k8s.networkPolicy",
+      "name": "NetworkPolicy",
+      "art": "5fb66bc1ce92a4cc"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/ns.svg",
+      "id": "k8s.namespace",
+      "name": "Namespace",
+      "art": "e626b6a9cf19efb6"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/pod.svg",
+      "id": "k8s.pod",
+      "name": "Pod",
+      "art": "883d436924859a0e"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/psp.svg",
+      "id": "k8s.podSecurityPolicy",
+      "name": "PodSecurityPolicy",
+      "art": "14e3b334dea13958"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/pv.svg",
+      "id": "k8s.persistentVolume",
+      "name": "PersistentVolume",
+      "art": "2bd8de1905f8ae53"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/pvc.svg",
+      "id": "k8s.persistentVolumeClaim",
+      "name": "PersistentVolumeClaim",
+      "art": "43a90378b1be0c7d"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/quota.svg",
+      "id": "k8s.resourceQuota",
+      "name": "ResourceQuota",
+      "art": "d509e01b956c6f3e"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/rb.svg",
+      "id": "k8s.roleBinding",
+      "name": "RoleBinding",
+      "art": "7c465bcac129a4c6"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/role.svg",
+      "id": "k8s.role",
+      "name": "Role",
+      "art": "a98e54e38c897c78"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/rs.svg",
+      "id": "k8s.replicaSet",
+      "name": "ReplicaSet",
+      "art": "75c262b196005b53"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/sa.svg",
+      "id": "k8s.serviceAccount",
+      "name": "ServiceAccount",
+      "art": "29fa5429e95ddcde"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/sc.svg",
+      "id": "k8s.storageClass",
+      "name": "StorageClass",
+      "art": "c7328b86c45363c0"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/secret.svg",
+      "id": "k8s.secret",
+      "name": "Secret",
+      "art": "48fe3769da015739"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/sts.svg",
+      "id": "k8s.statefulSet",
+      "name": "StatefulSet",
+      "art": "0d919913d316306f"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/svc.svg",
+      "id": "k8s.service",
+      "name": "Service",
+      "art": "b33a8d6039816583"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/user.svg",
+      "id": "k8s.user",
+      "name": "User",
+      "art": "2cbad7c3ef169ace"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/vol.svg",
+      "id": "k8s.volume",
+      "name": "Volume",
+      "art": "8265a5eb19afabf6"
+    },
+    {
+      "key": "icons/svg/resources/unlabeled/vpa.svg",
+      "id": "k8s.verticalPodAutoscaler",
+      "name": "VerticalPodAutoscaler",
+      "art": "22c9f2eb164f1112"
+    }
+  ],
+  "legacy": [],
+  "aliases": {}
+}

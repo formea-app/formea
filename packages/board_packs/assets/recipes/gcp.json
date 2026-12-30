@@ -1,0 +1,1781 @@
+{
+  "recipe": {
+    "id": "gcp",
+    "name": "Google Cloud",
+    "group": "Cloud",
+    "notice": "Google Cloud icons, compiled from the official downloads for use in architecture diagrams. Google Cloud and the related marks are trademarks of Google LLC.",
+    "source": {
+      "name": "Google Cloud icons",
+      "url": "https://cloud.google.com/icons",
+      "directDownload": [
+        "https://services.google.com/fh/files/misc/core-products-icons.zip",
+        "https://services.google.com/fh/files/misc/category-icons.zip",
+        "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip"
+      ],
+      "usage": "Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more."
+    },
+    "categories": {
+      "products": "Products",
+      "categories": "Categories",
+      "legacy": "Console icons (legacy)"
+    },
+    "names": [
+      [
+        " _ ",
+        " & "
+      ],
+      [
+        "_",
+        " "
+      ],
+      [
+        "^Security Identity",
+        "Security & Identity"
+      ],
+      [
+        "\\bapis\\b",
+        "APIs"
+      ],
+      [
+        "\\bapi\\b",
+        "API"
+      ],
+      [
+        "\\bai\\b",
+        "AI"
+      ],
+      [
+        "\\bsql\\b",
+        "SQL"
+      ],
+      [
+        "\\bvpn\\b",
+        "VPN"
+      ],
+      [
+        "\\bnat\\b",
+        "NAT"
+      ],
+      [
+        "\\bdns\\b",
+        "DNS"
+      ],
+      [
+        "\\bcdn\\b",
+        "CDN"
+      ],
+      [
+        "\\bhsm\\b",
+        "HSM"
+      ],
+      [
+        "\\btpu\\b",
+        "TPU"
+      ],
+      [
+        "\\bgpu\\b",
+        "GPU"
+      ],
+      [
+        "\\bgke\\b",
+        "GKE"
+      ],
+      [
+        "\\bgce\\b",
+        "GCE"
+      ],
+      [
+        "\\bnlp\\b",
+        "NLP"
+      ],
+      [
+        "\\bos\\b",
+        "OS"
+      ],
+      [
+        "\\bip\\b",
+        "IP"
+      ],
+      [
+        "\\bids\\b",
+        "IDS"
+      ],
+      [
+        "\\bekm\\b",
+        "EKM"
+      ],
+      [
+        "\\bssd\\b",
+        "SSD"
+      ],
+      [
+        "\\bcx\\b",
+        "CX"
+      ],
+      [
+        "\\biot\\b",
+        "IoT"
+      ],
+      [
+        "\\bqna\\b",
+        "QnA"
+      ],
+      [
+        "\\bbigquery\\b",
+        "BigQuery"
+      ],
+      [
+        "\\bpubsub\\b",
+        "Pub/Sub"
+      ],
+      [
+        "\\bvertexai\\b",
+        "Vertex AI"
+      ],
+      [
+        "\\bautoml\\b",
+        "AutoML"
+      ],
+      [
+        "\\bbeyondcorp\\b",
+        "BeyondCorp"
+      ],
+      [
+        "\\bvmware\\b",
+        "VMware"
+      ],
+      [
+        "\\bpowershell\\b",
+        "PowerShell"
+      ],
+      [
+        "\\btensorflow\\b",
+        "TensorFlow"
+      ],
+      [
+        "\\bkuberun\\b",
+        "KubeRun"
+      ]
+    ],
+    "ids": [
+      [
+        "^Google ",
+        ""
+      ]
+    ],
+    "keys": [
+      [
+        "^(?:.*/)?(Unique Icons|Category Icons)/([^/]+)/.*$",
+        "$1/$2"
+      ]
+    ],
+    "files": [
+      {
+        "match": "(?:^|/)Unique Icons/([^/]+)/SVG/[^/]+\\.svg$",
+        "category": "products",
+        "keywords": [
+          "google cloud",
+          "gcp"
+        ]
+      },
+      {
+        "match": "(?:^|/)Category Icons/([^/]+)/SVG/[^/]+\\.svg$",
+        "category": "categories",
+        "name": "$1 category",
+        "keywords": [
+          "google cloud",
+          "gcp",
+          "category"
+        ]
+      },
+      {
+        "match": "^([a-z0-9_-]+)/[a-z0-9_-]+\\.svg$",
+        "category": "legacy",
+        "keywords": [
+          "google cloud",
+          "gcp"
+        ],
+        "case": "title"
+      },
+      {
+        "match": "(?:^|/)(?:Unique Icons|Category Icons)/",
+        "skip": true
+      }
+    ]
+  },
+  "lock": {
+    "format": "boardpack-ids",
+    "version": 1,
+    "pack": "gcp",
+    "entries": [
+      {
+        "key": "Category Icons/AI _ Machine Learning",
+        "id": "gcp.aiMachineLearningCategory",
+        "name": "AI & Machine Learning category",
+        "art": "a5a23d5450ff6c0d"
+      },
+      {
+        "key": "Category Icons/Agents",
+        "id": "gcp.agentsCategory",
+        "name": "Agents category",
+        "art": "0544601e6f75a1ba"
+      },
+      {
+        "key": "Category Icons/Business Intelligence",
+        "id": "gcp.businessIntelligenceCategory",
+        "name": "Business Intelligence category",
+        "art": "eedadd79315fc122"
+      },
+      {
+        "key": "Category Icons/Collaboration",
+        "id": "gcp.collaborationCategory",
+        "name": "Collaboration category",
+        "art": "44d6e3fbf9a02983"
+      },
+      {
+        "key": "Category Icons/Compute",
+        "id": "gcp.computeCategory",
+        "name": "Compute category",
+        "art": "d490fdc3b3ee5193"
+      },
+      {
+        "key": "Category Icons/Containers",
+        "id": "gcp.containersCategory",
+        "name": "Containers category",
+        "art": "f4dd94b6ec3f98c4"
+      },
+      {
+        "key": "Category Icons/Data Analytics",
+        "id": "gcp.dataAnalyticsCategory",
+        "name": "Data Analytics category",
+        "art": "24b22ddd96af41bd"
+      },
+      {
+        "key": "Category Icons/Databases",
+        "id": "gcp.databasesCategory",
+        "name": "Databases category",
+        "art": "e318fd6952e6c955"
+      },
+      {
+        "key": "Category Icons/DevOps",
+        "id": "gcp.devopsCategory",
+        "name": "DevOps category",
+        "art": "7a5a8db68ef1437d"
+      },
+      {
+        "key": "Category Icons/Developer Tools",
+        "id": "gcp.developerToolsCategory",
+        "name": "Developer Tools category",
+        "art": "19739a6f71afa9a9"
+      },
+      {
+        "key": "Category Icons/Hybrid & Multicloud",
+        "id": "gcp.hybridMulticloudCategory",
+        "name": "Hybrid & Multicloud category",
+        "art": "e57b705c36db83ac"
+      },
+      {
+        "key": "Category Icons/Integration Services",
+        "id": "gcp.integrationServicesCategory",
+        "name": "Integration Services category",
+        "art": "4829c061405378e9"
+      },
+      {
+        "key": "Category Icons/Management Tools",
+        "id": "gcp.managementToolsCategory",
+        "name": "Management Tools category",
+        "art": "ded3cbb6a831c424"
+      },
+      {
+        "key": "Category Icons/Maps & Geospatial",
+        "id": "gcp.mapsGeospatialCategory",
+        "name": "Maps & Geospatial category",
+        "art": "1631d534d3154aaf"
+      },
+      {
+        "key": "Category Icons/Marketplace",
+        "id": "gcp.marketplaceCategory",
+        "name": "Marketplace category",
+        "art": "16a9ad24329e768d"
+      },
+      {
+        "key": "Category Icons/Media Services",
+        "id": "gcp.mediaServicesCategory",
+        "name": "Media Services category",
+        "art": "92f18e6a645c5e41"
+      },
+      {
+        "key": "Category Icons/Migration",
+        "id": "gcp.migrationCategory",
+        "name": "Migration category",
+        "art": "9f0a79c0c4458265"
+      },
+      {
+        "key": "Category Icons/Mixed Reality",
+        "id": "gcp.mixedRealityCategory",
+        "name": "Mixed Reality category",
+        "art": "99b0a1cb5c816fd0"
+      },
+      {
+        "key": "Category Icons/Networking",
+        "id": "gcp.networkingCategory",
+        "name": "Networking category",
+        "art": "6f434b331d3fe5b9"
+      },
+      {
+        "key": "Category Icons/Observability",
+        "id": "gcp.observabilityCategory",
+        "name": "Observability category",
+        "art": "6ee667c06d1f9424"
+      },
+      {
+        "key": "Category Icons/Operations",
+        "id": "gcp.operationsCategory",
+        "name": "Operations category",
+        "art": "eee03a0954866750"
+      },
+      {
+        "key": "Category Icons/Security Identity",
+        "id": "gcp.securityIdentityCategory",
+        "name": "Security & Identity category",
+        "art": "6842318257f2c677"
+      },
+      {
+        "key": "Category Icons/Serverless Computing",
+        "id": "gcp.serverlessComputingCategory",
+        "name": "Serverless Computing category",
+        "art": "30e201c0a7fa37ae"
+      },
+      {
+        "key": "Category Icons/Storage",
+        "id": "gcp.storageCategory",
+        "name": "Storage category",
+        "art": "1988203792b5a6ec"
+      },
+      {
+        "key": "Category Icons/Web & Mobile",
+        "id": "gcp.webMobileCategory",
+        "name": "Web & Mobile category",
+        "art": "6959664568116ab5"
+      },
+      {
+        "key": "Category Icons/Web3",
+        "id": "gcp.web3Category",
+        "name": "Web3 category",
+        "art": "54d808a4d65d114b"
+      },
+      {
+        "key": "Unique Icons/AI Hypercomputer",
+        "id": "gcp.aiHypercomputer",
+        "name": "AI Hypercomputer",
+        "art": "0e573584b261eb71"
+      },
+      {
+        "key": "Unique Icons/AlloyDB",
+        "id": "gcp.alloydb",
+        "name": "AlloyDB",
+        "art": "9fdf55f81f559b72"
+      },
+      {
+        "key": "Unique Icons/Anthos",
+        "id": "gcp.anthos",
+        "name": "Anthos",
+        "art": "42f64c33bff1ed70"
+      },
+      {
+        "key": "Unique Icons/Apigee",
+        "id": "gcp.apigee",
+        "name": "Apigee",
+        "art": "293129002ee5302d"
+      },
+      {
+        "key": "Unique Icons/BigQuery",
+        "id": "gcp.bigquery",
+        "name": "BigQuery",
+        "art": "eb7113fad6ea0c00"
+      },
+      {
+        "key": "Unique Icons/Cloud Run",
+        "id": "gcp.cloudRun",
+        "name": "Cloud Run",
+        "art": "dc74201fc3d59da9"
+      },
+      {
+        "key": "Unique Icons/Cloud SQL",
+        "id": "gcp.cloudSQL",
+        "name": "Cloud SQL",
+        "art": "4c2d7d97059ca21c"
+      },
+      {
+        "key": "Unique Icons/Cloud Spanner",
+        "id": "gcp.cloudSpanner",
+        "name": "Cloud Spanner",
+        "art": "4d41d64d290c6271"
+      },
+      {
+        "key": "Unique Icons/Cloud Storage",
+        "id": "gcp.cloudStorage",
+        "name": "Cloud Storage",
+        "art": "f41118fa00d667c1"
+      },
+      {
+        "key": "Unique Icons/Compute Engine",
+        "id": "gcp.computeEngine",
+        "name": "Compute Engine",
+        "art": "b5cf596ed7bc7681"
+      },
+      {
+        "key": "Unique Icons/Distributed Cloud",
+        "id": "gcp.distributedCloud",
+        "name": "Distributed Cloud",
+        "art": "8d11e5460ee69b94"
+      },
+      {
+        "key": "Unique Icons/GKE",
+        "id": "gcp.gke",
+        "name": "GKE",
+        "art": "cc648e2f80ad528f"
+      },
+      {
+        "key": "Unique Icons/Hyperdisk",
+        "id": "gcp.hyperdisk",
+        "name": "Hyperdisk",
+        "art": "a8fe79176c5fe8b0"
+      },
+      {
+        "key": "Unique Icons/Looker",
+        "id": "gcp.looker",
+        "name": "Looker",
+        "art": "38a50dc23bdda6d7"
+      },
+      {
+        "key": "Unique Icons/Mandiant",
+        "id": "gcp.mandiant",
+        "name": "Mandiant",
+        "art": "8088b032d3c1853b"
+      },
+      {
+        "key": "Unique Icons/Security Command Center",
+        "id": "gcp.securityCommandCenter",
+        "name": "Security Command Center",
+        "art": "023f45cf82ae2632"
+      },
+      {
+        "key": "Unique Icons/Security Operations",
+        "id": "gcp.securityOperations",
+        "name": "Security Operations",
+        "art": "a5771cb3fc7ea926"
+      },
+      {
+        "key": "Unique Icons/Threat Intelligence",
+        "id": "gcp.threatIntelligence",
+        "name": "Threat Intelligence",
+        "art": "02c8de9c87e176df"
+      },
+      {
+        "key": "Unique Icons/Vertex AI",
+        "id": "gcp.vertexAI",
+        "name": "Vertex AI",
+        "art": "b1108c69a2392b54"
+      },
+      {
+        "key": "access_context_manager/access_context_manager.svg",
+        "id": "gcp.accessContextManager",
+        "name": "Access Context Manager",
+        "art": "b931b67ff27b7ee1"
+      },
+      {
+        "key": "administration/administration.svg",
+        "id": "gcp.administration",
+        "name": "Administration",
+        "art": "517e7f14ec093501"
+      },
+      {
+        "key": "advanced_agent_modeling/advanced_agent_modeling.svg",
+        "id": "gcp.advancedAgentModeling",
+        "name": "Advanced Agent Modeling",
+        "art": "1350a2237eefbaba"
+      },
+      {
+        "key": "advanced_solutions_lab/advanced_solutions_lab.svg",
+        "id": "gcp.advancedSolutionsLab",
+        "name": "Advanced Solutions Lab",
+        "art": "988f8879ce307a89"
+      },
+      {
+        "key": "agent_assist/agent_assist.svg",
+        "id": "gcp.agentAssist",
+        "name": "Agent Assist",
+        "art": "baccb403e3190f3b"
+      },
+      {
+        "key": "ai_hub/ai_hub.svg",
+        "id": "gcp.aiHub",
+        "name": "AI Hub",
+        "art": "a81520e0c79e6ffe"
+      },
+      {
+        "key": "ai_platform/ai_platform.svg",
+        "id": "gcp.aiPlatform",
+        "name": "AI Platform",
+        "art": "50b9a473db01e926"
+      },
+      {
+        "key": "ai_platform_unified/ai_platform_unified.svg",
+        "id": "gcp.aiPlatformUnified",
+        "name": "AI Platform Unified",
+        "art": "8986422428aae669"
+      },
+      {
+        "key": "analytics_hub/analytics_hub.svg",
+        "id": "gcp.analyticsHub",
+        "name": "Analytics Hub",
+        "art": "a3cfb2a4bca2fb2d"
+      },
+      {
+        "key": "anthos/anthos.svg",
+        "id": "gcp.anthos2",
+        "name": "Anthos",
+        "art": "0d938672536c44f7"
+      },
+      {
+        "key": "anthos_config_management/anthos_config_management.svg",
+        "id": "gcp.anthosConfigManagement",
+        "name": "Anthos Config Management",
+        "art": "cb4d6a5f5070afd2"
+      },
+      {
+        "key": "anthos_service_mesh/anthos_service_mesh.svg",
+        "id": "gcp.anthosServiceMesh",
+        "name": "Anthos Service Mesh",
+        "art": "ed719c25654945f6"
+      },
+      {
+        "key": "api/api.svg",
+        "id": "gcp.api",
+        "name": "API",
+        "art": "77a491d770fcb532"
+      },
+      {
+        "key": "api_analytics/api_analytics.svg",
+        "id": "gcp.apiAnalytics",
+        "name": "API Analytics",
+        "art": "0e45f9a0413cc11b"
+      },
+      {
+        "key": "api_monetization/api_monetization.svg",
+        "id": "gcp.apiMonetization",
+        "name": "API Monetization",
+        "art": "0e655c4208076f82"
+      },
+      {
+        "key": "apigee_api_platform/apigee_api_platform.svg",
+        "id": "gcp.apigeeAPIPlatform",
+        "name": "Apigee API Platform",
+        "art": "7c734ad82111a3f7"
+      },
+      {
+        "key": "apigee_sense/apigee_sense.svg",
+        "id": "gcp.apigeeSense",
+        "name": "Apigee Sense",
+        "art": "233b44b879d39112"
+      },
+      {
+        "key": "app_engine/app_engine.svg",
+        "id": "gcp.appEngine",
+        "name": "App Engine",
+        "art": "148c50d45b5aeb5f"
+      },
+      {
+        "key": "artifact_registry/artifact_registry.svg",
+        "id": "gcp.artifactRegistry",
+        "name": "Artifact Registry",
+        "art": "b846996055e8ab71"
+      },
+      {
+        "key": "asset_inventory/asset_inventory.svg",
+        "id": "gcp.assetInventory",
+        "name": "Asset Inventory",
+        "art": "c71bcb9b46203ab1"
+      },
+      {
+        "key": "assured_workloads/assured_workloads.svg",
+        "id": "gcp.assuredWorkloads",
+        "name": "Assured Workloads",
+        "art": "ba9cc95a7a4f01ca"
+      },
+      {
+        "key": "automl/automl.svg",
+        "id": "gcp.automl",
+        "name": "AutoML",
+        "art": "a6202be5112d9631"
+      },
+      {
+        "key": "automl_natural_language/automl_natural_language.svg",
+        "id": "gcp.automlNaturalLanguage",
+        "name": "AutoML Natural Language",
+        "art": "9aa278a6499e3d47"
+      },
+      {
+        "key": "automl_tables/automl_tables.svg",
+        "id": "gcp.automlTables",
+        "name": "AutoML Tables",
+        "art": "8408235362a1ce75"
+      },
+      {
+        "key": "automl_translation/automl_translation.svg",
+        "id": "gcp.automlTranslation",
+        "name": "AutoML Translation",
+        "art": "a10331d3369de4da"
+      },
+      {
+        "key": "automl_video_intelligence/automl_video_intelligence.svg",
+        "id": "gcp.automlVideoIntelligence",
+        "name": "AutoML Video Intelligence",
+        "art": "aa4c2722954175be"
+      },
+      {
+        "key": "automl_vision/automl_vision.svg",
+        "id": "gcp.automlVision",
+        "name": "AutoML Vision",
+        "art": "7bf52af4b9471662"
+      },
+      {
+        "key": "bare_metal_solutions/bare_metal_solutions.svg",
+        "id": "gcp.bareMetalSolutions",
+        "name": "Bare Metal Solutions",
+        "art": "b1b95f2bf71e7497"
+      },
+      {
+        "key": "batch/batch.svg",
+        "id": "gcp.batch",
+        "name": "Batch",
+        "art": "cb742b1d502a0b2e"
+      },
+      {
+        "key": "beyondcorp/beyondcorp.svg",
+        "id": "gcp.beyondcorp",
+        "name": "BeyondCorp",
+        "art": "2836e2f98b123a51"
+      },
+      {
+        "key": "bigquery/bigquery.svg",
+        "id": "gcp.bigquery2",
+        "name": "BigQuery",
+        "art": "3e399b1a4d4e2a7e"
+      },
+      {
+        "key": "bigtable/bigtable.svg",
+        "id": "gcp.bigtable",
+        "name": "Bigtable",
+        "art": "63b01493b2d77272"
+      },
+      {
+        "key": "billing/billing.svg",
+        "id": "gcp.billing",
+        "name": "Billing",
+        "art": "00faabecc3113933"
+      },
+      {
+        "key": "binary_authorization/binary_authorization.svg",
+        "id": "gcp.binaryAuthorization",
+        "name": "Binary Authorization",
+        "art": "b4147b96febc4907"
+      },
+      {
+        "key": "catalog/catalog.svg",
+        "id": "gcp.catalog",
+        "name": "Catalog",
+        "art": "34c60c3f1c561858"
+      },
+      {
+        "key": "certificate_authority_service/certificate_authority_service.svg",
+        "id": "gcp.certificateAuthorityService",
+        "name": "Certificate Authority Service",
+        "art": "249a9471ac7bfb91"
+      },
+      {
+        "key": "certificate_manager/certificate_manager.svg",
+        "id": "gcp.certificateManager",
+        "name": "Certificate Manager",
+        "art": "1ffd63fc92095ffd"
+      },
+      {
+        "key": "cloud_api_gateway/cloud_api_gateway.svg",
+        "id": "gcp.cloudAPIGateway",
+        "name": "Cloud API Gateway",
+        "art": "9a1c619740fbfa0d"
+      },
+      {
+        "key": "cloud_apis/cloud_apis.svg",
+        "id": "gcp.cloudAPIs",
+        "name": "Cloud APIs",
+        "art": "3a93c2a3314280e8"
+      },
+      {
+        "key": "cloud_armor/cloud_armor.svg",
+        "id": "gcp.cloudArmor",
+        "name": "Cloud Armor",
+        "art": "e0b18533861eae38"
+      },
+      {
+        "key": "cloud_asset_inventory/cloud_asset_inventory.svg",
+        "id": "gcp.cloudAssetInventory",
+        "name": "Cloud Asset Inventory",
+        "art": "301de713244b6e89"
+      },
+      {
+        "key": "cloud_audit_logs/cloud_audit_logs.svg",
+        "id": "gcp.cloudAuditLogs",
+        "name": "Cloud Audit Logs",
+        "art": "f158e4438c617897"
+      },
+      {
+        "key": "cloud_build/cloud_build.svg",
+        "id": "gcp.cloudBuild",
+        "name": "Cloud Build",
+        "art": "c7408e0184905b97"
+      },
+      {
+        "key": "cloud_cdn/cloud_cdn.svg",
+        "id": "gcp.cloudCDN",
+        "name": "Cloud CDN",
+        "art": "4ec84a2cdea0b524"
+      },
+      {
+        "key": "cloud_code/cloud_code.svg",
+        "id": "gcp.cloudCode",
+        "name": "Cloud Code",
+        "art": "b2c3df18c827e8b9"
+      },
+      {
+        "key": "cloud_composer/cloud_composer.svg",
+        "id": "gcp.cloudComposer",
+        "name": "Cloud Composer",
+        "art": "5fe30be2c2835251"
+      },
+      {
+        "key": "cloud_data_fusion/cloud_data_fusion.svg",
+        "id": "gcp.cloudDataFusion",
+        "name": "Cloud Data Fusion",
+        "art": "32227c2d1046af76"
+      },
+      {
+        "key": "cloud_deploy/cloud_deploy.svg",
+        "id": "gcp.cloudDeploy",
+        "name": "Cloud Deploy",
+        "art": "7373dcc2e83a85fd"
+      },
+      {
+        "key": "cloud_deployment_manager/cloud_deployment_manager.svg",
+        "id": "gcp.cloudDeploymentManager",
+        "name": "Cloud Deployment Manager",
+        "art": "dafcaab37c733489"
+      },
+      {
+        "key": "cloud_dns/cloud_dns.svg",
+        "id": "gcp.cloudDNS",
+        "name": "Cloud DNS",
+        "art": "9d5ec78c6fd2a037"
+      },
+      {
+        "key": "cloud_domains/cloud_domains.svg",
+        "id": "gcp.cloudDomains",
+        "name": "Cloud Domains",
+        "art": "4f6b4799b31b80da"
+      },
+      {
+        "key": "cloud_ekm/cloud_ekm.svg",
+        "id": "gcp.cloudEKM",
+        "name": "Cloud EKM",
+        "art": "5e9ca10e35046d32"
+      },
+      {
+        "key": "cloud_endpoints/cloud_endpoints.svg",
+        "id": "gcp.cloudEndpoints",
+        "name": "Cloud Endpoints",
+        "art": "17dc54fc1ee46d7d"
+      },
+      {
+        "key": "cloud_external_ip_addresses/cloud_external_ip_addresses.svg",
+        "id": "gcp.cloudExternalIPAddresses",
+        "name": "Cloud External IP Addresses",
+        "art": "0e1c748edae67a89"
+      },
+      {
+        "key": "cloud_firewall_rules/cloud_firewall_rules.svg",
+        "id": "gcp.cloudFirewallRules",
+        "name": "Cloud Firewall Rules",
+        "art": "618b74c23f1f2082"
+      },
+      {
+        "key": "cloud_for_marketing/cloud_for_marketing.svg",
+        "id": "gcp.cloudForMarketing",
+        "name": "Cloud for Marketing",
+        "art": "d047886fb6521822"
+      },
+      {
+        "key": "cloud_functions/cloud_functions.svg",
+        "id": "gcp.cloudFunctions",
+        "name": "Cloud Functions",
+        "art": "27ece9261da84a48"
+      },
+      {
+        "key": "cloud_generic/cloud_generic.svg",
+        "id": "gcp.cloudGeneric",
+        "name": "Cloud Generic",
+        "art": "c74a3834bcab084e"
+      },
+      {
+        "key": "cloud_gpu/cloud_gpu.svg",
+        "id": "gcp.cloudGPU",
+        "name": "Cloud GPU",
+        "art": "e50bbdfacedf82a6"
+      },
+      {
+        "key": "cloud_healthcare_api/cloud_healthcare_api.svg",
+        "id": "gcp.cloudHealthcareAPI",
+        "name": "Cloud Healthcare API",
+        "art": "a9110a270c8e3102"
+      },
+      {
+        "key": "cloud_healthcare_marketplace/cloud_healthcare_marketplace.svg",
+        "id": "gcp.cloudHealthcareMarketplace",
+        "name": "Cloud Healthcare Marketplace",
+        "art": "29b7433d7a159e1d"
+      },
+      {
+        "key": "cloud_hsm/cloud_hsm.svg",
+        "id": "gcp.cloudHSM",
+        "name": "Cloud HSM",
+        "art": "50bf6b3bd9d236cd"
+      },
+      {
+        "key": "cloud_ids/cloud_ids.svg",
+        "id": "gcp.cloudIDS",
+        "name": "Cloud IDS",
+        "art": "e9d4476b6e4c9019"
+      },
+      {
+        "key": "cloud_inference_api/cloud_inference_api.svg",
+        "id": "gcp.cloudInferenceAPI",
+        "name": "Cloud Inference API",
+        "art": "11ddd0dbdb9aaef9"
+      },
+      {
+        "key": "cloud_interconnect/cloud_interconnect.svg",
+        "id": "gcp.cloudInterconnect",
+        "name": "Cloud Interconnect",
+        "art": "b6a13bd0acc9abf6"
+      },
+      {
+        "key": "cloud_jobs_api/cloud_jobs_api.svg",
+        "id": "gcp.cloudJobsAPI",
+        "name": "Cloud Jobs API",
+        "art": "c08c37db45da8bd6"
+      },
+      {
+        "key": "cloud_load_balancing/cloud_load_balancing.svg",
+        "id": "gcp.cloudLoadBalancing",
+        "name": "Cloud Load Balancing",
+        "art": "fee677fc95b9b556"
+      },
+      {
+        "key": "cloud_logging/cloud_logging.svg",
+        "id": "gcp.cloudLogging",
+        "name": "Cloud Logging",
+        "art": "ddefb1f5430c5bb8"
+      },
+      {
+        "key": "cloud_media_edge/cloud_media_edge.svg",
+        "id": "gcp.cloudMediaEdge",
+        "name": "Cloud Media Edge",
+        "art": "70dac3a605cc0ea3"
+      },
+      {
+        "key": "cloud_monitoring/cloud_monitoring.svg",
+        "id": "gcp.cloudMonitoring",
+        "name": "Cloud Monitoring",
+        "art": "96b3ccd72e7bf865"
+      },
+      {
+        "key": "cloud_nat/cloud_nat.svg",
+        "id": "gcp.cloudNAT",
+        "name": "Cloud NAT",
+        "art": "ac9a816e9f2af386"
+      },
+      {
+        "key": "cloud_natural_language_api/cloud_natural_language_api.svg",
+        "id": "gcp.cloudNaturalLanguageAPI",
+        "name": "Cloud Natural Language API",
+        "art": "28c68db9e84aa2f2"
+      },
+      {
+        "key": "cloud_network/cloud_network.svg",
+        "id": "gcp.cloudNetwork",
+        "name": "Cloud Network",
+        "art": "749f93f7039f1695"
+      },
+      {
+        "key": "cloud_ops/cloud_ops.svg",
+        "id": "gcp.cloudOps",
+        "name": "Cloud Ops",
+        "art": "a00a8c8f8b0d4276"
+      },
+      {
+        "key": "cloud_optimization_ai/cloud_optimization_ai.svg",
+        "id": "gcp.cloudOptimizationAI",
+        "name": "Cloud Optimization AI",
+        "art": "9bca8b7b8d683439"
+      },
+      {
+        "key": "cloud_optimization_ai_-_fleet_routing_api/cloud_optimization_ai_-_fleet_routing_api.svg",
+        "id": "gcp.cloudOptimizationAIFleetRoutingAPI",
+        "name": "Cloud Optimization AI - Fleet Routing API",
+        "art": "da4d7d215d3e0f22"
+      },
+      {
+        "key": "cloud_router/cloud_router.svg",
+        "id": "gcp.cloudRouter",
+        "name": "Cloud Router",
+        "art": "49ba078b73dbbc52"
+      },
+      {
+        "key": "cloud_routes/cloud_routes.svg",
+        "id": "gcp.cloudRoutes",
+        "name": "Cloud Routes",
+        "art": "f83fae08a008209c"
+      },
+      {
+        "key": "cloud_run/cloud_run.svg",
+        "id": "gcp.cloudRun2",
+        "name": "Cloud Run",
+        "art": "0aa2b486db3b4075"
+      },
+      {
+        "key": "cloud_run_for_anthos/cloud_run_for_anthos.svg",
+        "id": "gcp.cloudRunForAnthos",
+        "name": "Cloud Run for Anthos",
+        "art": "5da7f5c1968dd1ef"
+      },
+      {
+        "key": "cloud_scheduler/cloud_scheduler.svg",
+        "id": "gcp.cloudScheduler",
+        "name": "Cloud Scheduler",
+        "art": "d26952b45ed22869"
+      },
+      {
+        "key": "cloud_security_scanner/cloud_security_scanner.svg",
+        "id": "gcp.cloudSecurityScanner",
+        "name": "Cloud Security Scanner",
+        "art": "5ffe4a32b69af77d"
+      },
+      {
+        "key": "cloud_shell/cloud_shell.svg",
+        "id": "gcp.cloudShell",
+        "name": "Cloud Shell",
+        "art": "bf2e24a749b68365"
+      },
+      {
+        "key": "cloud_spanner/cloud_spanner.svg",
+        "id": "gcp.cloudSpanner2",
+        "name": "Cloud Spanner",
+        "art": "5be63215e879699d"
+      },
+      {
+        "key": "cloud_sql/cloud_sql.svg",
+        "id": "gcp.cloudSQL2",
+        "name": "Cloud SQL",
+        "art": "1e4c5204e9778ed1"
+      },
+      {
+        "key": "cloud_storage/cloud_storage.svg",
+        "id": "gcp.cloudStorage2",
+        "name": "Cloud Storage",
+        "art": "086880dfce0aacd4"
+      },
+      {
+        "key": "cloud_tasks/cloud_tasks.svg",
+        "id": "gcp.cloudTasks",
+        "name": "Cloud Tasks",
+        "art": "5a9af9b7074f4260"
+      },
+      {
+        "key": "cloud_test_lab/cloud_test_lab.svg",
+        "id": "gcp.cloudTestLab",
+        "name": "Cloud Test Lab",
+        "art": "53828185dc11653d"
+      },
+      {
+        "key": "cloud_tpu/cloud_tpu.svg",
+        "id": "gcp.cloudTPU",
+        "name": "Cloud TPU",
+        "art": "a1b55baf4c274fab"
+      },
+      {
+        "key": "cloud_translation_api/cloud_translation_api.svg",
+        "id": "gcp.cloudTranslationAPI",
+        "name": "Cloud Translation API",
+        "art": "8cb241675cff0138"
+      },
+      {
+        "key": "cloud_vision_api/cloud_vision_api.svg",
+        "id": "gcp.cloudVisionAPI",
+        "name": "Cloud Vision API",
+        "art": "4477486606c89efb"
+      },
+      {
+        "key": "cloud_vpn/cloud_vpn.svg",
+        "id": "gcp.cloudVPN",
+        "name": "Cloud VPN",
+        "art": "123844c87a6731f1"
+      },
+      {
+        "key": "compute_engine/compute_engine.svg",
+        "id": "gcp.computeEngine2",
+        "name": "Compute Engine",
+        "art": "50de5c109995afae"
+      },
+      {
+        "key": "configuration_management/configuration_management.svg",
+        "id": "gcp.configurationManagement",
+        "name": "Configuration Management",
+        "art": "3b38492333e51745"
+      },
+      {
+        "key": "connectivity_test/connectivity_test.svg",
+        "id": "gcp.connectivityTest",
+        "name": "Connectivity Test",
+        "art": "ab855497e8979e0e"
+      },
+      {
+        "key": "connectors/connectors.svg",
+        "id": "gcp.connectors",
+        "name": "Connectors",
+        "art": "4f2c924f27891b49"
+      },
+      {
+        "key": "contact_center_ai/contact_center_ai.svg",
+        "id": "gcp.contactCenterAI",
+        "name": "Contact Center AI",
+        "art": "b278543687b99621"
+      },
+      {
+        "key": "container_optimized_os/container_optimized_os.svg",
+        "id": "gcp.containerOptimizedOS",
+        "name": "Container Optimized OS",
+        "art": "1573a0ad62de9bc1"
+      },
+      {
+        "key": "container_registry/container_registry.svg",
+        "id": "gcp.containerRegistry",
+        "name": "Container Registry",
+        "art": "4abaa57f57891054"
+      },
+      {
+        "key": "data_catalog/data_catalog.svg",
+        "id": "gcp.dataCatalog",
+        "name": "Data Catalog",
+        "art": "64b2583ecfad530b"
+      },
+      {
+        "key": "data_labeling/data_labeling.svg",
+        "id": "gcp.dataLabeling",
+        "name": "Data Labeling",
+        "art": "c617f382f585f326"
+      },
+      {
+        "key": "data_layers/data_layers.svg",
+        "id": "gcp.dataLayers",
+        "name": "Data Layers",
+        "art": "62140936a5f5a41e"
+      },
+      {
+        "key": "data_loss_prevention_api/data_loss_prevention_api.svg",
+        "id": "gcp.dataLossPreventionAPI",
+        "name": "Data Loss Prevention API",
+        "art": "68c08745dacab4b7"
+      },
+      {
+        "key": "data_qna/data_qna.svg",
+        "id": "gcp.dataQnA",
+        "name": "Data QnA",
+        "art": "79d235b083935455"
+      },
+      {
+        "key": "data_studio/data_studio.svg",
+        "id": "gcp.dataStudio",
+        "name": "Data Studio",
+        "art": "47ffead2d7eb1dd5"
+      },
+      {
+        "key": "data_transfer/data_transfer.svg",
+        "id": "gcp.dataTransfer",
+        "name": "Data Transfer",
+        "art": "8727694a1577ad85"
+      },
+      {
+        "key": "database_migration_service/database_migration_service.svg",
+        "id": "gcp.databaseMigrationService",
+        "name": "Database Migration Service",
+        "art": "ff9630a850e7160d"
+      },
+      {
+        "key": "dataflow/dataflow.svg",
+        "id": "gcp.dataflow",
+        "name": "Dataflow",
+        "art": "484e28b67b65eed3"
+      },
+      {
+        "key": "datalab/datalab.svg",
+        "id": "gcp.datalab",
+        "name": "Datalab",
+        "art": "1a40e44db587c5df"
+      },
+      {
+        "key": "dataplex/dataplex.svg",
+        "id": "gcp.dataplex",
+        "name": "Dataplex",
+        "art": "03d58a16ac298ba5"
+      },
+      {
+        "key": "datapol/datapol.svg",
+        "id": "gcp.datapol",
+        "name": "Datapol",
+        "art": "911d3801c71ee11e"
+      },
+      {
+        "key": "dataprep/dataprep.svg",
+        "id": "gcp.dataprep",
+        "name": "Dataprep",
+        "art": "9548dcdd8a79c91a"
+      },
+      {
+        "key": "dataproc/dataproc.svg",
+        "id": "gcp.dataproc",
+        "name": "Dataproc",
+        "art": "29a33d02be97c74f"
+      },
+      {
+        "key": "dataproc_metastore/dataproc_metastore.svg",
+        "id": "gcp.dataprocMetastore",
+        "name": "Dataproc Metastore",
+        "art": "2089d26a78f77978"
+      },
+      {
+        "key": "datashare/datashare.svg",
+        "id": "gcp.datashare",
+        "name": "Datashare",
+        "art": "1e1caf4fbf6d41b6"
+      },
+      {
+        "key": "datastore/datastore.svg",
+        "id": "gcp.datastore",
+        "name": "Datastore",
+        "art": "f4849792fb6f9bc3"
+      },
+      {
+        "key": "datastream/datastream.svg",
+        "id": "gcp.datastream",
+        "name": "Datastream",
+        "art": "706a2ea3fcf63dba"
+      },
+      {
+        "key": "debugger/debugger.svg",
+        "id": "gcp.debugger",
+        "name": "Debugger",
+        "art": "a6b7cd874769366f"
+      },
+      {
+        "key": "developer_portal/developer_portal.svg",
+        "id": "gcp.developerPortal",
+        "name": "Developer Portal",
+        "art": "8445099b9b007fef"
+      },
+      {
+        "key": "dialogflow/dialogflow.svg",
+        "id": "gcp.dialogflow",
+        "name": "Dialogflow",
+        "art": "08ecc01f51efd7dc"
+      },
+      {
+        "key": "dialogflow_cx/dialogflow_cx.svg",
+        "id": "gcp.dialogflowCX",
+        "name": "Dialogflow CX",
+        "art": "a28355712c73f479"
+      },
+      {
+        "key": "dialogflow_insights/dialogflow_insights.svg",
+        "id": "gcp.dialogflowInsights",
+        "name": "Dialogflow Insights",
+        "art": "18492b34a5e2810d"
+      },
+      {
+        "key": "document_ai/document_ai.svg",
+        "id": "gcp.documentAI",
+        "name": "Document AI",
+        "art": "80c8824f9ccf0b70"
+      },
+      {
+        "key": "early_access_center/early_access_center.svg",
+        "id": "gcp.earlyAccessCenter",
+        "name": "Early Access Center",
+        "art": "612ce6c87d80521f"
+      },
+      {
+        "key": "error_reporting/error_reporting.svg",
+        "id": "gcp.errorReporting",
+        "name": "Error Reporting",
+        "art": "41014547b806c97a"
+      },
+      {
+        "key": "eventarc/eventarc.svg",
+        "id": "gcp.eventarc",
+        "name": "Eventarc",
+        "art": "cefaffda7d365631"
+      },
+      {
+        "key": "filestore/filestore.svg",
+        "id": "gcp.filestore",
+        "name": "Filestore",
+        "art": "21eb1da1fc3f6991"
+      },
+      {
+        "key": "financial_services_marketplace/financial_services_marketplace.svg",
+        "id": "gcp.financialServicesMarketplace",
+        "name": "Financial Services Marketplace",
+        "art": "453fdcef81a4cfa0"
+      },
+      {
+        "key": "firestore/firestore.svg",
+        "id": "gcp.firestore",
+        "name": "Firestore",
+        "art": "9f6c66877f2b4363"
+      },
+      {
+        "key": "fleet_engine/fleet_engine.svg",
+        "id": "gcp.fleetEngine",
+        "name": "Fleet Engine",
+        "art": "94dade1fdacc07f0"
+      },
+      {
+        "key": "free_trial/free_trial.svg",
+        "id": "gcp.freeTrial",
+        "name": "Free Trial",
+        "art": "a09c791364b11cbf"
+      },
+      {
+        "key": "game_servers/game_servers.svg",
+        "id": "gcp.gameServers",
+        "name": "Game Servers",
+        "art": "3d2ce557d5724d05"
+      },
+      {
+        "key": "gce_systems_management/gce_systems_management.svg",
+        "id": "gcp.gceSystemsManagement",
+        "name": "GCE Systems Management",
+        "art": "942308c1a9ed697f"
+      },
+      {
+        "key": "genomics/genomics.svg",
+        "id": "gcp.genomics",
+        "name": "Genomics",
+        "art": "9430819c0cfe26a0"
+      },
+      {
+        "key": "gke_on-prem/gke_on-prem.svg",
+        "id": "gcp.gkeOnPrem",
+        "name": "GKE On-prem",
+        "art": "e546b2d48e571146"
+      },
+      {
+        "key": "google_cloud_marketplace/google_cloud_marketplace.svg",
+        "id": "gcp.cloudMarketplace",
+        "name": "Google Cloud Marketplace",
+        "art": "bb66e9e7bd1f20c3"
+      },
+      {
+        "key": "google_kubernetes_engine/google_kubernetes_engine.svg",
+        "id": "gcp.kubernetesEngine",
+        "name": "Google Kubernetes Engine",
+        "art": "2516c1e112b7bb9c"
+      },
+      {
+        "key": "google_maps_platform/google_maps_platform.svg",
+        "id": "gcp.mapsPlatform",
+        "name": "Google Maps Platform",
+        "art": "8d148f9abfde868d"
+      },
+      {
+        "key": "healthcare_nlp_api/healthcare_nlp_api.svg",
+        "id": "gcp.healthcareNLPAPI",
+        "name": "Healthcare NLP API",
+        "art": "4a7a7b50e6bfc051"
+      },
+      {
+        "key": "home/home.svg",
+        "id": "gcp.home",
+        "name": "Home",
+        "art": "1df4b9cb600f9982"
+      },
+      {
+        "key": "identity-aware_proxy/identity-aware_proxy.svg",
+        "id": "gcp.identityAwareProxy",
+        "name": "Identity-aware Proxy",
+        "art": "8ea55603bad7345d"
+      },
+      {
+        "key": "identity_and_access_management/identity_and_access_management.svg",
+        "id": "gcp.identityAndAccessManagement",
+        "name": "Identity and Access Management",
+        "art": "5b6df428d83c565b"
+      },
+      {
+        "key": "identity_platform/identity_platform.svg",
+        "id": "gcp.identityPlatform",
+        "name": "Identity Platform",
+        "art": "f4c0d668d00ff375"
+      },
+      {
+        "key": "iot_core/iot_core.svg",
+        "id": "gcp.iotCore",
+        "name": "IoT Core",
+        "art": "1556f1067651fb5d"
+      },
+      {
+        "key": "iot_edge/iot_edge.svg",
+        "id": "gcp.iotEdge",
+        "name": "IoT Edge",
+        "art": "20c03fbdbced4df2"
+      },
+      {
+        "key": "key_access_justifications/key_access_justifications.svg",
+        "id": "gcp.keyAccessJustifications",
+        "name": "Key Access Justifications",
+        "art": "ed81e4554603db39"
+      },
+      {
+        "key": "key_management_service/key_management_service.svg",
+        "id": "gcp.keyManagementService",
+        "name": "Key Management Service",
+        "art": "bbb4679318d39849"
+      },
+      {
+        "key": "kuberun/kuberun.svg",
+        "id": "gcp.kuberun",
+        "name": "KubeRun",
+        "art": "2bb8dcd882faf577"
+      },
+      {
+        "key": "launcher/launcher.svg",
+        "id": "gcp.launcher",
+        "name": "Launcher",
+        "art": "d0c77529f959c981"
+      },
+      {
+        "key": "local_ssd/local_ssd.svg",
+        "id": "gcp.localSSD",
+        "name": "Local SSD",
+        "art": "bd1ba0ea17aa1659"
+      },
+      {
+        "key": "looker/looker.svg",
+        "id": "gcp.looker2",
+        "name": "Looker",
+        "art": "95049ac9e7e4086b"
+      },
+      {
+        "key": "managed_service_for_microsoft_active_directory/managed_service_for_microsoft_active_directory.svg",
+        "id": "gcp.managedServiceForMicrosoftActiveDirectory",
+        "name": "Managed Service for Microsoft Active Directory",
+        "art": "0c3efb1f59503b58"
+      },
+      {
+        "key": "media_translation_api/media_translation_api.svg",
+        "id": "gcp.mediaTranslationAPI",
+        "name": "Media Translation API",
+        "art": "f7fff3dd811769b8"
+      },
+      {
+        "key": "memorystore/memorystore.svg",
+        "id": "gcp.memorystore",
+        "name": "Memorystore",
+        "art": "4c5bb11f3fef5fca"
+      },
+      {
+        "key": "migrate_for_anthos/migrate_for_anthos.svg",
+        "id": "gcp.migrateForAnthos",
+        "name": "Migrate for Anthos",
+        "art": "2fe34dedb379a073"
+      },
+      {
+        "key": "migrate_for_compute_engine/migrate_for_compute_engine.svg",
+        "id": "gcp.migrateForComputeEngine",
+        "name": "Migrate for Compute Engine",
+        "art": "f38b53760975ca44"
+      },
+      {
+        "key": "my_cloud/my_cloud.svg",
+        "id": "gcp.myCloud",
+        "name": "My Cloud",
+        "art": "733f0a88598dfa7a"
+      },
+      {
+        "key": "network_connectivity_center/network_connectivity_center.svg",
+        "id": "gcp.networkConnectivityCenter",
+        "name": "Network Connectivity Center",
+        "art": "6b00313c8aa8f0c9"
+      },
+      {
+        "key": "network_intelligence_center/network_intelligence_center.svg",
+        "id": "gcp.networkIntelligenceCenter",
+        "name": "Network Intelligence Center",
+        "art": "c20a225f3a7485a6"
+      },
+      {
+        "key": "network_security/network_security.svg",
+        "id": "gcp.networkSecurity",
+        "name": "Network Security",
+        "art": "caeb37be22ba6ab9"
+      },
+      {
+        "key": "network_tiers/network_tiers.svg",
+        "id": "gcp.networkTiers",
+        "name": "Network Tiers",
+        "art": "36c98d4ec8884335"
+      },
+      {
+        "key": "network_topology/network_topology.svg",
+        "id": "gcp.networkTopology",
+        "name": "Network Topology",
+        "art": "3ddd5de9ac1f1602"
+      },
+      {
+        "key": "onboarding/onboarding.svg",
+        "id": "gcp.onboarding",
+        "name": "Onboarding",
+        "art": "ad14d6a7fbfdcfd7"
+      },
+      {
+        "key": "os_configuration_management/os_configuration_management.svg",
+        "id": "gcp.osConfigurationManagement",
+        "name": "OS Configuration Management",
+        "art": "1540ed6b50152fda"
+      },
+      {
+        "key": "os_inventory_management/os_inventory_management.svg",
+        "id": "gcp.osInventoryManagement",
+        "name": "OS Inventory Management",
+        "art": "c8a0c5221934396a"
+      },
+      {
+        "key": "os_patch_management/os_patch_management.svg",
+        "id": "gcp.osPatchManagement",
+        "name": "OS Patch Management",
+        "art": "a1a06efc701f9d68"
+      },
+      {
+        "key": "partner_interconnect/partner_interconnect.svg",
+        "id": "gcp.partnerInterconnect",
+        "name": "Partner Interconnect",
+        "art": "fa77788c5423d841"
+      },
+      {
+        "key": "partner_portal/partner_portal.svg",
+        "id": "gcp.partnerPortal",
+        "name": "Partner Portal",
+        "art": "3b28a54e0854a7ba"
+      },
+      {
+        "key": "performance_dashboard/performance_dashboard.svg",
+        "id": "gcp.performanceDashboard",
+        "name": "Performance Dashboard",
+        "art": "3db26fa7f1360975"
+      },
+      {
+        "key": "permissions/permissions.svg",
+        "id": "gcp.permissions",
+        "name": "Permissions",
+        "art": "82f67ad0249eb5b6"
+      },
+      {
+        "key": "persistent_disk/persistent_disk.svg",
+        "id": "gcp.persistentDisk",
+        "name": "Persistent Disk",
+        "art": "aede2d916c2d5e14"
+      },
+      {
+        "key": "phishing_protection/phishing_protection.svg",
+        "id": "gcp.phishingProtection",
+        "name": "Phishing Protection",
+        "art": "707573e340144ccc"
+      },
+      {
+        "key": "policy_analyzer/policy_analyzer.svg",
+        "id": "gcp.policyAnalyzer",
+        "name": "Policy Analyzer",
+        "art": "ea122147f3a9939e"
+      },
+      {
+        "key": "premium_network_tier/premium_network_tier.svg",
+        "id": "gcp.premiumNetworkTier",
+        "name": "Premium Network Tier",
+        "art": "54cca0b2961d2e27"
+      },
+      {
+        "key": "private_connectivity/private_connectivity.svg",
+        "id": "gcp.privateConnectivity",
+        "name": "Private Connectivity",
+        "art": "f73e27ade27fea69"
+      },
+      {
+        "key": "private_service_connect/private_service_connect.svg",
+        "id": "gcp.privateServiceConnect",
+        "name": "Private Service Connect",
+        "art": "f082519fdb582665"
+      },
+      {
+        "key": "producer_portal/producer_portal.svg",
+        "id": "gcp.producerPortal",
+        "name": "Producer Portal",
+        "art": "b1627d71cf41eb03"
+      },
+      {
+        "key": "profiler/profiler.svg",
+        "id": "gcp.profiler",
+        "name": "Profiler",
+        "art": "169caa31f6a35092"
+      },
+      {
+        "key": "project/project.svg",
+        "id": "gcp.project",
+        "name": "Project",
+        "art": "ee26536e7984facf"
+      },
+      {
+        "key": "pubsub/pubsub.svg",
+        "id": "gcp.pubSub",
+        "name": "Pub/Sub",
+        "art": "6336264e626a8840"
+      },
+      {
+        "key": "quantum_engine/quantum_engine.svg",
+        "id": "gcp.quantumEngine",
+        "name": "Quantum Engine",
+        "art": "d45d373abd10c466"
+      },
+      {
+        "key": "quotas/quotas.svg",
+        "id": "gcp.quotas",
+        "name": "Quotas",
+        "art": "278c2cc4e0edd77b"
+      },
+      {
+        "key": "real-world_insights/real-world_insights.svg",
+        "id": "gcp.realWorldInsights",
+        "name": "Real-world Insights",
+        "art": "c6e80c9b53e2e031"
+      },
+      {
+        "key": "recommendations_ai/recommendations_ai.svg",
+        "id": "gcp.recommendationsAI",
+        "name": "Recommendations AI",
+        "art": "7179a3f4989fd259"
+      },
+      {
+        "key": "release_notes/release_notes.svg",
+        "id": "gcp.releaseNotes",
+        "name": "Release Notes",
+        "art": "0a47fdf4db2651ea"
+      },
+      {
+        "key": "retail_api/retail_api.svg",
+        "id": "gcp.retailAPI",
+        "name": "Retail API",
+        "art": "4e665f74c70805d2"
+      },
+      {
+        "key": "risk_manager/risk_manager.svg",
+        "id": "gcp.riskManager",
+        "name": "Risk Manager",
+        "art": "84cc5924c2b7829d"
+      },
+      {
+        "key": "runtime_config/runtime_config.svg",
+        "id": "gcp.runtimeConfig",
+        "name": "Runtime Config",
+        "art": "397437458fc49f30"
+      },
+      {
+        "key": "secret_manager/secret_manager.svg",
+        "id": "gcp.secretManager",
+        "name": "Secret Manager",
+        "art": "cda1634ae364702f"
+      },
+      {
+        "key": "security/security.svg",
+        "id": "gcp.security",
+        "name": "Security",
+        "art": "4f4959a65c7545ad"
+      },
+      {
+        "key": "security_command_center/security_command_center.svg",
+        "id": "gcp.securityCommandCenter2",
+        "name": "Security Command Center",
+        "art": "f15625daf32ef5bc"
+      },
+      {
+        "key": "security_health_advisor/security_health_advisor.svg",
+        "id": "gcp.securityHealthAdvisor",
+        "name": "Security Health Advisor",
+        "art": "adce8d4300d5d61b"
+      },
+      {
+        "key": "security_key_enforcement/security_key_enforcement.svg",
+        "id": "gcp.securityKeyEnforcement",
+        "name": "Security Key Enforcement",
+        "art": "757fe38e7b956454"
+      },
+      {
+        "key": "service_discovery/service_discovery.svg",
+        "id": "gcp.serviceDiscovery",
+        "name": "Service Discovery",
+        "art": "0ff27e4a0b3ffef5"
+      },
+      {
+        "key": "speech-to-text/speech-to-text.svg",
+        "id": "gcp.speechToText",
+        "name": "Speech-to-text",
+        "art": "4bfd68471347090c"
+      },
+      {
+        "key": "stackdriver/stackdriver.svg",
+        "id": "gcp.stackdriver",
+        "name": "Stackdriver",
+        "art": "f3111fcb96a07283"
+      },
+      {
+        "key": "standard_network_tier/standard_network_tier.svg",
+        "id": "gcp.standardNetworkTier",
+        "name": "Standard Network Tier",
+        "art": "ab1cc375187add10"
+      },
+      {
+        "key": "stream_suite/stream_suite.svg",
+        "id": "gcp.streamSuite",
+        "name": "Stream Suite",
+        "art": "7e07f882b8c341e1"
+      },
+      {
+        "key": "support/support.svg",
+        "id": "gcp.support",
+        "name": "Support",
+        "art": "0b4297602193be09"
+      },
+      {
+        "key": "tensorflow_enterprise/tensorflow_enterprise.svg",
+        "id": "gcp.tensorflowEnterprise",
+        "name": "TensorFlow Enterprise",
+        "art": "947436df3a12ff9d"
+      },
+      {
+        "key": "text-to-speech/text-to-speech.svg",
+        "id": "gcp.textToSpeech",
+        "name": "Text-to-speech",
+        "art": "6e6e2ee251bf7a22"
+      },
+      {
+        "key": "tools_for_powershell/tools_for_powershell.svg",
+        "id": "gcp.toolsForPowerShell",
+        "name": "Tools for PowerShell",
+        "art": "633e1d884cc40473"
+      },
+      {
+        "key": "trace/trace.svg",
+        "id": "gcp.trace",
+        "name": "Trace",
+        "art": "44e3c3977bf573be"
+      },
+      {
+        "key": "traffic_director/traffic_director.svg",
+        "id": "gcp.trafficDirector",
+        "name": "Traffic Director",
+        "art": "9ee9d3056a75c80c"
+      },
+      {
+        "key": "transfer/transfer.svg",
+        "id": "gcp.transfer",
+        "name": "Transfer",
+        "art": "eb9e750223e5e5b9"
+      },
+      {
+        "key": "transfer_appliance/transfer_appliance.svg",
+        "id": "gcp.transferAppliance",
+        "name": "Transfer Appliance",
+        "art": "54a6fc3a984ac440"
+      },
+      {
+        "key": "user_preferences/user_preferences.svg",
+        "id": "gcp.userPreferences",
+        "name": "User Preferences",
+        "art": "bfb03ca9c834e8d4"
+      },
+      {
+        "key": "vertexai/vertexai.svg",
+        "id": "gcp.vertexAI2",
+        "name": "Vertex AI",
+        "art": "06db67468e0c369c"
+      },
+      {
+        "key": "video_intelligence_api/video_intelligence_api.svg",
+        "id": "gcp.videoIntelligenceAPI",
+        "name": "Video Intelligence API",
+        "art": "a209d6f784476ac2"
+      },
+      {
+        "key": "virtual_private_cloud/virtual_private_cloud.svg",
+        "id": "gcp.virtualPrivateCloud",
+        "name": "Virtual Private Cloud",
+        "art": "14322ee45dde9883"
+      },
+      {
+        "key": "visual_inspection/visual_inspection.svg",
+        "id": "gcp.visualInspection",
+        "name": "Visual Inspection",
+        "art": "b19ae42ed909f93b"
+      },
+      {
+        "key": "vmware_engine/vmware_engine.svg",
+        "id": "gcp.vmwareEngine",
+        "name": "VMware Engine",
+        "art": "2ccc0b9de0cf56f0"
+      },
+      {
+        "key": "web_risk/web_risk.svg",
+        "id": "gcp.webRisk",
+        "name": "Web Risk",
+        "art": "c91100321de22b3e"
+      },
+      {
+        "key": "web_security_scanner/web_security_scanner.svg",
+        "id": "gcp.webSecurityScanner",
+        "name": "Web Security Scanner",
+        "art": "ce511ab8fda6b5fd"
+      },
+      {
+        "key": "workflows/workflows.svg",
+        "id": "gcp.workflows",
+        "name": "Workflows",
+        "art": "9a03a59bcc7f617f"
+      },
+      {
+        "key": "workload_identity_pool/workload_identity_pool.svg",
+        "id": "gcp.workloadIdentityPool",
+        "name": "Workload Identity Pool",
+        "art": "da515adcb6e3aa9c"
+      }
+    ],
+    "legacy": [],
+    "aliases": {}
+  }
+}

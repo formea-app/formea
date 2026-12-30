@@ -1,0 +1,1934 @@
+{
+  "@@locale": "en",
+  "homeBoardHint": "Sticky notes",
+  "homeDiagramHint": "Flowcharts, UML",
+  "homeSketchHint": "Draw freely",
+  "homeNotebookHint": "Handwritten notes",
+  "homeTemplates": "Start from a template",
+  "homeRecent": "Recent",
+  "homeFavorites": "Favourites",
+  "homeTrash": "Trash",
+  "homeEmpty": "Pick a card above to make your first document.",
+  "homeSearch": "Search documents",
+  "homeNoMatch": "Nothing matches “{query}”.",
+  "@homeNoMatch": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "homeInside": "Inside your documents",
+  "homeInsideReading": "Looking inside your documents…",
+  "homeInsideHandwriting": "Still reading your handwriting…",
+  "homeInsideMore": "{count, plural, =1{1 more page} other{{count} more pages}}",
+  "@homeInsideMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTrashNote": "Documents in the trash are deleted after {days} days.",
+  "@homeTrashNote": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTrashEmpty": "The trash is empty.",
+  "homeBack": "Back to the documents",
+  "homeQuickPage": "Quick page",
+  "quickPageTitle": "{date}",
+  "@quickPageTitle": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      }
+    }
+  },
+  "quickPageTitleNumbered": "{title} ({number})",
+  "@quickPageTitleNumbered": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "homeSubjectEmpty": "Make something now and it goes into {name}.",
+  "@homeSubjectEmpty": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeSubjects": "Subjects",
+  "homeAllDocuments": "All",
+  "subjectAdd": "Add subject",
+  "subjectNewTitle": "New subject",
+  "subjectEditTitle": "Edit subject",
+  "subjectNameLabel": "Name",
+  "subjectNameHint": "Maths, History, Chemistry…",
+  "subjectColorLabel": "Colour",
+  "subjectIconLabel": "Icon",
+  "subjectCreate": "Add",
+  "subjectSave": "Save",
+  "subjectRename": "Rename…",
+  "subjectRecolor": "Change colour…",
+  "subjectChangeIcon": "Change icon…",
+  "subjectDelete": "Delete subject…",
+  "subjectDeleteTitle": "Delete “{name}”?",
+  "@subjectDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectDeleteBody": "Its documents are kept and stay in All.",
+  "subjectDeleteAction": "Delete",
+  "subjectIconBook": "Reading",
+  "subjectIconCalculator": "Maths",
+  "subjectIconFlask": "Chemistry",
+  "subjectIconAtom": "Physics",
+  "subjectIconLeaf": "Biology",
+  "subjectIconGlobe": "Geography",
+  "subjectIconLandmark": "History",
+  "subjectIconLanguages": "Languages",
+  "subjectIconPalette": "Art",
+  "subjectIconMusic": "Music",
+  "subjectIconCode": "Computing",
+  "subjectIconDumbbell": "Sport",
+  "entryMoveToSubject": "Move to subject",
+  "entryNoSubject": "No subject",
+  "entryNewSubject": "New subject…",
+  "entryOpen": "Open",
+  "entryRename": "Rename…",
+  "entryDuplicate": "Duplicate",
+  "entryFavorite": "Add to favourites",
+  "entryUnfavorite": "Remove from favourites",
+  "entryTrash": "Move to trash",
+  "entryRestore": "Restore",
+  "entryDelete": "Delete forever",
+  "entryActions": "More actions",
+  "editedJustNow": "Edited just now",
+  "editedMinutes": "Edited {count, plural, =1{1 minute ago} other{{count} minutes ago}}",
+  "@editedMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editedHours": "Edited {count, plural, =1{1 hour ago} other{{count} hours ago}}",
+  "@editedHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editedYesterday": "Edited yesterday",
+  "editedOn": "Edited {date}",
+  "@editedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "untitled": "Untitled",
+  "copyOf": "{title} copy",
+  "@copyOf": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "defaultPageName": "Page 1",
+  "defaultLayerName": "Layer 1",
+  "cmdNew": "New",
+  "cmdOpen": "Open…",
+  "cmdSave": "Save",
+  "cmdSaveAs": "Save As…",
+  "cmdClose": "Close",
+  "cmdImportDrawio": "Import draw.io…",
+  "cmdImportPdf": "Import PDF…",
+  "cmdVersions": "Earlier versions",
+  "versionsEmpty": "Earlier versions of this document appear here as you work.",
+  "versionsFooter": "Kept on this device only. When space runs out, the oldest go first.",
+  "versionPages": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@versionPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "versionRestoreMessage": "Going back keeps the document as it is now in this list.",
+  "versionRestore": "Go back to this version",
+  "versionOpenCopy": "Open as a copy",
+  "versionFailed": "That version could not be opened. The document did not change.",
+  "cmdFind": "Find…",
+  "cmdPresent": "Present",
+  "importedPageName": "Page {number}",
+  "@importedPageName": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "cmdInsertImage": "Picture…",
+  "cmdHome": "Home",
+  "cmdSettings": "Settings…",
+  "cmdAbout": "About {appName}",
+  "@cmdAbout": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "menuFile": "File",
+  "menuEdit": "Edit",
+  "menuInsert": "Insert",
+  "menuArrange": "Arrange",
+  "menuView": "View",
+  "menuWindow": "Window",
+  "menuHelp": "Help",
+  "menuOpenRecent": "Open Recent",
+  "menuNoRecent": "No recent files",
+  "menuExport": "Export",
+  "exportEditable": "Editable in Formea",
+  "exportEditableDetail": "Also keeps the document inside the picture, even what is covered.",
+  "exportDrawioDetail": "Every page, to go on editing there. Handwriting goes as pictures.",
+  "menuButton": "Menu",
+  "tabClose": "Close {title}",
+  "@tabClose": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tabUnsaved": "Not saved yet",
+  "statusSaving": "Saving…",
+  "bannerSaveFailed": "“{title}” could not be saved. Your changes are still here.",
+  "@bannerSaveFailed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerRetry": "Try again",
+  "bannerSaveCopy": "Save a copy…",
+  "renameTitle": "Rename",
+  "renameLabel": "Title",
+  "renameConfirm": "Rename",
+  "dialogCancel": "Cancel",
+  "deleteForeverTitle": "Delete forever?",
+  "deleteForeverBody": "“{name}” will be deleted and cannot be recovered.",
+  "@deleteForeverBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteForeverAction": "Delete",
+  "importTitle": "Import a draw.io file?",
+  "importBody": "“{name}” is a draw.io diagram. Import it as a new document?",
+  "@importBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "importAction": "Import",
+  "importWarningsTitle": "Imported with differences",
+  "importKeptNote": "What you do not change goes back to draw.io as it was, even what is not shown here.",
+  "importWarningsIntro": "Some things look different from the original:",
+  "importWarningsOk": "OK",
+  "importSummaryTitle": "{imported} of {total} files imported",
+  "@importSummaryTitle": {
+    "placeholders": {
+      "imported": {
+        "type": "int",
+        "example": "5"
+      },
+      "total": {
+        "type": "int",
+        "example": "7"
+      }
+    }
+  },
+  "importSummaryWhere": "What was imported is in your library.",
+  "warnUnknownShape": "Shapes with no equivalent, drawn as rectangles",
+  "warnApproximatedShape": "Shapes drawn with the closest equivalent",
+  "warnUnsupportedStyle": "Style settings that were simplified",
+  "warnUnsupportedArrow": "Arrow heads replaced by the closest one",
+  "warnUnresolvedEndpoint": "Connector ends left unattached",
+  "warnDroppedLink": "Links that are not web addresses, which do not open here",
+  "warnExternalImage": "Pictures from the web, kept as placeholders",
+  "warnUnreadableImage": "Pictures that could not be read",
+  "warnMisplacedCell": "Elements moved to the first layer",
+  "warnDroppedContent": "Content that is not shown here",
+  "warnHiddenContent": "Hidden in the original: still hidden, but included in the copies you send",
+  "warnUnreadablePage": "Pages that could not be read, imported empty",
+  "openLinkTitle": "Open {site} in the browser?",
+  "@openLinkTitle": {
+    "placeholders": {
+      "site": {
+        "type": "String",
+        "example": "example.com"
+      }
+    }
+  },
+  "openLinkAction": "Open",
+  "warnMissingIcons": "Icons shown as boxes until you add their library",
+  "settingsTitle": "Settings",
+  "settingsAppearance": "Appearance",
+  "themeSystem": "Like the system",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsLanguage": "Language",
+  "languageSystem": "Like the system",
+  "languageEnglish": "English",
+  "languageSpanish": "Español",
+  "settingsNewDocuments": "New documents start as",
+  "settingsPen": "Draw only with the pen",
+  "settingsPenHint": "When a pen is used, fingers move the board and select instead of drawing.",
+  "settingsRest": "Rest your hand while writing",
+  "settingsRestHint": "For a finger or a stylus without a battery. With the pen or the eraser in hand only one touch counts, so your hand can lie on the screen. To move the page, choose Select first.",
+  "settingsHold": "Draw and hold",
+  "settingsHoldHint": "Hold still at the end of a stroke and a rough line or shape becomes a neat one.",
+  "settingsScribble": "Scribble to erase",
+  "settingsScribbleHint": "Go back and forth over what you wrote and it is gone. The pencil and the highlighter never erase.",
+  "backupSection": "Backup",
+  "backupAll": "Back up everything…",
+  "backupRestore": "Restore a backup…",
+  "backupHint": "Every document in one file, which you keep wherever you like. Free, with no account. Restoring only adds: nothing you have here is replaced or deleted. It does not include earlier versions.",
+  "backupBusy": "Working…",
+  "backupDone": "Backup saved",
+  "backupCount": "Documents in the backup: {count}",
+  "@backupCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "backupLeftOut": "Could not be read and are missing from it: {count}",
+  "@backupLeftOut": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "restoreDone": "Backup restored",
+  "restoreAdded": "Documents added: {count}",
+  "@restoreAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "restoreAlready": "Already here, unchanged: {count}",
+  "@restoreAlready": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "restoreLeftOut": "Could not be added: {count}",
+  "@restoreLeftOut": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "restoreNotABackup": "There are no Formea documents in “{name}”.",
+  "@restoreNotABackup": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "backup.zip"
+      }
+    }
+  },
+  "backupFailed": "That did not work. Check that there is free space and try again.",
+  "settingsDone": "Done",
+  "aboutBody": "Boards and diagrams on an endless canvas. No account needed: your documents stay on this device.",
+  "noticeSaveFailed": "“{title}” could not be saved.",
+  "@noticeSaveFailed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeNotABoardFile": "“{name}” is not a document this app can open.",
+  "@noticeNotABoardFile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeCorruptFile": "“{name}” is damaged and could not be opened.",
+  "@noticeCorruptFile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeNeedsNewerApp": "“{name}” was made with a newer version. Update the app to open it.",
+  "@noticeNeedsNewerApp": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeUnreadableFile": "“{name}” could not be read. It may have been moved or deleted.",
+  "@noticeUnreadableFile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeNotDrawio": "“{name}” is not a draw.io diagram.",
+  "@noticeNotDrawio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticePictureOnly": "“{name}” is only a picture: it was saved without its document inside.",
+  "@noticePictureOnly": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "network.png"
+      }
+    }
+  },
+  "noticeMalformedDrawio": "“{name}” is damaged and could not be imported.",
+  "@noticeMalformedDrawio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDrawioTooLarge": "“{name}” is too large to import.",
+  "@noticeDrawioTooLarge": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticePdfUnreadable": "Couldn’t open the PDF “{name}”.",
+  "@noticePdfUnreadable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticePdfPassword": "The PDF “{name}” has a password. Remove it and import it again.",
+  "@noticePdfPassword": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticePdfTooLarge": "The PDF “{name}” is too large to import.",
+  "@noticePdfTooLarge": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeExported": "Exported.",
+  "noticeExportFailed": "The export failed.",
+  "noticeUndoPartial": "Some changes could not be undone.",
+  "noticeRedoPartial": "Some changes could not be redone.",
+  "noticeRestHand": "Your hand can rest on the screen while you write.",
+  "noticeRestHandAction": "Turn on",
+  "presentKeepTitle": "Keep what you wrote?",
+  "presentKeepVersions": "If you discard it, it stays in “Earlier versions”.",
+  "presentKeepUndo": "If you discard it, Undo brings it back.",
+  "presentKeep": "Keep",
+  "presentDiscard": "Discard what I wrote",
+  "outsideUnsupported": "{count, plural, =1{1 item could not be brought in.} other{{count} items could not be brought in.}} {detail}",
+  "@outsideUnsupported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "outsideUnreadableImage": "{count, plural, =1{1 picture could not be read.} other{{count} pictures could not be read.}} {detail}",
+  "@outsideUnreadableImage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "outsideUnconvertedImage": "{count, plural, =1{1 picture is in a format this device cannot convert.} other{{count} pictures are in a format this device cannot convert.}} {detail}",
+  "@outsideUnconvertedImage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "outsideImageTooLarge": "{count, plural, =1{1 picture is too large.} other{{count} pictures are too large.}}",
+  "@outsideImageTooLarge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "outsidePasteTooLarge": "That was too much to bring in at once; part of it was left out.",
+  "outsideTooManyPictures": "{count, plural, =1{1 picture was left out: too many at once.} other{{count} pictures were left out: too many at once.}}",
+  "@outsideTooManyPictures": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "outsideTextTruncated": "The text was too long and was cut.",
+  "outsideNewerClipboard": "This was copied from a newer version and cannot be pasted here.",
+  "outsideFailed": "{count, plural, =1{1 item could not be brought in because of a problem in the app.} other{{count} items could not be brought in because of a problem in the app.}} {detail}",
+  "@outsideFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tplClassDiagram": "Class diagram",
+  "tplSequence": "Sequence",
+  "tplFlowchart": "Flowchart",
+  "tplClientServer": "Client and server",
+  "tplErModel": "Data model",
+  "tplNetwork": "Network",
+  "tplCircuit": "Circuit",
+  "tplBrainstorm": "Brainstorm",
+  "tplKanban": "Task board",
+  "tplRetrospective": "Retrospective",
+  "tplClassEntity": "Entity",
+  "tplClassEntityBody": "+ id: Id\n+ created: Date",
+  "tplClassUser": "User",
+  "tplClassUserBody": "+ name: Text\n+ email: Text\n---\n+ placeOrder()",
+  "tplClassOrder": "Order",
+  "tplClassOrderBody": "+ total: Number\n+ status: Text\n---\n+ pay()",
+  "tplClassPlaces": "places",
+  "tplSeqUser": "User",
+  "tplSeqApp": "App",
+  "tplSeqServer": "Server",
+  "tplSeqRequest": "Open the list",
+  "tplSeqQuery": "Get items",
+  "tplSeqResult": "Items",
+  "tplSeqResponse": "Show the list",
+  "tplFlowStart": "Start",
+  "tplFlowStep": "Do the work",
+  "tplFlowCheck": "Is it right?",
+  "tplFlowFix": "Fix it",
+  "tplFlowEnd": "Done",
+  "tplYes": "Yes",
+  "tplNo": "No",
+  "tplCsClient": "Client",
+  "tplCsBalancer": "Load balancer",
+  "tplCsServer": "Server",
+  "tplCsCache": "Cache",
+  "tplCsDatabase": "Database",
+  "tplErCustomer": "Customer",
+  "tplErCustomerBody": "PK id\nname\nemail",
+  "tplErOrder": "Order",
+  "tplErOrderBody": "PK id\nFK customer_id\ntotal",
+  "tplErPlaces": "places",
+  "tplNetInternet": "Internet",
+  "tplNetFirewall": "Firewall",
+  "tplNetRouter": "Router",
+  "tplNetSwitch": "Switch",
+  "tplNetServer": "Server",
+  "tplNetLaptop": "Laptop",
+  "tplBrainTopic": "Main topic",
+  "tplBrainIdea": "Idea {n}",
+  "@tplBrainIdea": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tplKanbanTodo": "To do",
+  "tplKanbanDoing": "Doing",
+  "tplKanbanDone": "Done",
+  "tplKanbanTask": "Task {n}",
+  "@tplKanbanTask": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tplRetroWell": "Went well",
+  "tplRetroImprove": "To improve",
+  "tplRetroActions": "Actions",
+  "tplRetroNote": "Add a note",
+  "libManagerTitle": "Shape libraries",
+  "libManagerShapes": "{count, plural, =1{1 shape} other{{count} shapes}}",
+  "@libManagerShapes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "libManagerIcons": "{count, plural, =1{1 icon} other{{count} icons}}",
+  "@libManagerIcons": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "libManagerRelease": "Release {release}",
+  "@libManagerRelease": {
+    "placeholders": {
+      "release": {
+        "type": "String"
+      }
+    }
+  },
+  "libManagerAddHeading": "Add a library from the official download",
+  "libManagerAddIntro": "These icon sets are built on this device from the zip their owner publishes.",
+  "libManagerAdd": "Add…",
+  "libManagerUpdate": "Update…",
+  "libManagerRemove": "Remove",
+  "libManagerRemoveTitle": "Remove {name}?",
+  "@libManagerRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "libManagerRemoveBody": "Its icons leave the shapes panel, and documents that use them show placeholders until you add it again.",
+  "libManagerRemoveFailed": "{name} could not be removed.",
+  "@libManagerRemoveFailed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "packImportTitle": "Add {name}",
+  "@packImportTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "packUpdateTitle": "Update {name}",
+  "@packUpdateTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "packImportStepDownload": "Download the icon package from its owner's website.",
+  "packImportOpenPage": "Open the download page",
+  "packImportCopyAddress": "Copy address",
+  "packImportCopied": "Address copied",
+  "packImportOpenFailed": "The browser could not be opened. Copy the address and open it yourself.",
+  "packImportStepChoose": "Choose the zip file you downloaded. If the icons come in several zip files, choose them all at once.",
+  "packImportChoose": "Choose zip files…",
+  "packImportBuilding": "Building the library…",
+  "packImportAdded": "{count, plural, =1{Added 1 icon to the shapes panel.} other{Added {count} icons to the shapes panel.}}",
+  "@packImportAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "packImportNotThisDownload": "These files are not the {name} icon download. Choose the zip from the owner's page.",
+  "@packImportNotThisDownload": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "packImportUnreadable": "“{file}” is not a zip file that can be read.",
+  "@packImportUnreadable": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "packImportFailed": "The library could not be built or saved.",
+  "packImportLocal": "The library is built on this device. Nothing is uploaded.",
+  "packImportDone": "Done",
+  "packImportLocalWeb": "The library is built in this browser and stays in it. Nothing is uploaded.",
+  "homeTitle": "Documents",
+  "homeMore": "More",
+  "homeNewTooltip": "New document",
+  "homeAllTemplates": "All templates",
+  "menuOpenDocuments": "Open documents",
+  "menuLibraries": "Shape libraries…",
+  "docActions": "Document actions",
+  "dialogOk": "OK",
+  "aboutLicenses": "Licences",
+  "licensesTitle": "Licences",
+  "settingsPenSection": "Pen",
+  "plusTitle": "{plan}",
+  "@plusTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusHeadline": "Everything, without limits",
+  "plusReasonPapers": "This paper is part of {plan}",
+  "@plusReasonPapers": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusReasonCovers": "This cover is part of {plan}",
+  "@plusReasonCovers": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusReasonTemplates": "Ready-made templates are part of {plan}",
+  "@plusReasonTemplates": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusReasonLibraries": "Importing libraries is part of {plan}",
+  "@plusReasonLibraries": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusReasonShapes": "Your own shapes are part of {plan}",
+  "@plusReasonShapes": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusBenefitPapers": "Every paper and cover",
+  "plusBenefitPapersDetail": "Cornell, planners, music, engineering and more",
+  "plusBenefitTemplates": "Ready-made templates",
+  "plusBenefitTemplatesDetail": "Class diagrams, flowcharts, networks, kanban and more",
+  "plusBenefitLibraries": "Import shape libraries",
+  "plusBenefitLibrariesDetail": "Bring in libraries made by others, or make your own shapes",
+  "plusOfferYearly": "Yearly",
+  "plusOfferMonthly": "Monthly",
+  "plusOfferLifetime": "Forever",
+  "plusPriceYearly": "{price} a year",
+  "@plusPriceYearly": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "US$19.99"
+      }
+    }
+  },
+  "plusPriceMonthly": "{price} a month",
+  "@plusPriceMonthly": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "US$2.99"
+      }
+    }
+  },
+  "plusPriceLifetime": "{price}, paid once",
+  "@plusPriceLifetime": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "US$49.99"
+      }
+    }
+  },
+  "plusTrialBadge": "{days, plural, one{{days} day free} other{{days} days free}}",
+  "@plusTrialBadge": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "7"
+      }
+    }
+  },
+  "plusBuy": "Continue",
+  "plusRestore": "Restore purchases",
+  "plusTerms": "Subscriptions renew until you cancel.",
+  "plusPreviewNote": "Preview: nothing is charged.",
+  "plusDodoNote": "Payments are processed by Dodo Payments, our reseller and merchant of record.",
+  "plusManageEmailed": "We sent you an email with the link to manage your subscription.",
+  "plusManageFromReceipt": "Open the link in your Dodo Payments receipt email to manage your subscription, or write to support.",
+  "plusUnavailable": "The store cannot be reached right now. Try again in a moment.",
+  "plusOpenCheckout": "Open the payment page",
+  "plusRetry": "Try again",
+  "plusFailed": "The purchase could not be completed.",
+  "plusNothingToRestore": "There are no earlier purchases on this account.",
+  "plusActiveTitle": "{plan} is active",
+  "@plusActiveTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusActiveBody": "Thank you. Everything is unlocked on this device.",
+  "plusDone": "Done",
+  "settingsPlanFree": "Free plan",
+  "settingsPlanSee": "See {plan}",
+  "@settingsPlanSee": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "audioTitle": "Recordings",
+  "audioRecord": "Record",
+  "audioStop": "Stop recording",
+  "audioHint": "The sound is saved with this page.",
+  "audioEmpty": "Nothing recorded on this page yet.",
+  "audioPlay": "Play",
+  "audioPause": "Pause",
+  "audioDelete": "Delete recording",
+  "audioPosition": "Position in the recording",
+  "audioDenied": "Allow the microphone in the system settings to record.",
+  "audioUnavailable": "This device cannot record sound.",
+  "audioSaved": "Recording saved to this page",
+  "pageTextTitle": "Text of this page",
+  "pageTextReading": "Reading the page…",
+  "pageTextEmpty": "No text was found on this page.",
+  "pageTextFailed": "The page could not be read.",
+  "pageTextRetry": "Try again",
+  "pageTextHint": "Read on this device. Check it before you use it.",
+  "pageTextCopy": "Copy text",
+  "pageTextCopied": "Text copied",
+  "cmdAiCreate": "Create with AI…",
+  "cmdAiOrganize": "Organize with AI…",
+  "cmdAiComplete": "Complete with AI…",
+  "plusReasonAi": "AI in your documents is part of {plan}",
+  "@plusReasonAi": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "aiDoneCreate": "Added. One Undo removes it.",
+  "aiDoneOrganize": "Page organized. One Undo puts it back.",
+  "aiDoneComplete": "Text completed. One Undo removes it.",
+  "aiDoneShape": "Added to My shapes.",
+  "aiShapeTitle": "Create shape with AI",
+  "aiShapeAction": "Create shape",
+  "aiShapePromptLabel": "Describe the shape",
+  "aiShapePromptHint": "A centrifugal pump, a ball valve, a rack server, a simple lightning logo…",
+  "aiShapeNameLabel": "Name",
+  "aiShapeAdd": "Add to My shapes",
+  "aiShapeAddInsert": "Add and insert",
+  "aiShapeAgain": "Try another",
+  "aiShapePreviewNote": "It follows your document's colours and connects like any shape.",
+  "shapesAdded": "{count, plural, =1{1 shape added to My shapes.} other{{count} shapes added to My shapes.}}",
+  "@shapesAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shapesPartsLeftOut": "Text and pictures in the files were left out.",
+  "shapeUploadNoDrawing": "“{name}” has no drawing to keep: only lines and filled areas become a shape.",
+  "@shapeUploadNoDrawing": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shapeUploadTooLarge": "“{name}” is too detailed to be a shape.",
+  "@shapeUploadTooLarge": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shapeUploadUnreadable": "“{name}” is not an SVG drawing.",
+  "@shapeUploadUnreadable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shapeUploadFailed": "My shapes could not be saved.",
+  "myShapesTitle": "My shapes",
+  "myShapesRename": "Rename",
+  "myShapesRemove": "Remove",
+  "myShapesRemoveTitle": "Remove “{name}”?",
+  "@myShapesRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "myShapesRemoveBody": "It leaves My shapes. Documents that use it keep it.",
+  "myShapesNone": "No shapes yet.",
+  "aiRemaining": "{count, plural, =0{No AI actions left this month.} =1{1 AI action left this month.} other{{count} AI actions left this month.}}",
+  "@aiRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "87"
+      }
+    }
+  },
+  "aiSignedOut": "Sign in again to use the AI.",
+  "aiNeedsPlus": "The AI needs {plan}.",
+  "@aiNeedsPlus": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "aiLimitReached": "You have used all of this month's AI actions. They renew next month.",
+  "aiDeclined": "The AI declined this request. Try wording it differently.",
+  "aiIncomplete": "The answer came back incomplete. Try a smaller request.",
+  "aiTooLarge": "There is too much text to send. Try a shorter one.",
+  "aiSlowDown": "Too many requests in a minute. Wait a moment and try again.",
+  "aiBusy": "The AI is busy right now. Try again in a few minutes.",
+  "aiUnavailable": "The AI is not available right now. Try again later.",
+  "aiNetwork": "No connection to the server. Check your internet and try again.",
+  "aiBadAnswer": "The AI's answer could not be used. Try again.",
+  "aiPlanPending": "Your {plan} purchase is still reaching your account. Try again in a minute.",
+  "@aiPlanPending": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "aiNothingToOrganize": "There are no notes with text on this page to organize.",
+  "aiNothingToComplete": "Select one text to complete.",
+  "aiCreateTitle": "Create with AI",
+  "aiCreateAction": "Create",
+  "aiOrganizeTitle": "Organize with AI",
+  "aiOrganizeAction": "Organize",
+  "aiCompleteTitle": "Complete with AI",
+  "aiCompleteAction": "Continue writing",
+  "aiCreatePromptLabel": "Describe what to draw",
+  "aiCreatePromptHint": "A heart, a house with a tree, or a web app with a login and a database",
+  "aiPreparing": "Reading the page…",
+  "aiOrganizeSummary": "{count, plural, =1{1 note of this page will be put in order with section titles. Nothing is deleted.} other{{count} notes of this page will be put in order with section titles. Nothing is deleted.}}",
+  "@aiOrganizeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "87"
+      }
+    }
+  },
+  "aiCompleteSummary": "The selected text will be continued after what it already says.",
+  "aiWorking": "The AI is working on it…",
+  "aiPrivacyNote": "What you send goes to {app}'s AI service to be answered. Check what it writes.",
+  "@aiPrivacyNote": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Formea"
+      }
+    }
+  },
+  "aiTryAgain": "Try again",
+  "accountProblemNetwork": "No connection to the server. Check your internet and try again.",
+  "accountProblemCredentials": "The e-mail or the password is not right.",
+  "accountProblemEmailTaken": "There is already an account with this e-mail. Sign in instead.",
+  "accountProblemEmail": "This e-mail does not look right.",
+  "accountPasswordHint": "{count, plural, other{At least {count} characters.}}",
+  "@accountPasswordHint": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "accountProblemSlowDown": "Too many tries. Wait a moment and try again.",
+  "accountProblemSignedOut": "Your session ended. Sign in again.",
+  "accountProblemUnavailable": "The server could not do it right now. Try again later.",
+  "accountSignedInNotice": "You are signed in.",
+  "accountName": "Name",
+  "accountEmail": "E-mail",
+  "accountPassword": "Password",
+  "accountShowPassword": "Show password",
+  "accountHidePassword": "Hide password",
+  "accountIntro": "An account lets you use the AI of {plan}. Your documents stay on this device.",
+  "@accountIntro": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "accountSignInTab": "Sign in",
+  "accountCreateTab": "Create account",
+  "accountSignInTitle": "Sign in",
+  "accountCreateTitle": "Create an account",
+  "accountSignInAction": "Sign in",
+  "accountCreateAction": "Create account",
+  "accountDeletedNotice": "Your account was deleted.",
+  "accountDeleteTitle": "Delete account",
+  "accountDeleteBody": "The account {email}, your projects in the cloud, their files and your place in projects shared with you are deleted for good. Documents on this device are not touched.",
+  "@accountDeleteBody": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "ana@example.com"
+      }
+    }
+  },
+  "accountDeleteStore": "Deleting the account does not cancel a {plan} subscription bought in the App Store or Google Play. Cancel it in the store's subscription settings:",
+  "@accountDeleteStore": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "accountStoreApple": "App Store subscriptions",
+  "accountStoreGoogle": "Google Play subscriptions",
+  "accountDeleteAction": "Delete my account",
+  "settingsAccountSection": "Account",
+  "settingsAccountFooter": "An account is needed for the AI of {plan}. Your documents stay on this device.",
+  "@settingsAccountFooter": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "settingsAccountSignIn": "Sign in or create an account",
+  "settingsAccountSignOut": "Sign out",
+  "settingsAccountDelete": "Delete account…",
+  "plusBenefitAi": "AI that draws and organizes for you",
+  "plusBenefitAiDetail": "Drawings and diagrams from a description, notes put in sections, texts continued",
+  "cloudSection": "Cloud copy",
+  "cloudStatusSynced": "Up to date",
+  "cloudStatusSyncing": "Syncing…",
+  "cloudStatusOffline": "Offline",
+  "cloudStatusNeedsPlus": "Needs {plan}",
+  "@cloudStatusNeedsPlus": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "cloudStatusTooltip": "Cloud copy: {state}",
+  "@cloudStatusTooltip": {
+    "placeholders": {
+      "state": {
+        "type": "String",
+        "example": "Up to date"
+      }
+    }
+  },
+  "cloudFooterOn": "Your documents are copied to the cloud and appear on your other devices signed in to this account. They stay on this device too, and you can keep working offline.",
+  "cloudFooterOffline": "Changes are kept on this device and go to the cloud when you are back online.",
+  "cloudFooterNeedsPlus": "With {plan}, your documents are copied to the cloud and appear on your other devices. Projects others share with you stay in step without it.",
+  "@cloudFooterNeedsPlus": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "cloudJoin": "Join a shared project…",
+  "cloudNoticeRefused": "A change to “{title}” could not be saved in the cloud and was undone.",
+  "@cloudNoticeRefused": {
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Plan"
+      }
+    }
+  },
+  "cloudNoticeRemoved": "“{title}” is no longer shared with you. It stays on this device.",
+  "@cloudNoticeRemoved": {
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Plan"
+      }
+    }
+  },
+  "cloudNoticeOwnerNeedsPlus": "Changes to “{title}” wait until its owner has {plan} again.",
+  "@cloudNoticeOwnerNeedsPlus": {
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Plan"
+      },
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "shareMenu": "Share link…",
+  "sendPdf": "Send as PDF…",
+  "savePdf": "Save as PDF…",
+  "sendCopy": "Send a copy…",
+  "sendCopyDetail": "The whole document in a .formea file, to edit in Formea. No account needed.",
+  "shareIntro": "Send a link and work on the same document together. Everyone sees the changes.",
+  "shareSendLink": "Share link",
+  "shareHaveAccount": "I already have an account",
+  "shareMe": "You",
+  "shareProblemPlanPending": "We are confirming your {plan} with the store. Try again in a minute: you will not be charged again.",
+  "@shareProblemPlanPending": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "joinInvitedIntro": "You were invited to a shared document. Join to open it and see its changes as they happen.",
+  "shareUnnamed": "Someone",
+  "shareTitle": "Share",
+  "shareNeedsPlus": "Sharing your documents needs {plan}. Projects others share with you are free to join.",
+  "@shareNeedsPlus": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "shareRoleEdit": "Can edit",
+  "shareRoleView": "Can view",
+  "shareRoleOwner": "Owner",
+  "shareCopyLink": "Copy link",
+  "shareLinkCopied": "Link copied.",
+  "shareLinkFooter": "Anyone with the link can join, for free. It works for 7 days and up to 10 people.",
+  "shareRevoke": "Turn off links",
+  "shareRevoked": "Links turned off. People already in stay.",
+  "sharePeopleSection": "People",
+  "shareYou": "{name} (you)",
+  "@shareYou": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ana"
+      }
+    }
+  },
+  "shareRemoveTitle": "Remove {name}?",
+  "@shareRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ana"
+      }
+    }
+  },
+  "shareRemoveBody": "They keep the copy on their device but no longer see changes.",
+  "shareRemoveAction": "Remove",
+  "shareViewOnly": "You can view this project. Its owner can let you edit it.",
+  "shareLeave": "Leave project",
+  "shareLeaveTitle": "Leave this project?",
+  "shareLeaveBody": "The document stays on this device, without the changes others make from now on.",
+  "shareDelete": "Delete cloud copy",
+  "shareDeleteTitle": "Delete the cloud copy?",
+  "shareDeleteBody": "The project and its files leave the cloud for everyone in it. The document stays on this device, and on theirs.",
+  "shareDeleteAction": "Delete",
+  "shareProblemNetwork": "Cannot reach the cloud. Try again when you are online.",
+  "shareProblemOwnerNeedsPlus": "Its owner needs {plan} for people to join.",
+  "@shareProblemOwnerNeedsPlus": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "shareProblemNotOwner": "Only the project’s owner can do that.",
+  "shareProblemBadLink": "That is not an invitation link.",
+  "shareProblemExpired": "That link has expired or was turned off.",
+  "shareProblemFull": "This project has reached its limit.",
+  "joinTitle": "Join a project",
+  "joinIntro": "Paste the invitation link someone sent you.",
+  "joinField": "Invitation link",
+  "joinAction": "Join",
+  "joinDone": "You joined. The document appears in your library in a moment.",
+  "plusBenefitCloud": "Cloud copy on all your devices",
+  "plusBenefitCloudDetail": "Your documents, with their PDFs, pictures and recordings, in step everywhere",
+  "plusBenefitShare": "Share by link",
+  "plusBenefitShareDetail": "Invite people to view or edit; they join for free",
+  "aiBarLabel": "AI",
+  "aiBarTooltip": "Ask the AI",
+  "plusGet": "Get {plan}",
+  "@plusGet": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "settingsHelpSection": "Help",
+  "feedbackMenu": "Send feedback",
+  "feedbackTitle": "Send feedback",
+  "feedbackKindLabel": "What is it about?",
+  "feedbackKindBug": "Bug",
+  "feedbackKindIdea": "Idea",
+  "feedbackKindOther": "Other",
+  "feedbackTextLabel": "Your message",
+  "feedbackPlaceholderBug": "What happened, and what did you expect?",
+  "feedbackPlaceholderIdea": "What would you like to be able to do?",
+  "feedbackPlaceholderOther": "Tell us anything.",
+  "feedbackSentAlong": "Sent with your message: the app version, the platform and the language. Nothing else about you.",
+  "feedbackSentAlongSignedIn": "Sent with your message: the app version, the platform, the language and your account, so we know it is yours.",
+  "feedbackSend": "Send",
+  "feedbackRetry": "Retry",
+  "feedbackThanks": "Thanks! We read every message.",
+  "feedbackErrorSlowDown": "You have sent several messages in a short time. Try again later.",
+  "feedbackErrorNetwork": "Could not reach the server. Check your connection and retry.",
+  "feedbackErrorUnavailable": "The message could not be sent right now. Retry in a moment.",
+  "feedbackErrorText": "The message is empty or too long.",
+  "feedbackCount": "{count} / {max}",
+  "@feedbackCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "plusSaveBadge": "Save {percent}%",
+  "@plusSaveBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "int",
+        "example": "44"
+      }
+    }
+  },
+  "plusPerMonthEquivalent": "Equals {price} a month",
+  "@plusPerMonthEquivalent": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "US$1.67"
+      }
+    }
+  },
+  "plusStartTrial": "{days, plural, one{Start {days}-day free trial} other{Start {days}-day free trial}}",
+  "@plusStartTrial": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "7"
+      }
+    }
+  },
+  "plusTrialThenYearly": "{days, plural, one{Free for {days} day, then {price} per year. Cancel anytime.} other{Free for {days} days, then {price} per year. Cancel anytime.}}",
+  "@plusTrialThenYearly": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "7"
+      },
+      "price": {
+        "type": "String",
+        "example": "US$19.99"
+      }
+    }
+  },
+  "plusTrialThenMonthly": "{days, plural, one{Free for {days} day, then {price} per month. Cancel anytime.} other{Free for {days} days, then {price} per month. Cancel anytime.}}",
+  "@plusTrialThenMonthly": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "7"
+      },
+      "price": {
+        "type": "String",
+        "example": "US$2.99"
+      }
+    }
+  },
+  "plusLifetimeNote": "One payment. Yours forever.",
+  "plusTermsOfUse": "Terms of use",
+  "plusPrivacyPolicy": "Privacy policy",
+  "plusReasonCloud": "Cloud backup is part of {plan}",
+  "@plusReasonCloud": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "welcomeSkip": "Skip",
+  "welcomeNext": "Next",
+  "welcomeStart": "Start",
+  "welcomePageOf": "Page {page} of {count}",
+  "@welcomePageOf": {
+    "placeholders": {
+      "page": {
+        "type": "int",
+        "example": "1"
+      },
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "welcomeToolsTitle": "Notes, whiteboard and diagrams in one place",
+  "welcomeToolsBody": "Handwritten notebooks, a free-form whiteboard and engineering diagrams, in the same app.",
+  "welcomeYoursTitle": "Your documents are yours",
+  "welcomeYoursUnlimited": "Unlimited and free on this device",
+  "welcomeYoursExport": "PDF and every export included",
+  "welcomeYoursNoAccount": "No account needed",
+  "welcomePlusTitleTrial": "Try {plan} free",
+  "@welcomePlusTitleTrial": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "welcomePlusTitle": "There is more with {plan}",
+  "@welcomePlusTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "welcomePlusTemplates": "Templates, papers and covers",
+  "welcomePlusNote": "It is optional. Everything else stays free.",
+  "welcomeSeePlan": "See the plan",
+  "welcomeContinueFree": "Continue free",
+  "backupNudgeTitle": "{count, plural, one{Your {count} document lives only on this device} other{Your {count} documents live only on this device}}",
+  "@backupNudgeTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "backupNudgeBody": "Keep a free copy of them all in one file, with no account.",
+  "backupNudgeCloud": "Cloud copy with {plan}",
+  "@backupNudgeCloud": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "backupNudgeDismiss": "Don't show this again",
+  "cmdExportVideo": "Video…",
+  "videoTitle": "Export video",
+  "videoFormat": "Format",
+  "videoFormatVertical": "Vertical",
+  "videoFormatHorizontal": "Horizontal",
+  "videoFormatSquare": "Square",
+  "videoLength": "Length",
+  "videoSeconds": "{count} s",
+  "@videoSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoMinutes": "{count} min",
+  "@videoMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoHand": "Hand",
+  "videoHandHand": "Hand",
+  "videoHandPen": "Pen only",
+  "videoHandNone": "None",
+  "videoWatermark": "Made with {app}",
+  "@videoWatermark": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Formea"
+      }
+    }
+  },
+  "videoFreeNote": "Free videos: up to {seconds} s in 720p, on the whiteboard, with a small “{mark}”. Try everything in the preview; {plan} makes it in 1080p without the mark.",
+  "@videoFreeNote": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      },
+      "mark": {
+        "type": "String",
+        "example": "Made with Formea"
+      },
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "videoEmpty": "This page is empty, so there is nothing to draw yet.",
+  "videoMake": "Make video",
+  "videoWorking": "Making the video… {percent} %",
+  "@videoWorking": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "videoDone": "Your video is ready.",
+  "videoShare": "Share",
+  "videoSave": "Save…",
+  "videoSaveToPhotos": "Save to Photos",
+  "videoSavedToPhotos": "Saved to Photos.",
+  "videoPhotosFailed": "The video could not be saved to Photos. Check that the app may add photos in Settings.",
+  "videoFailed": "The video could not be made on this device.",
+  "videoRetry": "Try again",
+  "videoBoard": "Board",
+  "videoBoardWhite": "Whiteboard",
+  "videoBoardChalk": "Chalkboard",
+  "videoBoardGlass": "Glass",
+  "videoBoardGreen": "Green screen",
+  "videoBoardGreenHint": "A flat green background, to put the drawing over other footage in your editor.",
+  "videoTool": "Tool",
+  "videoToolPen": "Pen",
+  "videoToolMarker": "Marker",
+  "videoToolChalk": "Chalk",
+  "videoToolPencil": "Pencil",
+  "videoSkin": "Skin tone",
+  "videoSkinTone": "Skin tone {number}",
+  "@videoSkinTone": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "videoSleeve": "Sleeve",
+  "videoSleeveColor": "Sleeve {number}",
+  "@videoSleeveColor": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "videoSleeveNone": "No sleeve",
+  "videoLeftHanded": "Left hand",
+  "videoPages": "Pages",
+  "videoPagesCurrent": "This page",
+  "videoPagesAll": "All pages",
+  "videoClean": "Remove watermark",
+  "videoPlanChalk": "Your video with the chalkboard and no watermark",
+  "videoPlanGlass": "Your video with the glass board and no watermark",
+  "videoPlanGreen": "Your video with the green screen and no watermark",
+  "videoPlanHand": "Your video with the hand you chose and no watermark",
+  "videoPlanPages": "Your video with all the pages and no watermark",
+  "videoPlanLength": "Your {length} video with no watermark",
+  "@videoPlanLength": {
+    "placeholders": {
+      "length": {
+        "type": "String",
+        "example": "1 min"
+      }
+    }
+  },
+  "videoPlanClean": "Your video in 1080p with no watermark",
+  "videoPlanFree": "Make it with the free options",
+  "videoKeepEditing": "Keep editing in CapCut or any editor",
+  "videoAgain": "Change the options",
+  "plusReasonVideo": "Every board and hand, longer videos and no watermark are part of {plan}",
+  "@plusReasonVideo": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusBenefitVideo": "Videos your way, no watermark",
+  "plusBenefitVideoDetail": "Chalkboard, glass and green screen, every hand, all pages, up to 3 min in 1080p",
+  "settingsDeviceAccount": "Account on this device",
+  "settingsDeviceAccountDetail": "Add your email to use {plan} on your other devices",
+  "@settingsDeviceAccountDetail": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "settingsDeviceAccountAddEmail": "Add your email",
+  "settingsDeviceAccountFooter": "If you sign in to an account you already have, tap Restore purchases there to bring {plan} with you.",
+  "@settingsDeviceAccountFooter": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "accountDeleteBodyDevice": "The account on this device, your projects in the cloud, their files and your place in projects shared with you are deleted for good. Documents on this device are not touched.",
+  "settingsPlusDetailAi": "AI that draws, every paper and template, and more",
+  "settingsPlusDetail": "Every paper, cover and template, and more",
+  "plusWelcomeTitle": "Welcome to {plan}",
+  "@plusWelcomeTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusWelcomeBody": "All of this is open for you now.",
+  "plusWelcomeStart": "Start",
+  "plusTryIt": "Try it",
+  "plusOwnedTitle": "Your {plan}",
+  "@plusOwnedTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusOwnedManage": "Manage subscription",
+  "plusOwnedOpenPage": "Open the subscription page",
+  "plusOwnedRenews": "Your subscription renews on its own. Change or cancel it anytime.",
+  "plusOwnedLifetime": "Yours for life, with no renewals.",
+  "settingsPlusOwnedDetail": "Everything is unlocked",
+  "packDownloadUsageBy": "What {owner} says about these icons",
+  "@packDownloadUsageBy": {
+    "placeholders": {
+      "owner": {
+        "type": "String",
+        "example": "AWS"
+      }
+    }
+  },
+  "packDownloadOwnerPage": "Open the {owner} page",
+  "@packDownloadOwnerPage": {
+    "placeholders": {
+      "owner": {
+        "type": "String",
+        "example": "AWS"
+      }
+    }
+  },
+  "packDownloadAdd": "Download and add",
+  "packDownloadUpdate": "Download and update",
+  "packDownloadFrom": "The zip comes straight from {owner} to this device and is deleted once the library is built.",
+  "@packDownloadFrom": {
+    "placeholders": {
+      "owner": {
+        "type": "String",
+        "example": "AWS"
+      }
+    }
+  },
+  "packDownloadProgress": "Downloading… {done} of {total} MB",
+  "@packDownloadProgress": {
+    "placeholders": {
+      "done": {
+        "type": "double",
+        "format": "decimalPatternDigits",
+        "optionalParameters": {
+          "decimalDigits": 1
+        },
+        "example": "2.1"
+      },
+      "total": {
+        "type": "double",
+        "format": "decimalPatternDigits",
+        "optionalParameters": {
+          "decimalDigits": 1
+        },
+        "example": "14.0"
+      }
+    }
+  },
+  "packDownloadProgressFiles": "Downloading zip {file} of {files}… {done} of {total} MB",
+  "@packDownloadProgressFiles": {
+    "placeholders": {
+      "file": {
+        "type": "int",
+        "example": "2"
+      },
+      "files": {
+        "type": "int",
+        "example": "3"
+      },
+      "done": {
+        "type": "double",
+        "format": "decimalPatternDigits",
+        "optionalParameters": {
+          "decimalDigits": 1
+        },
+        "example": "0.4"
+      },
+      "total": {
+        "type": "double",
+        "format": "decimalPatternDigits",
+        "optionalParameters": {
+          "decimalDigits": 1
+        },
+        "example": "0.8"
+      }
+    }
+  },
+  "packDownloadProgressNoSize": "Downloading… {done} MB",
+  "@packDownloadProgressNoSize": {
+    "placeholders": {
+      "done": {
+        "type": "double",
+        "format": "decimalPatternDigits",
+        "optionalParameters": {
+          "decimalDigits": 1
+        },
+        "example": "2.1"
+      }
+    }
+  },
+  "packDownloadCancel": "Cancel",
+  "packDownloadCancelled": "Download stopped. Nothing was added.",
+  "packDownloadFailed": "Could not download from {owner}, or the download was cut short. Check the connection and try again.",
+  "@packDownloadFailed": {
+    "placeholders": {
+      "owner": {
+        "type": "String",
+        "example": "AWS"
+      }
+    }
+  },
+  "packDownloadUnexpected": "What came from {owner} is not their icon download; they may have moved it. Open their page, download the zip and use “I already have the zip”.",
+  "@packDownloadUnexpected": {
+    "placeholders": {
+      "owner": {
+        "type": "String",
+        "example": "AWS"
+      }
+    }
+  },
+  "packDownloadHaveZip": "I already have the zip",
+  "accountContinueApple": "Continue with Apple",
+  "accountContinueGoogle": "Continue with Google",
+  "accountContinueEmail": "Continue with email",
+  "accountSocialEmailTaken": "This email already has an account. Continue with email and sign in with its password.",
+  "accountSocialFailed": "Couldn't sign in with {provider}. Try again.",
+  "@accountSocialFailed": {
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "Google"
+      }
+    }
+  },
+  "plusWebBody": "{plan} is bought in the {app} app for phone, tablet or computer. Sign in here with the account you use there and it works in your browser too.",
+  "@plusWebBody": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      },
+      "app": {
+        "type": "String",
+        "example": "Formea"
+      }
+    }
+  },
+  "plusWebSignIn": "Already subscribed? Sign in",
+  "plusWebCheck": "Check my plan again",
+  "plusWebNotYet": "This account does not have {plan} yet.",
+  "@plusWebNotYet": {
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Formea+"
+      }
+    }
+  },
+  "plusWebPricing": "Plans and prices",
+  "plusWebDownload": "Get the app",
+  "accountStaySignedIn": "Stay signed in on this browser",
+  "accountStaySignedInHint": "Turn it off on a shared computer: closing the tab signs you out.",
+  "tabElsewhereTitle": "{app} is open in another tab",
+  "@tabElsewhereTitle": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Formea"
+      }
+    }
+  },
+  "tabElsewhereBody": "Your documents are kept in this browser, and one tab at a time works on them so nothing is overwritten.",
+  "tabElsewhereUseHere": "Use {app} here",
+  "@tabElsewhereUseHere": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Formea"
+      }
+    }
+  },
+  "cmdInsertMermaid": "Diagram from Mermaid…",
+  "mermaidTitle": "Diagram from Mermaid",
+  "mermaidFieldLabel": "Mermaid text",
+  "mermaidFieldHint": "flowchart TD\n  A[Start] --> B(Check)\n  B -->|OK| C[Done]",
+  "mermaidPaste": "Paste",
+  "mermaidInsert": "Insert diagram",
+  "mermaidElements": "{count, plural, =1{1 element} other{{count} elements}}",
+  "@mermaidElements": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "mermaidLinks": "{count, plural, =0{no links} =1{1 link} other{{count} links}}",
+  "@mermaidLinks": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "14"
+      }
+    }
+  },
+  "mermaidReady": "{elements}, {links}. They become shapes you can move and edit.",
+  "@mermaidReady": {
+    "placeholders": {
+      "elements": {
+        "type": "String",
+        "example": "12 elements"
+      },
+      "links": {
+        "type": "String",
+        "example": "14 links"
+      }
+    }
+  },
+  "mermaidNotDrawn": "{count, plural, =1{This line will not be in the drawing:} other{These {count} lines will not be in the drawing:}}",
+  "@mermaidNotDrawn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mermaidNotDrawnLine": "Line {line}: {text}",
+  "@mermaidNotDrawnLine": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "mermaidNotDrawnMore": "and {count} more",
+  "@mermaidNotDrawnMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mermaidNote": "Read on this device: no account, no plan, no internet. Flowcharts, states, sequences, classes and entities.",
+  "mermaidTooLong": "The text is too long: the limit is {max} characters.",
+  "@mermaidTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "example": "20000"
+      }
+    }
+  },
+  "mermaidUnsupportedKind": "“{kind}” diagrams are not supported yet. Flowcharts, states, sequences, classes and entities are.",
+  "@mermaidUnsupportedKind": {
+    "placeholders": {
+      "kind": {
+        "type": "String",
+        "example": "sequenceDiagram"
+      }
+    }
+  },
+  "mermaidNoHeader": "Start with the kind of diagram: “flowchart TD”, “stateDiagram-v2”, “sequenceDiagram”, “classDiagram” or “erDiagram”.",
+  "mermaidSyntax": "Line {line}: not understood: “{part}”.",
+  "@mermaidSyntax": {
+    "placeholders": {
+      "line": {
+        "type": "int",
+        "example": "3"
+      },
+      "part": {
+        "type": "String",
+        "example": "B -> C"
+      }
+    }
+  },
+  "mermaidUnsupported": "Line {line}: this part of Mermaid is not supported yet.",
+  "@mermaidUnsupported": {
+    "placeholders": {
+      "line": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "mermaidGroupLink": "Line {line}: a link to “{name}” as a whole is not supported. Link to one of the elements inside it.",
+  "@mermaidGroupLink": {
+    "placeholders": {
+      "line": {
+        "type": "int",
+        "example": "7"
+      },
+      "name": {
+        "type": "String",
+        "example": "Back end"
+      }
+    }
+  },
+  "mermaidUnclosed": "Line {line}: “{name}” is never closed.",
+  "@mermaidUnclosed": {
+    "placeholders": {
+      "line": {
+        "type": "int",
+        "example": "2"
+      },
+      "name": {
+        "type": "String",
+        "example": "Back end"
+      }
+    }
+  },
+  "mermaidTooMany": "Too large: at most {nodes} elements and {links} links.",
+  "@mermaidTooMany": {
+    "placeholders": {
+      "nodes": {
+        "type": "int",
+        "example": "80"
+      },
+      "links": {
+        "type": "int",
+        "example": "200"
+      }
+    }
+  },
+  "mermaidNoNodes": "There is nothing to draw yet."
+}

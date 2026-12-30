@@ -1,0 +1,21 @@
+name: board_io
+description: "Pure-Dart persistence: file container, import (draw.io) and export (SVG, PDF)."
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  archive: ^4.7.1
+  board_core: any
+  board_shapes: any
+  crypto: ^3.0.8
+  html: ^0.15.7
+  pdf: ^3.13.1
+  xml: ^7.0.1
+
+dev_dependencies:
+  lints: any
+  test: any

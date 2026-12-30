@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Take a photo to add it to your page.";
+"NSMicrophoneUsageDescription" = "Record sound to keep it with your notebook page.";
+"NSPhotoLibraryUsageDescription" = "Choose pictures to add them to your page.";
+"NSPhotoLibraryAddUsageDescription" = "Save the pictures and videos you export from Formea to your photos.";

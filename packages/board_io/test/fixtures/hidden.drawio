@@ -1,0 +1,16 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="p1" name="Orders">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="850" pageHeight="1100">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="notes" value="Notes of the team" visible="0" parent="0"/>
+        <mxCell id="a" value="Orders" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="60" y="80" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="b" value="Payments" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="60" y="240" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="e" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a" target="b" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c" value="Old queue" visible="0" vertex="1" parent="1"><mxGeometry x="260" y="80" width="120" height="60" as="geometry"/></mxCell>
+        <mxCell id="n" value="Ask Eva before the change" style="shape=note;whiteSpace=wrap;" vertex="1" parent="notes"><mxGeometry x="260" y="240" width="140" height="80" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

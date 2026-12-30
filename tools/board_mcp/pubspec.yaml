@@ -1,0 +1,26 @@
+name: board_mcp
+description: "A local MCP server: an assistant on this computer reads and edits the documents of one folder. No network."
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+resolution: workspace
+
+dependencies:
+  board_ai: any
+  board_core: any
+  board_editor: any
+  board_io: any
+  board_shapes: any
+  dart_mcp: ^0.5.2
+  image: ^4.3.0
+
+dev_dependencies:
+  lints: any
+  stream_channel: ^2.1.4
+  test: any
+
+executables:
+  board_mcp: board_mcp

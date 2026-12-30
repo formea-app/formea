@@ -1,0 +1,29 @@
+name: board_ui
+description: "Flutter chrome for the board editor: theme, tool dock, contextual bar, library panel, inspector and pickers."
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  board_core: any
+  board_shapes: any
+  board_editor: any
+  board_view: any
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  lucide_icons_flutter: ^4.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: any
+
+flutter:
+  generate: true

@@ -1,0 +1,10 @@
+tags:
+  perf:
+    skip: 'Performance smoke test: run with `dart test -P perf`.'
+
+presets:
+  perf:
+    include_tags: perf
+    tags:
+      perf:
+        skip: false

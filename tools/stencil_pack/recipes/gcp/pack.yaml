@@ -1,0 +1,81 @@
+id: gcp
+name: Google Cloud
+group: Cloud
+notice: >-
+  Google Cloud icons, compiled from the official downloads for use in
+  architecture diagrams. Google Cloud and the related marks are trademarks
+  of Google LLC.
+source:
+  name: Google Cloud icons
+  url: https://cloud.google.com/icons
+  directDownload:
+    - https://services.google.com/fh/files/misc/core-products-icons.zip
+    - https://services.google.com/fh/files/misc/category-icons.zip
+    - https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip
+  usage: >-
+    Here you can find the Google Cloud product icons you need for your
+    diagrams, technical documentation, and more.
+
+keys:
+  - ['^(?:.*/)?(Unique Icons|Category Icons)/([^/]+)/.*$', '$1/$2']
+
+categories:
+  products: Products
+  categories: Categories
+  legacy: Console icons (legacy)
+
+files:
+  - match: '(?:^|/)Unique Icons/([^/]+)/SVG/[^/]+\.svg$'
+    category: products
+    name: '$1'
+    keywords: ['google cloud', 'gcp']
+  - match: '(?:^|/)Category Icons/([^/]+)/SVG/[^/]+\.svg$'
+    category: categories
+    name: '$1 category'
+    keywords: ['google cloud', 'gcp', 'category']
+  - match: '^([a-z0-9_-]+)/[a-z0-9_-]+\.svg$'
+    category: legacy
+    name: '$1'
+    keywords: ['google cloud', 'gcp']
+    case: title
+  - match: '(?:^|/)(?:Unique Icons|Category Icons)/'
+    skip: true
+
+names:
+  - [' _ ', ' & ']
+  - ['_', ' ']
+  - ['^Security Identity', 'Security & Identity']
+  - ['\bapis\b', 'APIs']
+  - ['\bapi\b', 'API']
+  - ['\bai\b', 'AI']
+  - ['\bsql\b', 'SQL']
+  - ['\bvpn\b', 'VPN']
+  - ['\bnat\b', 'NAT']
+  - ['\bdns\b', 'DNS']
+  - ['\bcdn\b', 'CDN']
+  - ['\bhsm\b', 'HSM']
+  - ['\btpu\b', 'TPU']
+  - ['\bgpu\b', 'GPU']
+  - ['\bgke\b', 'GKE']
+  - ['\bgce\b', 'GCE']
+  - ['\bnlp\b', 'NLP']
+  - ['\bos\b', 'OS']
+  - ['\bip\b', 'IP']
+  - ['\bids\b', 'IDS']
+  - ['\bekm\b', 'EKM']
+  - ['\bssd\b', 'SSD']
+  - ['\bcx\b', 'CX']
+  - ['\biot\b', 'IoT']
+  - ['\bqna\b', 'QnA']
+  - ['\bbigquery\b', 'BigQuery']
+  - ['\bpubsub\b', 'Pub/Sub']
+  - ['\bvertexai\b', 'Vertex AI']
+  - ['\bautoml\b', 'AutoML']
+  - ['\bbeyondcorp\b', 'BeyondCorp']
+  - ['\bvmware\b', 'VMware']
+  - ['\bpowershell\b', 'PowerShell']
+  - ['\btensorflow\b', 'TensorFlow']
+  - ['\bkuberun\b', 'KubeRun']
+
+ids:
+  - ['^Google ', '']

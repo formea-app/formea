@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Chụp ảnh để thêm vào trang của bạn.";
+"NSMicrophoneUsageDescription" = "Ghi âm để lưu cùng trang sổ tay của bạn.";
+"NSPhotoLibraryUsageDescription" = "Chọn hình ảnh để thêm vào trang của bạn.";
+"NSPhotoLibraryAddUsageDescription" = "Lưu hình ảnh và video bạn xuất từ Formea vào thư viện ảnh.";

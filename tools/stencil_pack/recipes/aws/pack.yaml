@@ -1,0 +1,94 @@
+id: aws
+name: AWS
+group: Cloud
+notice: >-
+  AWS Architecture Icons, compiled from the official download for use in
+  architecture diagrams under AWS's terms. Amazon Web Services, AWS and the
+  related logos are trademarks of Amazon.com, Inc. or its affiliates.
+source:
+  name: AWS Architecture Icons
+  url: https://aws.amazon.com/architecture/icons/
+  download: https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip
+  directDownload:
+    - https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip
+  usage: >-
+    We allow customers and partners to use these toolkits and assets to
+    create architecture diagrams.
+  release:
+    from: '_(\d{2})(\d{2})(\d{4})/'
+    format: '$3-$1-$2'
+
+keys:
+  - ['_\d{8}/', '/']
+
+categories:
+  groups: Groups
+  General-Icons: General
+  Analytics: Analytics
+  Application-Integration: Application Integration
+  Artificial-Intelligence: Artificial Intelligence
+  Blockchain: Blockchain
+  Business-Applications: Business Applications
+  Cloud-Financial-Management: Cloud Financial Management
+  Compute: Compute
+  Containers: Containers
+  Customer-Enablement: Customer Enablement
+  Databases: Databases
+  Developer-Tools: Developer Tools
+  End-User-Computing: End User Computing
+  Front-End-Web-Mobile: Front-End Web & Mobile
+  Games: Games
+  Internet-of-Things: Internet of Things
+  IoT: Internet of Things
+  Management-Tools: Management & Governance
+  Management-Governance: Management & Governance
+  Media-Services: Media Services
+  Migration-Modernization: Migration & Modernization
+  Networking-Content-Delivery: Networking & Content Delivery
+  Quantum-Technologies: Quantum Technologies
+  Satellite: Satellite
+  Security-Identity: Security, Identity & Compliance
+  Storage: Storage
+  categories: Categories
+
+files:
+  - match: '(?:^|/)Architecture-Service-Icons_\d+/Arch_([^/]+)/64/Arch_(.+)_64\.svg$'
+    category: '$1'
+    name: '$2'
+    keywords: ['aws', '$1']
+  - match: '(?:^|/)Architecture-Service-Icons_\d+/'
+    skip: true
+  - match: '(?:^|/)Resource-Icons_\d+/Res_General-Icons/Res_48_Light/Res_(.+)_48_Light\.svg$'
+    category: General-Icons
+    name: '$1'
+    keywords: ['aws', 'general']
+  - match: '(?:^|/)Resource-Icons_\d+/Res_General-Icons/'
+    skip: true
+  - match: '(?:^|/)Resource-Icons_\d+/Res_([^/]+)/Res_(.+)_48\.svg$'
+    category: '$1'
+    name: '$2'
+    keywords: ['aws', '$1', 'resource']
+  - match: '(?:^|/)Category-Icons_\d+/Arch-Category_64/Arch-Category_(.+)_64\.svg$'
+    category: categories
+    name: '$1 category'
+    keywords: ['aws', 'category']
+  - match: '(?:^|/)Category-Icons_\d+/'
+    skip: true
+  - match: '(?:^|/)Architecture-Group-Icons_\d+/(.+)_32\.svg$'
+    category: groups
+    name: '$1'
+    keywords: ['aws', 'group']
+  - match: '(?:^|/)Architecture-Group-Icons_\d+/'
+    skip: true
+
+names:
+  - ['[-_]+', ' ']
+  - ['^Front End Web Mobile', 'Front-End Web & Mobile']
+  - ['^Networking Content Delivery', 'Networking & Content Delivery']
+  - ['^Migration Modernization', 'Migration & Modernization']
+  - ['^Security Identity', 'Security, Identity & Compliance']
+  - ['^Management Governance', 'Management & Governance']
+  - ['^Multicloud and Hybrid', 'Multicloud & Hybrid']
+
+ids:
+  - ['^(AWS|Amazon) ', '']

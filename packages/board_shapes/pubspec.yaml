@@ -1,0 +1,15 @@
+name: board_shapes
+description: "Pure-Dart shape definitions and stencil libraries (basic, flowchart, UML, ER, network)."
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  board_core: any
+
+dev_dependencies:
+  lints: any
+  test: any

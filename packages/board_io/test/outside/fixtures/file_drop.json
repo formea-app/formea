@@ -1,0 +1,9 @@
+{
+  "origin": "drop",
+  "items": [
+    {"fileName": "photo.png", "forms": {"image/png": {"png": [300, 200]}}},
+    {"fileName": "notes.txt", "forms": {"text/plain": {"text": "Buy milk\nCall Ana\n"}}},
+    {"fileName": "plan.board", "forms": {"application/octet-stream": {"base64": "UEsDBBQAAAAAAA=="}}},
+    {"fileName": "report.pdf", "forms": {"application/pdf": {"base64": "JVBERi0xLjcK"}}}
+  ]
+}

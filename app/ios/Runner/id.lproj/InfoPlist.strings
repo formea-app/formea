@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Ambil foto untuk ditambahkan ke halamanmu.";
+"NSMicrophoneUsageDescription" = "Rekam audio untuk disimpan bersama halaman buku catatanmu.";
+"NSPhotoLibraryUsageDescription" = "Pilih gambar untuk ditambahkan ke halamanmu.";
+"NSPhotoLibraryAddUsageDescription" = "Menyimpan gambar dan video yang kamu ekspor dari Formea ke fotomu.";

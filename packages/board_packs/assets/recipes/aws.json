@@ -1,0 +1,5024 @@
+{
+  "recipe": {
+    "id": "aws",
+    "name": "AWS",
+    "group": "Cloud",
+    "notice": "AWS Architecture Icons, compiled from the official download for use in architecture diagrams under AWS's terms. Amazon Web Services, AWS and the related logos are trademarks of Amazon.com, Inc. or its affiliates.",
+    "source": {
+      "name": "AWS Architecture Icons",
+      "url": "https://aws.amazon.com/architecture/icons/",
+      "download": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+      "directDownload": [
+        "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip"
+      ],
+      "usage": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+      "release": {
+        "from": "_(\\d{2})(\\d{2})(\\d{4})/",
+        "format": "$3-$1-$2"
+      }
+    },
+    "categories": {
+      "groups": "Groups",
+      "General-Icons": "General",
+      "Analytics": "Analytics",
+      "Application-Integration": "Application Integration",
+      "Artificial-Intelligence": "Artificial Intelligence",
+      "Blockchain": "Blockchain",
+      "Business-Applications": "Business Applications",
+      "Cloud-Financial-Management": "Cloud Financial Management",
+      "Compute": "Compute",
+      "Containers": "Containers",
+      "Customer-Enablement": "Customer Enablement",
+      "Databases": "Databases",
+      "Developer-Tools": "Developer Tools",
+      "End-User-Computing": "End User Computing",
+      "Front-End-Web-Mobile": "Front-End Web & Mobile",
+      "Games": "Games",
+      "Internet-of-Things": "Internet of Things",
+      "IoT": "Internet of Things",
+      "Management-Tools": "Management & Governance",
+      "Management-Governance": "Management & Governance",
+      "Media-Services": "Media Services",
+      "Migration-Modernization": "Migration & Modernization",
+      "Networking-Content-Delivery": "Networking & Content Delivery",
+      "Quantum-Technologies": "Quantum Technologies",
+      "Satellite": "Satellite",
+      "Security-Identity": "Security, Identity & Compliance",
+      "Storage": "Storage",
+      "categories": "Categories"
+    },
+    "names": [
+      [
+        "[-_]+",
+        " "
+      ],
+      [
+        "^Front End Web Mobile",
+        "Front-End Web & Mobile"
+      ],
+      [
+        "^Networking Content Delivery",
+        "Networking & Content Delivery"
+      ],
+      [
+        "^Migration Modernization",
+        "Migration & Modernization"
+      ],
+      [
+        "^Security Identity",
+        "Security, Identity & Compliance"
+      ],
+      [
+        "^Management Governance",
+        "Management & Governance"
+      ],
+      [
+        "^Multicloud and Hybrid",
+        "Multicloud & Hybrid"
+      ]
+    ],
+    "ids": [
+      [
+        "^(AWS|Amazon) ",
+        ""
+      ]
+    ],
+    "keys": [
+      [
+        "_\\d{8}/",
+        "/"
+      ]
+    ],
+    "files": [
+      {
+        "match": "(?:^|/)Architecture-Service-Icons_\\d+/Arch_([^/]+)/64/Arch_(.+)_64\\.svg$",
+        "category": "$1",
+        "name": "$2",
+        "keywords": [
+          "aws",
+          "$1"
+        ]
+      },
+      {
+        "match": "(?:^|/)Architecture-Service-Icons_\\d+/",
+        "skip": true
+      },
+      {
+        "match": "(?:^|/)Resource-Icons_\\d+/Res_General-Icons/Res_48_Light/Res_(.+)_48_Light\\.svg$",
+        "category": "General-Icons",
+        "keywords": [
+          "aws",
+          "general"
+        ]
+      },
+      {
+        "match": "(?:^|/)Resource-Icons_\\d+/Res_General-Icons/",
+        "skip": true
+      },
+      {
+        "match": "(?:^|/)Resource-Icons_\\d+/Res_([^/]+)/Res_(.+)_48\\.svg$",
+        "category": "$1",
+        "name": "$2",
+        "keywords": [
+          "aws",
+          "$1",
+          "resource"
+        ]
+      },
+      {
+        "match": "(?:^|/)Category-Icons_\\d+/Arch-Category_64/Arch-Category_(.+)_64\\.svg$",
+        "category": "categories",
+        "name": "$1 category",
+        "keywords": [
+          "aws",
+          "category"
+        ]
+      },
+      {
+        "match": "(?:^|/)Category-Icons_\\d+/",
+        "skip": true
+      },
+      {
+        "match": "(?:^|/)Architecture-Group-Icons_\\d+/(.+)_32\\.svg$",
+        "category": "groups",
+        "keywords": [
+          "aws",
+          "group"
+        ]
+      },
+      {
+        "match": "(?:^|/)Architecture-Group-Icons_\\d+/",
+        "skip": true
+      }
+    ]
+  },
+  "lock": {
+    "format": "boardpack-ids",
+    "version": 1,
+    "pack": "aws",
+    "entries": [
+      {
+        "key": "Architecture-Group-Icons/AWS-Account_32.svg",
+        "id": "aws.account",
+        "name": "AWS Account",
+        "art": "298cab1594f9b3e8"
+      },
+      {
+        "key": "Architecture-Group-Icons/AWS-Cloud-logo_32.svg",
+        "id": "aws.cloudLogo",
+        "name": "AWS Cloud logo",
+        "art": "3a709e7b66522167"
+      },
+      {
+        "key": "Architecture-Group-Icons/AWS-Cloud_32.svg",
+        "id": "aws.cloud",
+        "name": "AWS Cloud",
+        "art": "8d72735ab48f7bdc"
+      },
+      {
+        "key": "Architecture-Group-Icons/AWS-IoT-Greengrass-Deployment_32.svg",
+        "id": "aws.iotGreengrassDeployment",
+        "name": "AWS IoT Greengrass Deployment",
+        "art": "b1b6b18e5a27d221"
+      },
+      {
+        "key": "Architecture-Group-Icons/Auto-Scaling-group_32.svg",
+        "id": "aws.autoScalingGroup",
+        "name": "Auto Scaling group",
+        "art": "bb709b01fb7de32f"
+      },
+      {
+        "key": "Architecture-Group-Icons/Corporate-data-center_32.svg",
+        "id": "aws.corporateDataCenter",
+        "name": "Corporate data center",
+        "art": "1d03d05d1e2832d1"
+      },
+      {
+        "key": "Architecture-Group-Icons/EC2-instance-contents_32.svg",
+        "id": "aws.ec2InstanceContents",
+        "name": "EC2 instance contents",
+        "art": "060116c27abd741a"
+      },
+      {
+        "key": "Architecture-Group-Icons/Private-subnet_32.svg",
+        "id": "aws.privateSubnet",
+        "name": "Private subnet",
+        "art": "ad2e21dabe37520d"
+      },
+      {
+        "key": "Architecture-Group-Icons/Public-subnet_32.svg",
+        "id": "aws.publicSubnet",
+        "name": "Public subnet",
+        "art": "7a866a11ebee1865"
+      },
+      {
+        "key": "Architecture-Group-Icons/Region_32.svg",
+        "id": "aws.region",
+        "name": "Region",
+        "art": "5edcd0b2e872bbb1"
+      },
+      {
+        "key": "Architecture-Group-Icons/Server-contents_32.svg",
+        "id": "aws.serverContents",
+        "name": "Server contents",
+        "art": "02d8298379524c6b"
+      },
+      {
+        "key": "Architecture-Group-Icons/Spot-Fleet_32.svg",
+        "id": "aws.spotFleet",
+        "name": "Spot Fleet",
+        "art": "10a1abb15bb0f79b"
+      },
+      {
+        "key": "Architecture-Group-Icons/Virtual-private-cloud-VPC_32.svg",
+        "id": "aws.virtualPrivateCloudVPC",
+        "name": "Virtual private cloud VPC",
+        "art": "4e3f1dd554655bd0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_AWS-Clean-Rooms_64.svg",
+        "id": "aws.cleanRooms",
+        "name": "AWS Clean Rooms",
+        "art": "46b57be862f64dd2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_AWS-Data-Exchange_64.svg",
+        "id": "aws.dataExchange",
+        "name": "AWS Data Exchange",
+        "art": "cf75df0f20c63caf"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_AWS-Entity-Resolution_64.svg",
+        "id": "aws.entityResolution",
+        "name": "AWS Entity Resolution",
+        "art": "defb361a11946233"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_AWS-Glue-DataBrew_64.svg",
+        "id": "aws.glueDataBrew",
+        "name": "AWS Glue DataBrew",
+        "art": "5ce4f7e8d820471b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_AWS-Glue_64.svg",
+        "id": "aws.glue",
+        "name": "AWS Glue",
+        "art": "afe7627ab39bd5c2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_AWS-Lake-Formation_64.svg",
+        "id": "aws.lakeFormation",
+        "name": "AWS Lake Formation",
+        "art": "312e4349b4227b39"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Athena_64.svg",
+        "id": "aws.athena",
+        "name": "Amazon Athena",
+        "art": "80f00bc2100e29fe"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-CloudSearch_64.svg",
+        "id": "aws.cloudsearch",
+        "name": "Amazon CloudSearch",
+        "art": "b6b8d3c71a395478"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Data-Firehose_64.svg",
+        "id": "aws.dataFirehose",
+        "name": "Amazon Data Firehose",
+        "art": "1f56d465d9e6533a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-DataZone_64.svg",
+        "id": "aws.datazone",
+        "name": "Amazon DataZone",
+        "art": "a3a678e238ee162d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-EMR_64.svg",
+        "id": "aws.emr",
+        "name": "Amazon EMR",
+        "art": "d50c77ef3be29b59"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-FinSpace_64.svg",
+        "id": "aws.finspace",
+        "name": "Amazon FinSpace",
+        "art": "f64356ca432a759f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Kinesis-Data-Streams_64.svg",
+        "id": "aws.kinesisDataStreams",
+        "name": "Amazon Kinesis Data Streams",
+        "art": "844221f80a996bd6"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Kinesis-Video-Streams_64.svg",
+        "id": "aws.kinesisVideoStreams",
+        "name": "Amazon Kinesis Video Streams",
+        "art": "4c351627f4935760"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Kinesis_64.svg",
+        "id": "aws.kinesis",
+        "name": "Amazon Kinesis",
+        "art": "430dc7df2d813de0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Managed-Service-for-Apache-Flink_64.svg",
+        "id": "aws.managedServiceForApacheFlink",
+        "name": "Amazon Managed Service for Apache Flink",
+        "art": "d04d8f4b9fecccbf"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Managed-Streaming-for-Apache-Kafka_64.svg",
+        "id": "aws.managedStreamingForApacheKafka",
+        "name": "Amazon Managed Streaming for Apache Kafka",
+        "art": "88701340382a25dc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-OpenSearch-Service_64.svg",
+        "id": "aws.opensearchService",
+        "name": "Amazon OpenSearch Service",
+        "art": "bb047c7dbf94fe43"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-Redshift_64.svg",
+        "id": "aws.redshift",
+        "name": "Amazon Redshift",
+        "art": "2f783004f3bf32ed"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Analytics/64/Arch_Amazon-SageMaker_64.svg",
+        "id": "aws.sagemaker",
+        "name": "Amazon SageMaker",
+        "art": "cacc44b4710db223"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_AWS-AppSync_64.svg",
+        "id": "aws.appsync",
+        "name": "AWS AppSync",
+        "art": "2aeebb9a744cfccd"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_AWS-B2B-Data-Interchange_64.svg",
+        "id": "aws.b2bDataInterchange",
+        "name": "AWS B2B Data Interchange",
+        "art": "6ee7df05c9ba8784"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_AWS-Express-Workflows_64.svg",
+        "id": "aws.expressWorkflows",
+        "name": "AWS Express Workflows",
+        "art": "218c866cecbd4677"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_AWS-Step-Functions_64.svg",
+        "id": "aws.stepFunctions",
+        "name": "AWS Step Functions",
+        "art": "497ea32a85f04af6"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_Amazon-AppFlow_64.svg",
+        "id": "aws.appflow",
+        "name": "Amazon AppFlow",
+        "art": "bb681f1ce765926e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_Amazon-EventBridge_64.svg",
+        "id": "aws.eventbridge",
+        "name": "Amazon EventBridge",
+        "art": "9c9e1c6e68d7747a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_Amazon-MQ_64.svg",
+        "id": "aws.mq",
+        "name": "Amazon MQ",
+        "art": "9617695263fa5835"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_Amazon-Managed-Workflows-for-Apache-Airflow_64.svg",
+        "id": "aws.managedWorkflowsForApacheAirflow",
+        "name": "Amazon Managed Workflows for Apache Airflow",
+        "art": "3363e2d9f9137429"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_Amazon-Simple-Notification-Service_64.svg",
+        "id": "aws.simpleNotificationService",
+        "name": "Amazon Simple Notification Service",
+        "art": "f77a88a802d4e3ce"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Application-Integration/64/Arch_Amazon-Simple-Queue-Service_64.svg",
+        "id": "aws.simpleQueueService",
+        "name": "Amazon Simple Queue Service",
+        "art": "3e92821831e51894"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-App-Studio_64.svg",
+        "id": "aws.appStudio",
+        "name": "AWS App Studio",
+        "art": "8852c0ee28d71da0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-Deep-Learning-AMIs_64.svg",
+        "id": "aws.deepLearningAMIs",
+        "name": "AWS Deep Learning AMIs",
+        "art": "4d0dc12a04eda824"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-Deep-Learning-Containers_64.svg",
+        "id": "aws.deepLearningContainers",
+        "name": "AWS Deep Learning Containers",
+        "art": "502e870bd6735c07"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-DeepRacer_64.svg",
+        "id": "aws.deepracer",
+        "name": "AWS DeepRacer",
+        "art": "c6bc742a5cba1efa"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-Elemental-Inference_64.svg",
+        "id": "aws.elementalInference",
+        "name": "AWS Elemental Inference",
+        "art": "390483801ab5bcdd"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-HealthImaging_64.svg",
+        "id": "aws.healthimaging",
+        "name": "AWS HealthImaging",
+        "art": "15dffc633b6abbce"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-HealthLake_64.svg",
+        "id": "aws.healthlake",
+        "name": "AWS HealthLake",
+        "art": "1ab3f92c23bba951"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-HealthOmics_64.svg",
+        "id": "aws.healthomics",
+        "name": "AWS HealthOmics",
+        "art": "f81f78ef7f058bca"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-HealthScribe_64.svg",
+        "id": "aws.healthscribe",
+        "name": "AWS HealthScribe",
+        "art": "eae3a99a8f6b7186"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-Neuron_64.svg",
+        "id": "aws.neuron",
+        "name": "AWS Neuron",
+        "art": "28470f13eb87ffb9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_AWS-Panorama_64.svg",
+        "id": "aws.panorama",
+        "name": "AWS Panorama",
+        "art": "2f5d777060fa36b2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Augmented-AI-A2I_64.svg",
+        "id": "aws.augmentedAIA2I",
+        "name": "Amazon Augmented AI A2I",
+        "art": "8e773351ef969878"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Bedrock-AgentCore_64.svg",
+        "id": "aws.bedrockAgentCore",
+        "name": "Amazon Bedrock AgentCore",
+        "art": "78b532192593209e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Bedrock_64.svg",
+        "id": "aws.bedrock",
+        "name": "Amazon Bedrock",
+        "art": "291cc5ed22be9779"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-CodeGuru_64.svg",
+        "id": "aws.codeguru",
+        "name": "Amazon CodeGuru",
+        "art": "07755014f051e9c8"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-CodeWhisperer_64.svg",
+        "id": "aws.codewhisperer",
+        "name": "Amazon CodeWhisperer",
+        "art": "58fd9fee28124c51"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Comprehend-Medical_64.svg",
+        "id": "aws.comprehendMedical",
+        "name": "Amazon Comprehend Medical",
+        "art": "e1061d842df81dfa"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Comprehend_64.svg",
+        "id": "aws.comprehend",
+        "name": "Amazon Comprehend",
+        "art": "ae7152d90fcf052f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-DevOps-Guru_64.svg",
+        "id": "aws.devopsGuru",
+        "name": "Amazon DevOps Guru",
+        "art": "cac8a3018c8dabbf"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Elastic-Inference_64.svg",
+        "id": "aws.elasticInference",
+        "name": "Amazon Elastic Inference",
+        "art": "ebf45395409f54d3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Forecast_64.svg",
+        "id": "aws.forecast",
+        "name": "Amazon Forecast",
+        "art": "d253eda74350d03c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Fraud-Detector_64.svg",
+        "id": "aws.fraudDetector",
+        "name": "Amazon Fraud Detector",
+        "art": "1adc8fb28b542117"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Kendra_64.svg",
+        "id": "aws.kendra",
+        "name": "Amazon Kendra",
+        "art": "392e685237e070fb"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Lex_64.svg",
+        "id": "aws.lex",
+        "name": "Amazon Lex",
+        "art": "5b32d53a209cf17b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Lookout-for-Equipment_64.svg",
+        "id": "aws.lookoutForEquipment",
+        "name": "Amazon Lookout for Equipment",
+        "art": "a55747f781fff2c4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Lookout-for-Vision_64.svg",
+        "id": "aws.lookoutForVision",
+        "name": "Amazon Lookout for Vision",
+        "art": "b85feb70b3f99533"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Monitron_64.svg",
+        "id": "aws.monitron",
+        "name": "Amazon Monitron",
+        "art": "80e1756bff3d89ca"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Nova_64.svg",
+        "id": "aws.nova",
+        "name": "Amazon Nova",
+        "art": "44478a43314dac2e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Personalize_64.svg",
+        "id": "aws.personalize",
+        "name": "Amazon Personalize",
+        "art": "1c824fe7b13a1db8"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Polly_64.svg",
+        "id": "aws.polly",
+        "name": "Amazon Polly",
+        "art": "08196e3c2fb23d17"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Q_64.svg",
+        "id": "aws.q",
+        "name": "Amazon Q",
+        "art": "b9faa7b589275cf0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Rekognition_64.svg",
+        "id": "aws.rekognition",
+        "name": "Amazon Rekognition",
+        "art": "eeadd64d7aedadaa"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-SageMaker-AI_64.svg",
+        "id": "aws.sagemakerAI",
+        "name": "Amazon SageMaker AI",
+        "art": "9137648e3855376c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-SageMaker-Ground-Truth_64.svg",
+        "id": "aws.sagemakerGroundTruth",
+        "name": "Amazon SageMaker Ground Truth",
+        "art": "535bb9e943eb6afc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-SageMaker-Studio-Lab_64.svg",
+        "id": "aws.sagemakerStudioLab",
+        "name": "Amazon SageMaker Studio Lab",
+        "art": "13a269fe17139e32"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Textract_64.svg",
+        "id": "aws.textract",
+        "name": "Amazon Textract",
+        "art": "f3bb112771e39b09"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Transcribe_64.svg",
+        "id": "aws.transcribe",
+        "name": "Amazon Transcribe",
+        "art": "4c12593517be6d1d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Amazon-Translate_64.svg",
+        "id": "aws.translate",
+        "name": "Amazon Translate",
+        "art": "d5094ce874ee3b8c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_Apache-MXNet-on-AWS_64.svg",
+        "id": "aws.apacheMXNetOnAWS",
+        "name": "Apache MXNet on AWS",
+        "art": "f9f0911160060213"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_PyTorch-on-AWS_64.svg",
+        "id": "aws.pytorchOnAWS",
+        "name": "PyTorch on AWS",
+        "art": "e003f6be762eba5c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Artificial-Intelligence/64/Arch_TensorFlow-on-AWS_64.svg",
+        "id": "aws.tensorflowOnAWS",
+        "name": "TensorFlow on AWS",
+        "art": "f9f0911160060213"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Blockchain/64/Arch_Amazon-Managed-Blockchain_64.svg",
+        "id": "aws.managedBlockchain",
+        "name": "Amazon Managed Blockchain",
+        "art": "b541287d60ddf92e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_AWS-AppFabric_64.svg",
+        "id": "aws.appfabric",
+        "name": "AWS AppFabric",
+        "art": "384dd0a7d18dfe1a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_AWS-End-User-Messaging_64.svg",
+        "id": "aws.endUserMessaging",
+        "name": "AWS End User Messaging",
+        "art": "8fa2fefa3aa89e15"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_AWS-Supply-Chain_64.svg",
+        "id": "aws.supplyChain",
+        "name": "AWS Supply Chain",
+        "art": "b0948c89cc6e201d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_AWS-Wickr_64.svg",
+        "id": "aws.wickr",
+        "name": "AWS Wickr",
+        "art": "4b39dbde00af456e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Chime-SDK_64.svg",
+        "id": "aws.chimeSDK",
+        "name": "Amazon Chime SDK",
+        "art": "4787970fa3d6db21"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Chime_64.svg",
+        "id": "aws.chime",
+        "name": "Amazon Chime",
+        "art": "482cffc0c07c7f97"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Connect_64.svg",
+        "id": "aws.connect",
+        "name": "Amazon Connect",
+        "art": "d2ae791b0f5a7b11"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Pinpoint-APIs_64.svg",
+        "id": "aws.pinpointAPIs",
+        "name": "Amazon Pinpoint APIs",
+        "art": "a643ca9ea6152cd8"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Pinpoint_64.svg",
+        "id": "aws.pinpoint",
+        "name": "Amazon Pinpoint",
+        "art": "a643ca9ea6152cd8"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Quick_64.svg",
+        "id": "aws.quick",
+        "name": "Amazon Quick",
+        "art": "232dcfe3aa3b693b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-Simple-Email-Service_64.svg",
+        "id": "aws.simpleEmailService",
+        "name": "Amazon Simple Email Service",
+        "art": "9810e1e4e500d56b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-WorkDocs-SDK_64.svg",
+        "id": "aws.workdocsSDK",
+        "name": "Amazon WorkDocs SDK",
+        "art": "c3d5c2b82da4b093"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-WorkDocs_64.svg",
+        "id": "aws.workdocs",
+        "name": "Amazon WorkDocs",
+        "art": "c3d5c2b82da4b093"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Business-Applications/64/Arch_Amazon-WorkMail_64.svg",
+        "id": "aws.workmail",
+        "name": "Amazon WorkMail",
+        "art": "823f673c72abd2e3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_AWS-Billing-Conductor_64.svg",
+        "id": "aws.billingConductor",
+        "name": "AWS Billing Conductor",
+        "art": "f22ac889bafe364d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_AWS-Budgets_64.svg",
+        "id": "aws.budgets",
+        "name": "AWS Budgets",
+        "art": "39ea59b0a179e5a7"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_AWS-Cost-Explorer_64.svg",
+        "id": "aws.costExplorer",
+        "name": "AWS Cost Explorer",
+        "art": "e3f2509bf22f1019"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_AWS-Cost-and-Usage-Report_64.svg",
+        "id": "aws.costAndUsageReport",
+        "name": "AWS Cost and Usage Report",
+        "art": "06bbcde89381166a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_AWS-FinOps-Agent_64.svg",
+        "id": "aws.finopsAgent",
+        "name": "AWS FinOps Agent",
+        "art": "10ee0ca1f8b71308"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_Reserved-Instance-Reporting_64.svg",
+        "id": "aws.reservedInstanceReporting",
+        "name": "Reserved Instance Reporting",
+        "art": "d1d033dab3c1cd2e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Cloud-Financial-Management/64/Arch_Savings-Plans_64.svg",
+        "id": "aws.savingsPlans",
+        "name": "Savings Plans",
+        "art": "b0befd3029655fb4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-App-Runner_64.svg",
+        "id": "aws.appRunner",
+        "name": "AWS App Runner",
+        "art": "4355fff2ca9facdc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Batch_64.svg",
+        "id": "aws.batch",
+        "name": "AWS Batch",
+        "art": "21fbbe190704d23f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Compute-Optimizer_64.svg",
+        "id": "aws.computeOptimizer",
+        "name": "AWS Compute Optimizer",
+        "art": "424351840a3e232c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Elastic-Beanstalk_64.svg",
+        "id": "aws.elasticBeanstalk",
+        "name": "AWS Elastic Beanstalk",
+        "art": "413f6c260ea78143"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Lambda_64.svg",
+        "id": "aws.lambda",
+        "name": "AWS Lambda",
+        "art": "84b8148b0a20eccc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Local-Zones_64.svg",
+        "id": "aws.localZones",
+        "name": "AWS Local Zones",
+        "art": "833ea0bbfdf19c9e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Nitro-Enclaves_64.svg",
+        "id": "aws.nitroEnclaves",
+        "name": "AWS Nitro Enclaves",
+        "art": "c5a4d57585868ad6"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Outposts-family_64.svg",
+        "id": "aws.outpostsFamily",
+        "name": "AWS Outposts family",
+        "art": "8b82060c8279fac1"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Outposts-rack_64.svg",
+        "id": "aws.outpostsRack",
+        "name": "AWS Outposts rack",
+        "art": "5c5d4476979aa969"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Outposts-servers_64.svg",
+        "id": "aws.outpostsServers",
+        "name": "AWS Outposts servers",
+        "art": "449768cc9c624eba"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Parallel-Cluster_64.svg",
+        "id": "aws.parallelCluster",
+        "name": "AWS Parallel Cluster",
+        "art": "c113ac71b6622a8d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Parallel-Computing-Service_64.svg",
+        "id": "aws.parallelComputingService",
+        "name": "AWS Parallel Computing Service",
+        "art": "719eaec748044559"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Serverless-Application-Repository_64.svg",
+        "id": "aws.serverlessApplicationRepository",
+        "name": "AWS Serverless Application Repository",
+        "art": "7b716256dcc6e6d8"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-SimSpace-Weaver_64.svg",
+        "id": "aws.simspaceWeaver",
+        "name": "AWS SimSpace Weaver",
+        "art": "208c4143d0435b50"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_AWS-Wavelength_64.svg",
+        "id": "aws.wavelength",
+        "name": "AWS Wavelength",
+        "art": "fd2133714405eee1"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-DCV_64.svg",
+        "id": "aws.dcv",
+        "name": "Amazon DCV",
+        "art": "1ff3cea75933d6c3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-EC2-Auto-Scaling_64.svg",
+        "id": "aws.ec2AutoScaling",
+        "name": "Amazon EC2 Auto Scaling",
+        "art": "c022d8b59269a649"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-EC2-Image-Builder_64.svg",
+        "id": "aws.ec2ImageBuilder",
+        "name": "Amazon EC2 Image Builder",
+        "art": "1a39ab7b330997da"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-EC2_64.svg",
+        "id": "aws.ec2",
+        "name": "Amazon EC2",
+        "art": "030093356ca2d10c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-Elastic-VMware-Service_64.svg",
+        "id": "aws.elasticVMwareService",
+        "name": "Amazon Elastic VMware Service",
+        "art": "aee03506808abd45"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-Lightsail-for-Research_64.svg",
+        "id": "aws.lightsailForResearch",
+        "name": "Amazon Lightsail for Research",
+        "art": "1ef9020c9d74d6a5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Amazon-Lightsail_64.svg",
+        "id": "aws.lightsail",
+        "name": "Amazon Lightsail",
+        "art": "01b125f2a3cef0df"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Bottlerocket_64.svg",
+        "id": "aws.bottlerocket",
+        "name": "Bottlerocket",
+        "art": "1043f2cb8116be28"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Compute/64/Arch_Elastic-Fabric-Adapter_64.svg",
+        "id": "aws.elasticFabricAdapter",
+        "name": "Elastic Fabric Adapter",
+        "art": "5a3d6251ae7a54a9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_AWS-Fargate_64.svg",
+        "id": "aws.fargate",
+        "name": "AWS Fargate",
+        "art": "967ed45d63c35f6e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Amazon-ECS-Anywhere_64.svg",
+        "id": "aws.ecsAnywhere",
+        "name": "Amazon ECS Anywhere",
+        "art": "9667b566dab47878"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Amazon-EKS-Anywhere_64.svg",
+        "id": "aws.eksAnywhere",
+        "name": "Amazon EKS Anywhere",
+        "art": "0bc17eeccfda73dd"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Amazon-EKS-Distro_64.svg",
+        "id": "aws.eksDistro",
+        "name": "Amazon EKS Distro",
+        "art": "4389a0a4ec2ecdb9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Amazon-Elastic-Container-Registry_64.svg",
+        "id": "aws.elasticContainerRegistry",
+        "name": "Amazon Elastic Container Registry",
+        "art": "5248f597fb2726df"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg",
+        "id": "aws.elasticContainerService",
+        "name": "Amazon Elastic Container Service",
+        "art": "ed05e986fbefa602"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Amazon-Elastic-Kubernetes-Service_64.svg",
+        "id": "aws.elasticKubernetesService",
+        "name": "Amazon Elastic Kubernetes Service",
+        "art": "f021fb6c4cd381b2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Containers/64/Arch_Red-Hat-OpenShift-Service-on-AWS_64.svg",
+        "id": "aws.redHatOpenShiftServiceOnAWS",
+        "name": "Red Hat OpenShift Service on AWS",
+        "art": "d2bb50a60aa38d1f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-Activate_64.svg",
+        "id": "aws.activate",
+        "name": "AWS Activate",
+        "art": "0c548564d3ff60a9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-IQ_64.svg",
+        "id": "aws.iq",
+        "name": "AWS IQ",
+        "art": "198d5bd440f6edf4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-Managed-Services_64.svg",
+        "id": "aws.managedServices",
+        "name": "AWS Managed Services",
+        "art": "272f851a2d351bbe"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-Professional-Services_64.svg",
+        "id": "aws.professionalServices",
+        "name": "AWS Professional Services",
+        "art": "7da07a19e4be6b9d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-Support_64.svg",
+        "id": "aws.support",
+        "name": "AWS Support",
+        "art": "ed6b133dce738f1f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-Training-Certification_64.svg",
+        "id": "aws.trainingCertification",
+        "name": "AWS Training Certification",
+        "art": "928292a2b3fdcefb"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-rePost-Private_64.svg",
+        "id": "aws.repostPrivate",
+        "name": "AWS rePost Private",
+        "art": "09cd662085a88974"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Customer-Enablement/64/Arch_AWS-rePost_64.svg",
+        "id": "aws.repost",
+        "name": "AWS rePost",
+        "art": "f615a97bce93b857"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_AWS-Database-Migration-Service_64.svg",
+        "id": "aws.databaseMigrationService",
+        "name": "AWS Database Migration Service",
+        "art": "81df8594a72c24d5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-Aurora_64.svg",
+        "id": "aws.aurora",
+        "name": "Amazon Aurora",
+        "art": "0cdf9279a19f2473"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-DocumentDB_64.svg",
+        "id": "aws.documentdb",
+        "name": "Amazon DocumentDB",
+        "art": "8cc7d0d0ba3717c4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-DynamoDB_64.svg",
+        "id": "aws.dynamodb",
+        "name": "Amazon DynamoDB",
+        "art": "f9e2438c42add1a7"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-ElastiCache_64.svg",
+        "id": "aws.elasticache",
+        "name": "Amazon ElastiCache",
+        "art": "e76311437a233777"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-Keyspaces_64.svg",
+        "id": "aws.keyspaces",
+        "name": "Amazon Keyspaces",
+        "art": "3fbef407c6135a04"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-MemoryDB_64.svg",
+        "id": "aws.memorydb",
+        "name": "Amazon MemoryDB",
+        "art": "580f81f57b55fd19"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-Neptune_64.svg",
+        "id": "aws.neptune",
+        "name": "Amazon Neptune",
+        "art": "91f0e5d7b8944116"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-RDS_64.svg",
+        "id": "aws.rds",
+        "name": "Amazon RDS",
+        "art": "b7257a34a7470ddb"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Amazon-Timestream_64.svg",
+        "id": "aws.timestream",
+        "name": "Amazon Timestream",
+        "art": "61d49496e14a3956"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Databases/64/Arch_Oracle-Database-at-AWS_64.svg",
+        "id": "aws.oracleDatabaseAtAWS",
+        "name": "Oracle Database at AWS",
+        "art": "373fe3fc1cbb2386"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Cloud-Control-API_64.svg",
+        "id": "aws.cloudControlAPI",
+        "name": "AWS Cloud Control API",
+        "art": "3a7ac5f3f42bd9fb"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Cloud-Development-Kit_64.svg",
+        "id": "aws.cloudDevelopmentKit",
+        "name": "AWS Cloud Development Kit",
+        "art": "69a70e43abad78ab"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Cloud9_64.svg",
+        "id": "aws.cloud9",
+        "name": "AWS Cloud9",
+        "art": "cda7efaa4cf361db"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-CloudShell_64.svg",
+        "id": "aws.cloudshell",
+        "name": "AWS CloudShell",
+        "art": "d8751453972990f8"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-CodeArtifact_64.svg",
+        "id": "aws.codeartifact",
+        "name": "AWS CodeArtifact",
+        "art": "f56398165a62a083"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-CodeBuild_64.svg",
+        "id": "aws.codebuild",
+        "name": "AWS CodeBuild",
+        "art": "c2be9d16f3eaccf4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-CodeCommit_64.svg",
+        "id": "aws.codecommit",
+        "name": "AWS CodeCommit",
+        "art": "5d563de09027224c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-CodeDeploy_64.svg",
+        "id": "aws.codedeploy",
+        "name": "AWS CodeDeploy",
+        "art": "26ebc95daeef124c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-CodePipeline_64.svg",
+        "id": "aws.codepipeline",
+        "name": "AWS CodePipeline",
+        "art": "762c65427c7a441a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Command-Line-Interface_64.svg",
+        "id": "aws.commandLineInterface",
+        "name": "AWS Command Line Interface",
+        "art": "16f0a281f2f5156e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Fault-Injection-Service_64.svg",
+        "id": "aws.faultInjectionService",
+        "name": "AWS Fault Injection Service",
+        "art": "0bf962365858a5e0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Infrastructure-Composer_64.svg",
+        "id": "aws.infrastructureComposer",
+        "name": "AWS Infrastructure Composer",
+        "art": "f6eae72fa4e39523"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-Tools-and-SDKs_64.svg",
+        "id": "aws.toolsAndSDKs",
+        "name": "AWS Tools and SDKs",
+        "art": "02758859aa4cc0e4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_AWS-X-Ray_64.svg",
+        "id": "aws.xRay",
+        "name": "AWS X Ray",
+        "art": "09cfa2bbe37a30cf"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_Amazon-CodeCatalyst_64.svg",
+        "id": "aws.codecatalyst",
+        "name": "Amazon CodeCatalyst",
+        "art": "6b6da72b5b82edf7"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Developer-Tools/64/Arch_Amazon-Corretto_64.svg",
+        "id": "aws.corretto",
+        "name": "Amazon Corretto",
+        "art": "6c19f7814540632d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_End-User-Computing/64/Arch_Amazon-WorkSpaces_64.svg",
+        "id": "aws.workspaces",
+        "name": "Amazon WorkSpaces",
+        "art": "457a262f098e174b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Front-End-Web-Mobile/64/Arch_AWS-Amplify_64.svg",
+        "id": "aws.amplify",
+        "name": "AWS Amplify",
+        "art": "ca00b6ef1218b80d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Front-End-Web-Mobile/64/Arch_AWS-Device-Farm_64.svg",
+        "id": "aws.deviceFarm",
+        "name": "AWS Device Farm",
+        "art": "2864ac6aba22bf74"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Front-End-Web-Mobile/64/Arch_Amazon-Location-Service_64.svg",
+        "id": "aws.locationService",
+        "name": "Amazon Location Service",
+        "art": "aa7a7751f3a1e4cf"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Games/64/Arch_Amazon-GameLift-Servers_64.svg",
+        "id": "aws.gameliftServers",
+        "name": "Amazon GameLift Servers",
+        "art": "6c0c408170beeaff"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Games/64/Arch_Amazon-GameLift-Streams_64.svg",
+        "id": "aws.gameliftStreams",
+        "name": "Amazon GameLift Streams",
+        "art": "3a6deb8db088d85b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Games/64/Arch_Open-3D-Engine_64.svg",
+        "id": "aws.open3DEngine",
+        "name": "Open 3D Engine",
+        "art": "6655219988e2d6e9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_General-Icons/64/Arch_AWS-Marketplace_Dark_64.svg",
+        "id": "aws.marketplaceDark",
+        "name": "AWS Marketplace Dark",
+        "art": "1b20af5b7827dc06"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_General-Icons/64/Arch_AWS-Marketplace_Light_64.svg",
+        "id": "aws.marketplaceLight",
+        "name": "AWS Marketplace Light",
+        "art": "cd48f83abd972e90"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-Core_64.svg",
+        "id": "aws.iotCore",
+        "name": "AWS IoT Core",
+        "art": "d4444e298a95442d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-Device-Defender_64.svg",
+        "id": "aws.iotDeviceDefender",
+        "name": "AWS IoT Device Defender",
+        "art": "29bfffc4259705af"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-Device-Management_64.svg",
+        "id": "aws.iotDeviceManagement",
+        "name": "AWS IoT Device Management",
+        "art": "3d694218617e5677"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-Events_64.svg",
+        "id": "aws.iotEvents",
+        "name": "AWS IoT Events",
+        "art": "18f4910d0223d68f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-ExpressLink_64.svg",
+        "id": "aws.iotExpressLink",
+        "name": "AWS IoT ExpressLink",
+        "art": "9e41bf6ef87a7ac9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-FleetWise_64.svg",
+        "id": "aws.iotFleetWise",
+        "name": "AWS IoT FleetWise",
+        "art": "bbf9077bdc43b30d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-Greengrass_64.svg",
+        "id": "aws.iotGreengrass",
+        "name": "AWS IoT Greengrass",
+        "art": "60d1d010443bb7d5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-SiteWise_64.svg",
+        "id": "aws.iotSiteWise",
+        "name": "AWS IoT SiteWise",
+        "art": "bcd15f105320d101"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_AWS-IoT-TwinMaker_64.svg",
+        "id": "aws.iotTwinMaker",
+        "name": "AWS IoT TwinMaker",
+        "art": "8db9a1003b7e2b34"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Internet-of-Things/64/Arch_FreeRTOS_64.svg",
+        "id": "aws.freertos",
+        "name": "FreeRTOS",
+        "art": "432e3d9a9beccc07"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-AppConfig_64.svg",
+        "id": "aws.appconfig",
+        "name": "AWS AppConfig",
+        "art": "936113db9d3079e1"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Application-Auto-Scaling_64.svg",
+        "id": "aws.applicationAutoScaling",
+        "name": "AWS Application Auto Scaling",
+        "art": "29423098beb04b0c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Auto-Scaling_64.svg",
+        "id": "aws.autoScaling",
+        "name": "AWS Auto Scaling",
+        "art": "6dfc0114902f3fd5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Backint-Agent_64.svg",
+        "id": "aws.backintAgent",
+        "name": "AWS Backint Agent",
+        "art": "a013277790fb9fe0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Chatbot_64.svg",
+        "id": "aws.chatbot",
+        "name": "AWS Chatbot",
+        "art": "3aaad59eece030c6"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-CloudFormation_64.svg",
+        "id": "aws.cloudformation",
+        "name": "AWS CloudFormation",
+        "art": "27a717536fc7f641"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-CloudTrail_64.svg",
+        "id": "aws.cloudtrail",
+        "name": "AWS CloudTrail",
+        "art": "1adef3a385c3c7b7"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Compute-Optimizer_64.svg",
+        "id": "aws.computeOptimizer2",
+        "name": "AWS Compute Optimizer",
+        "art": "299b36a6922b8b93"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Config_64.svg",
+        "id": "aws.config",
+        "name": "AWS Config",
+        "art": "ecc00d35c4e69705"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Console-Mobile-Application_64.svg",
+        "id": "aws.consoleMobileApplication",
+        "name": "AWS Console Mobile Application",
+        "art": "66faf2ef30bda3dc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Control-Tower_64.svg",
+        "id": "aws.controlTower",
+        "name": "AWS Control Tower",
+        "art": "e772d2b114f38871"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-DevOps-Agent_64.svg",
+        "id": "aws.devopsAgent",
+        "name": "AWS DevOps Agent",
+        "art": "8ae3866e1763859d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Distro-for-OpenTelemetry_64.svg",
+        "id": "aws.distroForOpenTelemetry",
+        "name": "AWS Distro for OpenTelemetry",
+        "art": "bd558a9afc1d25bc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Health-Dashboard_64.svg",
+        "id": "aws.healthDashboard",
+        "name": "AWS Health Dashboard",
+        "art": "c922c2a6d2e5599e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Launch-Wizard_64.svg",
+        "id": "aws.launchWizard",
+        "name": "AWS Launch Wizard",
+        "art": "9d78021fd67e2b9d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-License-Manager_64.svg",
+        "id": "aws.licenseManager",
+        "name": "AWS License Manager",
+        "art": "71adf29af87d39e5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Management-Console_64.svg",
+        "id": "aws.managementConsole",
+        "name": "AWS Management Console",
+        "art": "2279b5302d8abccf"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Organizations_64.svg",
+        "id": "aws.organizations",
+        "name": "AWS Organizations",
+        "art": "1aff6067d71eb72b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Partner-Central_64.svg",
+        "id": "aws.partnerCentral",
+        "name": "AWS Partner Central",
+        "art": "ee48c380aee6f155"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Proton_64.svg",
+        "id": "aws.proton",
+        "name": "AWS Proton",
+        "art": "053c433c3575a7ae"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Resilience-Hub_64.svg",
+        "id": "aws.resilienceHub",
+        "name": "AWS Resilience Hub",
+        "art": "49eeeb1fbb71a100"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Resource-Explorer_64.svg",
+        "id": "aws.resourceExplorer",
+        "name": "AWS Resource Explorer",
+        "art": "479fe7ccc6b6ae6f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Service-Catalog_64.svg",
+        "id": "aws.serviceCatalog",
+        "name": "AWS Service Catalog",
+        "art": "2e27f97f845ea987"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Service-Management-Connector_64.svg",
+        "id": "aws.serviceManagementConnector",
+        "name": "AWS Service Management Connector",
+        "art": "f5317cef89ab8a3e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Sustainability_64.svg",
+        "id": "aws.sustainability",
+        "name": "AWS Sustainability",
+        "art": "5bc70ebf8f127d74"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Systems-Manager_64.svg",
+        "id": "aws.systemsManager",
+        "name": "AWS Systems Manager",
+        "art": "2206564853b373cb"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Telco-Network-Builder_64.svg",
+        "id": "aws.telcoNetworkBuilder",
+        "name": "AWS Telco Network Builder",
+        "art": "dc2a80bccd9cfbe5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Trusted-Advisor_64.svg",
+        "id": "aws.trustedAdvisor",
+        "name": "AWS Trusted Advisor",
+        "art": "c1dd9a461bdd3f01"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-User-Notifications_64.svg",
+        "id": "aws.userNotifications",
+        "name": "AWS User Notifications",
+        "art": "f653fa5ea45cf65b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_AWS-Well-Architected-Tool_64.svg",
+        "id": "aws.wellArchitectedTool",
+        "name": "AWS Well Architected Tool",
+        "art": "ced21a6ed5427e18"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_Amazon-CloudWatch_64.svg",
+        "id": "aws.cloudwatch",
+        "name": "Amazon CloudWatch",
+        "art": "d7be59b62d8ea70a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_Amazon-Managed-Grafana_64.svg",
+        "id": "aws.managedGrafana",
+        "name": "Amazon Managed Grafana",
+        "art": "ff683812578167b7"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Management-Tools/64/Arch_Amazon-Managed-Service-for-Prometheus_64.svg",
+        "id": "aws.managedServiceForPrometheus",
+        "name": "Amazon Managed Service for Prometheus",
+        "art": "97d44fcff8bd4840"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Deadline-Cloud_64.svg",
+        "id": "aws.deadlineCloud",
+        "name": "AWS Deadline Cloud",
+        "art": "2088d7f542401e23"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-Appliances-&-Software_64.svg",
+        "id": "aws.elementalAppliancesSoftware",
+        "name": "AWS Elemental Appliances & Software",
+        "art": "730a30655b7b0225"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-Conductor_64.svg",
+        "id": "aws.elementalConductor",
+        "name": "AWS Elemental Conductor",
+        "art": "730a30655b7b0225"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-Delta_64.svg",
+        "id": "aws.elementalDelta",
+        "name": "AWS Elemental Delta",
+        "art": "730a30655b7b0225"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-Link_64.svg",
+        "id": "aws.elementalLink",
+        "name": "AWS Elemental Link",
+        "art": "e67243577e54adf9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-Live_64.svg",
+        "id": "aws.elementalLive",
+        "name": "AWS Elemental Live",
+        "art": "730a30655b7b0225"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-MediaConnect_64.svg",
+        "id": "aws.elementalMediaConnect",
+        "name": "AWS Elemental MediaConnect",
+        "art": "99e4c019998df9b6"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-MediaConvert_64.svg",
+        "id": "aws.elementalMediaConvert",
+        "name": "AWS Elemental MediaConvert",
+        "art": "de6b49734bc85cf3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-MediaLive_64.svg",
+        "id": "aws.elementalMediaLive",
+        "name": "AWS Elemental MediaLive",
+        "art": "02fdebf7426f94ee"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-MediaPackage_64.svg",
+        "id": "aws.elementalMediaPackage",
+        "name": "AWS Elemental MediaPackage",
+        "art": "9b81c5f883a5f037"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-MediaStore_64.svg",
+        "id": "aws.elementalMediaStore",
+        "name": "AWS Elemental MediaStore",
+        "art": "b078107aab809106"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-MediaTailor_64.svg",
+        "id": "aws.elementalMediaTailor",
+        "name": "AWS Elemental MediaTailor",
+        "art": "a20d5a4756edd0ee"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Elemental-Server_64.svg",
+        "id": "aws.elementalServer",
+        "name": "AWS Elemental Server",
+        "art": "730a30655b7b0225"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Thinkbox-Deadline_64.svg",
+        "id": "aws.thinkboxDeadline",
+        "name": "AWS Thinkbox Deadline",
+        "art": "76e835209aad78c3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Thinkbox-Frost_64.svg",
+        "id": "aws.thinkboxFrost",
+        "name": "AWS Thinkbox Frost",
+        "art": "2f8101932471064e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Thinkbox-Krakatoa_64.svg",
+        "id": "aws.thinkboxKrakatoa",
+        "name": "AWS Thinkbox Krakatoa",
+        "art": "82905a688cc6fe6b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Thinkbox-Stoke_64.svg",
+        "id": "aws.thinkboxStoke",
+        "name": "AWS Thinkbox Stoke",
+        "art": "ae3e6944ce6f3945"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_AWS-Thinkbox-XMesh_64.svg",
+        "id": "aws.thinkboxXMesh",
+        "name": "AWS Thinkbox XMesh",
+        "art": "0e9f9d777d22fcbc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_Amazon-Interactive-Video-Service_64.svg",
+        "id": "aws.interactiveVideoService",
+        "name": "Amazon Interactive Video Service",
+        "art": "3c9591c4f2fb8f42"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Media-Services/64/Arch_Amazon-Kinesis-Video-Streams_64.svg",
+        "id": "aws.kinesisVideoStreams2",
+        "name": "Amazon Kinesis Video Streams",
+        "art": "7175b461b3b43a6e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Application-Discovery-Service_64.svg",
+        "id": "aws.applicationDiscoveryService",
+        "name": "AWS Application Discovery Service",
+        "art": "62c5140c78c32783"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Application-Migration-Service_64.svg",
+        "id": "aws.applicationMigrationService",
+        "name": "AWS Application Migration Service",
+        "art": "27b4c223c739ffde"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Data-Transfer-Terminal_64.svg",
+        "id": "aws.dataTransferTerminal",
+        "name": "AWS Data Transfer Terminal",
+        "art": "96b219ad0a5cb9f3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-DataSync_64.svg",
+        "id": "aws.datasync",
+        "name": "AWS DataSync",
+        "art": "9baca32bd964e052"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Mainframe-Modernization_64.svg",
+        "id": "aws.mainframeModernization",
+        "name": "AWS Mainframe Modernization",
+        "art": "f0b828823683bd32"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Migration-Evaluator_64.svg",
+        "id": "aws.migrationEvaluator",
+        "name": "AWS Migration Evaluator",
+        "art": "7ee3143f5160273f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Transfer-Family_64.svg",
+        "id": "aws.transferFamily",
+        "name": "AWS Transfer Family",
+        "art": "f57fb84f22dde4a3"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Migration-Modernization/64/Arch_AWS-Transform_64.svg",
+        "id": "aws.transform",
+        "name": "AWS Transform",
+        "art": "34c7c978a16824d9"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-App-Mesh_64.svg",
+        "id": "aws.appMesh",
+        "name": "AWS App Mesh",
+        "art": "e561cc1a857af0aa"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Client-VPN_64.svg",
+        "id": "aws.clientVPN",
+        "name": "AWS Client VPN",
+        "art": "88d8ad50b5bbbec7"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Cloud-Map_64.svg",
+        "id": "aws.cloudMap",
+        "name": "AWS Cloud Map",
+        "art": "1dce9a756a5e03ae"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Cloud-WAN_64.svg",
+        "id": "aws.cloudWAN",
+        "name": "AWS Cloud WAN",
+        "art": "cc699a6af3af0858"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Direct-Connect_64.svg",
+        "id": "aws.directConnect",
+        "name": "AWS Direct Connect",
+        "art": "b2673b736f3bef6f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Global-Accelerator_64.svg",
+        "id": "aws.globalAccelerator",
+        "name": "AWS Global Accelerator",
+        "art": "70b86759fba0444c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Interconnect_64.svg",
+        "id": "aws.interconnect",
+        "name": "AWS Interconnect",
+        "art": "7867ee40d4f29ef2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-PrivateLink_64.svg",
+        "id": "aws.privatelink",
+        "name": "AWS PrivateLink",
+        "art": "91e98179233e7ab2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-RTB-Fabric_64.svg",
+        "id": "aws.rtbFabric",
+        "name": "AWS RTB Fabric",
+        "art": "61c33fd880da5389"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Site-to-Site-VPN_64.svg",
+        "id": "aws.siteToSiteVPN",
+        "name": "AWS Site to Site VPN",
+        "art": "298ea4699c71d65e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Transit-Gateway_64.svg",
+        "id": "aws.transitGateway",
+        "name": "AWS Transit Gateway",
+        "art": "b7d3fd23eacb2b8d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_AWS-Verified-Access_64.svg",
+        "id": "aws.verifiedAccess",
+        "name": "AWS Verified Access",
+        "art": "e8d89002520dadae"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Amazon-API-Gateway_64.svg",
+        "id": "aws.apiGateway",
+        "name": "Amazon API Gateway",
+        "art": "3607b5409075df54"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Amazon-Application-Recovery-Controller_64.svg",
+        "id": "aws.applicationRecoveryController",
+        "name": "Amazon Application Recovery Controller",
+        "art": "b98969fb4a5d3431"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Amazon-CloudFront_64.svg",
+        "id": "aws.cloudfront",
+        "name": "Amazon CloudFront",
+        "art": "50bfcb827b300fe5"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Amazon-Route-53_64.svg",
+        "id": "aws.route53",
+        "name": "Amazon Route 53",
+        "art": "8f4e3909cca371c6"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Amazon-VPC-Lattice_64.svg",
+        "id": "aws.vpcLattice",
+        "name": "Amazon VPC Lattice",
+        "art": "2fd18b3378020b1a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Amazon-Virtual-Private-Cloud_64.svg",
+        "id": "aws.virtualPrivateCloud",
+        "name": "Amazon Virtual Private Cloud",
+        "art": "21326e3e68cbd9af"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Networking-Content-Delivery/64/Arch_Elastic-Load-Balancing_64.svg",
+        "id": "aws.elasticLoadBalancing",
+        "name": "Elastic Load Balancing",
+        "art": "1ca98210496113de"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Quantum-Technologies/64/Arch_Amazon-Braket_64.svg",
+        "id": "aws.braket",
+        "name": "Amazon Braket",
+        "art": "335fd8057b2ba297"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Satellite/64/Arch_AWS-Ground-Station_64.svg",
+        "id": "aws.groundStation",
+        "name": "AWS Ground Station",
+        "art": "2a53690f390beb0c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Artifact_64.svg",
+        "id": "aws.artifact",
+        "name": "AWS Artifact",
+        "art": "ea8adc6ff7bcbb36"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Audit-Manager_64.svg",
+        "id": "aws.auditManager",
+        "name": "AWS Audit Manager",
+        "art": "043f8255eb910f28"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Certificate-Manager_64.svg",
+        "id": "aws.certificateManager",
+        "name": "AWS Certificate Manager",
+        "art": "aec6f21454c29459"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-CloudHSM_64.svg",
+        "id": "aws.cloudhsm",
+        "name": "AWS CloudHSM",
+        "art": "41efd8520a619828"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Directory-Service_64.svg",
+        "id": "aws.directoryService",
+        "name": "AWS Directory Service",
+        "art": "4e2ee896be7afe2f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Firewall-Manager_64.svg",
+        "id": "aws.firewallManager",
+        "name": "AWS Firewall Manager",
+        "art": "be3908288901ca96"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-IAM-Identity-Center_64.svg",
+        "id": "aws.iamIdentityCenter",
+        "name": "AWS IAM Identity Center",
+        "art": "c8339e48fc332b5a"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Identity-and-Access-Management_64.svg",
+        "id": "aws.identityAndAccessManagement",
+        "name": "AWS Identity and Access Management",
+        "art": "1eaa5a780ab66798"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Key-Management-Service_64.svg",
+        "id": "aws.keyManagementService",
+        "name": "AWS Key Management Service",
+        "art": "c26628119ad531bd"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Network-Firewall_64.svg",
+        "id": "aws.networkFirewall",
+        "name": "AWS Network Firewall",
+        "art": "534b91995d2c4095"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Payment-Cryptography_64.svg",
+        "id": "aws.paymentCryptography",
+        "name": "AWS Payment Cryptography",
+        "art": "dd955f82503afa93"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Private-Certificate-Authority_64.svg",
+        "id": "aws.privateCertificateAuthority",
+        "name": "AWS Private Certificate Authority",
+        "art": "00603f4c5515276f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Resource-Access-Manager_64.svg",
+        "id": "aws.resourceAccessManager",
+        "name": "AWS Resource Access Manager",
+        "art": "02c7f50e7ab133ab"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Secrets-Manager_64.svg",
+        "id": "aws.secretsManager",
+        "name": "AWS Secrets Manager",
+        "art": "83d67a958fdfd330"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Security-Agent_64.svg",
+        "id": "aws.securityAgent",
+        "name": "AWS Security Agent",
+        "art": "05bc69715acdbdce"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Security-Hub_64.svg",
+        "id": "aws.securityHub",
+        "name": "AWS Security Hub",
+        "art": "6581d863dcd178cc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Security-Incident-Response_64.svg",
+        "id": "aws.securityIncidentResponse",
+        "name": "AWS Security Incident Response",
+        "art": "567ed041ac86084f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Shield_64.svg",
+        "id": "aws.shield",
+        "name": "AWS Shield",
+        "art": "83c95454e55ca966"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-Signer_64.svg",
+        "id": "aws.signer",
+        "name": "AWS Signer",
+        "art": "685194f435a1a64b"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_AWS-WAF_64.svg",
+        "id": "aws.waf",
+        "name": "AWS WAF",
+        "art": "84f51996a18d3ced"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Cloud-Directory_64.svg",
+        "id": "aws.cloudDirectory",
+        "name": "Amazon Cloud Directory",
+        "art": "e36ea3145505dad1"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Cognito_64.svg",
+        "id": "aws.cognito",
+        "name": "Amazon Cognito",
+        "art": "3d52eeb2f562863f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Detective_64.svg",
+        "id": "aws.detective",
+        "name": "Amazon Detective",
+        "art": "1abfb55c91b26d30"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-GuardDuty_64.svg",
+        "id": "aws.guardduty",
+        "name": "Amazon GuardDuty",
+        "art": "40e051a55ca0f841"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Inspector_64.svg",
+        "id": "aws.inspector",
+        "name": "Amazon Inspector",
+        "art": "f938170136f20b27"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Macie_64.svg",
+        "id": "aws.macie",
+        "name": "Amazon Macie",
+        "art": "5e9b20ae3e4525d4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Security-Lake_64.svg",
+        "id": "aws.securityLake",
+        "name": "Amazon Security Lake",
+        "art": "94ed4e4d2911dcb2"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Security-Identity/64/Arch_Amazon-Verified-Permissions_64.svg",
+        "id": "aws.verifiedPermissions",
+        "name": "Amazon Verified Permissions",
+        "art": "41c4a097cc4e08ce"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_AWS-Backup_64.svg",
+        "id": "aws.backup",
+        "name": "AWS Backup",
+        "art": "50fd2fa0c4800c32"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_AWS-Elastic-Disaster-Recovery_64.svg",
+        "id": "aws.elasticDisasterRecovery",
+        "name": "AWS Elastic Disaster Recovery",
+        "art": "4749a7f474a35a35"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_AWS-Snowball-Edge_64.svg",
+        "id": "aws.snowballEdge",
+        "name": "AWS Snowball Edge",
+        "art": "5ebbe7595bf29497"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_AWS-Snowball_64.svg",
+        "id": "aws.snowball",
+        "name": "AWS Snowball",
+        "art": "2bc57ae70f815c33"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_AWS-Storage-Gateway_64.svg",
+        "id": "aws.storageGateway",
+        "name": "AWS Storage Gateway",
+        "art": "18bbbf08b5a6cd39"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-EFS_64.svg",
+        "id": "aws.efs",
+        "name": "Amazon EFS",
+        "art": "3785e0efa75c856e"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-Elastic-Block-Store_64.svg",
+        "id": "aws.elasticBlockStore",
+        "name": "Amazon Elastic Block Store",
+        "art": "3941cf9f2217bd3f"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-FSx-for-Lustre_64.svg",
+        "id": "aws.fsxForLustre",
+        "name": "Amazon FSx for Lustre",
+        "art": "492788705ffc71fc"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-FSx-for-NetApp-ONTAP_64.svg",
+        "id": "aws.fsxForNetAppONTAP",
+        "name": "Amazon FSx for NetApp ONTAP",
+        "art": "c4ad6c20ec24e5e4"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-FSx-for-OpenZFS_64.svg",
+        "id": "aws.fsxForOpenZFS",
+        "name": "Amazon FSx for OpenZFS",
+        "art": "1a3f6f1b002b477d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-FSx-for-WFS_64.svg",
+        "id": "aws.fsxForWFS",
+        "name": "Amazon FSx for WFS",
+        "art": "770a4ba20a66f520"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-FSx_64.svg",
+        "id": "aws.fsx",
+        "name": "Amazon FSx",
+        "art": "45e501aa951a574d"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-File-Cache_64.svg",
+        "id": "aws.fileCache",
+        "name": "Amazon File Cache",
+        "art": "0ddcf0e69be651f0"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-S3-on-Outposts_64.svg",
+        "id": "aws.s3OnOutposts",
+        "name": "Amazon S3 on Outposts",
+        "art": "0a7c764e95353e02"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service-Glacier_64.svg",
+        "id": "aws.simpleStorageServiceGlacier",
+        "name": "Amazon Simple Storage Service Glacier",
+        "art": "df6100a6f6e6bc5c"
+      },
+      {
+        "key": "Architecture-Service-Icons/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service_64.svg",
+        "id": "aws.simpleStorageService",
+        "name": "Amazon Simple Storage Service",
+        "art": "e415a650f53b45c5"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Analytics_64.svg",
+        "id": "aws.analyticsCategory",
+        "name": "Analytics category",
+        "art": "f8fa6a3edae611f4"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Application-Integration_64.svg",
+        "id": "aws.applicationIntegrationCategory",
+        "name": "Application Integration category",
+        "art": "d159476d480f49f8"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Artificial-Intelligence_64.svg",
+        "id": "aws.artificialIntelligenceCategory",
+        "name": "Artificial Intelligence category",
+        "art": "e59cfcbd8c1bacf9"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Blockchain_64.svg",
+        "id": "aws.blockchainCategory",
+        "name": "Blockchain category",
+        "art": "b5d2a4832b4246ca"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Business-Applications_64.svg",
+        "id": "aws.businessApplicationsCategory",
+        "name": "Business Applications category",
+        "art": "d588e3477920afad"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Cloud-Financial-Management_64.svg",
+        "id": "aws.cloudFinancialManagementCategory",
+        "name": "Cloud Financial Management category",
+        "art": "e67b79dd5219d804"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Compute_64.svg",
+        "id": "aws.computeCategory",
+        "name": "Compute category",
+        "art": "1df64c3d31a95d50"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Containers_64.svg",
+        "id": "aws.containersCategory",
+        "name": "Containers category",
+        "art": "8acc13a673b35451"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Customer-Enablement_64.svg",
+        "id": "aws.customerEnablementCategory",
+        "name": "Customer Enablement category",
+        "art": "888369f019b6495c"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Customer-Experience_64.svg",
+        "id": "aws.customerExperienceCategory",
+        "name": "Customer Experience category",
+        "art": "97f78e014fa6a953"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Databases_64.svg",
+        "id": "aws.databasesCategory",
+        "name": "Databases category",
+        "art": "fd47cb9dda5397b0"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Developer-Tools_64.svg",
+        "id": "aws.developerToolsCategory",
+        "name": "Developer Tools category",
+        "art": "a8189788c24620e7"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_End-User-Computing_64.svg",
+        "id": "aws.endUserComputingCategory",
+        "name": "End User Computing category",
+        "art": "be18562a4622d788"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Front-End-Web-Mobile_64.svg",
+        "id": "aws.frontEndWebMobileCategory",
+        "name": "Front-End Web & Mobile category",
+        "art": "48a8da489aeb48d2"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Games_64.svg",
+        "id": "aws.gamesCategory",
+        "name": "Games category",
+        "art": "97b178a199c7a7f5"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Internet-of-Things_64.svg",
+        "id": "aws.internetOfThingsCategory",
+        "name": "Internet of Things category",
+        "art": "a90ea26cd23d2394"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Management-Tools_64.svg",
+        "id": "aws.managementToolsCategory",
+        "name": "Management Tools category",
+        "art": "f0db6f31e707a765"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Media-Services_64.svg",
+        "id": "aws.mediaServicesCategory",
+        "name": "Media Services category",
+        "art": "0ce755c3bd4597d7"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Migration-Modernization_64.svg",
+        "id": "aws.migrationModernizationCategory",
+        "name": "Migration & Modernization category",
+        "art": "8409bbc3f164caa5"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Multicloud-and-Hybrid_64.svg",
+        "id": "aws.multicloudHybridCategory",
+        "name": "Multicloud & Hybrid category",
+        "art": "517bff89f517482d"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Networking-Content-Delivery_64.svg",
+        "id": "aws.networkingContentDeliveryCategory",
+        "name": "Networking & Content Delivery category",
+        "art": "c44823b8ba3c21c0"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Quantum-Technologies_64.svg",
+        "id": "aws.quantumTechnologiesCategory",
+        "name": "Quantum Technologies category",
+        "art": "124735a96439fe64"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Satellite_64.svg",
+        "id": "aws.satelliteCategory",
+        "name": "Satellite category",
+        "art": "a92767c71ad4bc5a"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Security-Identity_64.svg",
+        "id": "aws.securityIdentityComplianceCategory",
+        "name": "Security, Identity & Compliance category",
+        "art": "78b7b0c4183f8742"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Serverless_64.svg",
+        "id": "aws.serverlessCategory",
+        "name": "Serverless category",
+        "art": "faa2038f713a5280"
+      },
+      {
+        "key": "Category-Icons/Arch-Category_64/Arch-Category_Storage_64.svg",
+        "id": "aws.storageCategory",
+        "name": "Storage category",
+        "art": "c5ed567d096d16da"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_AWS-Data-Exchange-for-APIs_48.svg",
+        "id": "aws.dataExchangeForAPIs",
+        "name": "AWS Data Exchange for APIs",
+        "art": "82a6810496683bf7"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_AWS-Glue_AWS-Glue-for-Ray_48.svg",
+        "id": "aws.glueAWSGlueForRay",
+        "name": "AWS Glue AWS Glue for Ray",
+        "art": "1fc721bf61eb5d6d"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_AWS-Glue_Crawler_48.svg",
+        "id": "aws.glueCrawler",
+        "name": "AWS Glue Crawler",
+        "art": "f97606bff2977d05"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_AWS-Glue_Data-Catalog_48.svg",
+        "id": "aws.glueDataCatalog",
+        "name": "AWS Glue Data Catalog",
+        "art": "2e63286d98cee83c"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_AWS-Glue_Data-Quality_48.svg",
+        "id": "aws.glueDataQuality",
+        "name": "AWS Glue Data Quality",
+        "art": "3fd69a188231953e"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_AWS-Lake-Formation_Data-Lake_48.svg",
+        "id": "aws.lakeFormationDataLake",
+        "name": "AWS Lake Formation Data Lake",
+        "art": "03acc8cf4de82893"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Athena_Data-Source-Connectors_48.svg",
+        "id": "aws.athenaDataSourceConnectors",
+        "name": "Amazon Athena Data Source Connectors",
+        "art": "4a4aa4844bb14e8c"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-CloudSearch_Search-Documents_48.svg",
+        "id": "aws.cloudsearchSearchDocuments",
+        "name": "Amazon CloudSearch Search Documents",
+        "art": "1009c7a023938f5c"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-DataZone_Business-Data-Catalog_48.svg",
+        "id": "aws.datazoneBusinessDataCatalog",
+        "name": "Amazon DataZone Business Data Catalog",
+        "art": "bcdbcbe88607f030"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-DataZone_Data-Portal_48.svg",
+        "id": "aws.datazoneDataPortal",
+        "name": "Amazon DataZone Data Portal",
+        "art": "3713df73f2d65db8"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-DataZone_Data-Projects_48.svg",
+        "id": "aws.datazoneDataProjects",
+        "name": "Amazon DataZone Data Projects",
+        "art": "48bcff4cdb3e7acb"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-EMR_Cluster_48.svg",
+        "id": "aws.emrCluster",
+        "name": "Amazon EMR Cluster",
+        "art": "3b3bb1e0b3dc53e0"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-EMR_EMR-Engine_48.svg",
+        "id": "aws.emrEMREngine",
+        "name": "Amazon EMR EMR Engine",
+        "art": "4561951cbbd3aacd"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-EMR_HDFS-Cluster_48.svg",
+        "id": "aws.emrHDFSCluster",
+        "name": "Amazon EMR HDFS Cluster",
+        "art": "13311e806a98598f"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-MSK_Amazon-MSK-Connect_48.svg",
+        "id": "aws.mskAmazonMSKConnect",
+        "name": "Amazon MSK Amazon MSK Connect",
+        "art": "9621eb1ef58121d2"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_Cluster-Administrator-Node_48.svg",
+        "id": "aws.opensearchServiceClusterAdministratorNode",
+        "name": "Amazon OpenSearch Service Cluster Administrator Node",
+        "art": "bdb12ac99f13e5db"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_Data-Node_48.svg",
+        "id": "aws.opensearchServiceDataNode",
+        "name": "Amazon OpenSearch Service Data Node",
+        "art": "03a50daabcb1bfc2"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_Index_48.svg",
+        "id": "aws.opensearchServiceIndex",
+        "name": "Amazon OpenSearch Service Index",
+        "art": "e942cff6c1fd5d3f"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_Observability_48.svg",
+        "id": "aws.opensearchServiceObservability",
+        "name": "Amazon OpenSearch Service Observability",
+        "art": "df021280b5dd6baa"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_OpenSearch-Dashboards_48.svg",
+        "id": "aws.opensearchServiceOpenSearchDashboards",
+        "name": "Amazon OpenSearch Service OpenSearch Dashboards",
+        "art": "562bbc5d6005156b"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_OpenSearch-Ingestion_48.svg",
+        "id": "aws.opensearchServiceOpenSearchIngestion",
+        "name": "Amazon OpenSearch Service OpenSearch Ingestion",
+        "art": "6cfc8b1fd4618786"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_Traces_48.svg",
+        "id": "aws.opensearchServiceTraces",
+        "name": "Amazon OpenSearch Service Traces",
+        "art": "1b0e18307811297d"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-OpenSearch-Service_UltraWarm-Node_48.svg",
+        "id": "aws.opensearchServiceUltraWarmNode",
+        "name": "Amazon OpenSearch Service UltraWarm Node",
+        "art": "472c6aec4049e520"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_Auto-copy_48.svg",
+        "id": "aws.redshiftAutoCopy",
+        "name": "Amazon Redshift Auto copy",
+        "art": "5592a53bf2af5c41"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_Data-Sharing-Governance_48.svg",
+        "id": "aws.redshiftDataSharingGovernance",
+        "name": "Amazon Redshift Data Sharing Governance",
+        "art": "46fc8b7355f925e2"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_Dense-Compute-Node_48.svg",
+        "id": "aws.redshiftDenseComputeNode",
+        "name": "Amazon Redshift Dense Compute Node",
+        "art": "88ffab714f2db42d"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_Dense-Storage-Node_48.svg",
+        "id": "aws.redshiftDenseStorageNode",
+        "name": "Amazon Redshift Dense Storage Node",
+        "art": "c7cacfd2df3ab3bf"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_ML_48.svg",
+        "id": "aws.redshiftML",
+        "name": "Amazon Redshift ML",
+        "art": "92e7fc49a10fb0a5"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_Query-Editor-v2.0_48.svg",
+        "id": "aws.redshiftQueryEditorV20",
+        "name": "Amazon Redshift Query Editor v2.0",
+        "art": "756c73943641da47"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_RA3_48.svg",
+        "id": "aws.redshiftRA3",
+        "name": "Amazon Redshift RA3",
+        "art": "a58237affa06d825"
+      },
+      {
+        "key": "Resource-Icons/Res_Analytics/Res_Amazon-Redshift_Streaming-Ingestion_48.svg",
+        "id": "aws.redshiftStreamingIngestion",
+        "name": "Amazon Redshift Streaming Ingestion",
+        "art": "8a6be8f7a2678c5d"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge-Event_48.svg",
+        "id": "aws.eventbridgeEvent",
+        "name": "Amazon EventBridge Event",
+        "art": "80103636f2f6d69d"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Custom-Event-Bus_48.svg",
+        "id": "aws.eventbridgeCustomEventBus",
+        "name": "Amazon EventBridge Custom Event Bus",
+        "art": "949650040dc499f7"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Default-Event-Bus_48.svg",
+        "id": "aws.eventbridgeDefaultEventBus",
+        "name": "Amazon EventBridge Default Event Bus",
+        "art": "9ddf5001247d306d"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Pipes_48.svg",
+        "id": "aws.eventbridgePipes",
+        "name": "Amazon EventBridge Pipes",
+        "art": "46741fff1e4d9df8"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Rule_48.svg",
+        "id": "aws.eventbridgeRule",
+        "name": "Amazon EventBridge Rule",
+        "art": "dcdcce798ca26562"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Saas-Partner-Event_48.svg",
+        "id": "aws.eventbridgeSaasPartnerEvent",
+        "name": "Amazon EventBridge Saas Partner Event",
+        "art": "b98185dc0fffa8cd"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Scheduler_48.svg",
+        "id": "aws.eventbridgeScheduler",
+        "name": "Amazon EventBridge Scheduler",
+        "art": "a77fe03e35cd1667"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Schema-Registry_48.svg",
+        "id": "aws.eventbridgeSchemaRegistry",
+        "name": "Amazon EventBridge Schema Registry",
+        "art": "05d88276469d599d"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-EventBridge_Schema_48.svg",
+        "id": "aws.eventbridgeSchema",
+        "name": "Amazon EventBridge Schema",
+        "art": "84508c02e4a8bd0b"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-MQ_Broker_48.svg",
+        "id": "aws.mqBroker",
+        "name": "Amazon MQ Broker",
+        "art": "8396fb7d2ee20be8"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-Simple-Notification-Service_Email-Notification_48.svg",
+        "id": "aws.simpleNotificationServiceEmailNotification",
+        "name": "Amazon Simple Notification Service Email Notification",
+        "art": "30ec023c794a956e"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-Simple-Notification-Service_HTTP-Notification_48.svg",
+        "id": "aws.simpleNotificationServiceHTTPNotification",
+        "name": "Amazon Simple Notification Service HTTP Notification",
+        "art": "5b07f299bb3df104"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-Simple-Notification-Service_Topic_48.svg",
+        "id": "aws.simpleNotificationServiceTopic",
+        "name": "Amazon Simple Notification Service Topic",
+        "art": "9774a193c7b07471"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-Simple-Queue-Service_Message_48.svg",
+        "id": "aws.simpleQueueServiceMessage",
+        "name": "Amazon Simple Queue Service Message",
+        "art": "3fcfc03c77febe43"
+      },
+      {
+        "key": "Resource-Icons/Res_Application-Integration/Res_Amazon-Simple-Queue-Service_Queue_48.svg",
+        "id": "aws.simpleQueueServiceQueue",
+        "name": "Amazon Simple Queue Service Queue",
+        "art": "cae0d388b378ed4b"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-DevOps-Guru_Insights_48.svg",
+        "id": "aws.devopsGuruInsights",
+        "name": "Amazon DevOps Guru Insights",
+        "art": "9deb2bda9a5641d2"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-Rekognition_Image_48.svg",
+        "id": "aws.rekognitionImage",
+        "name": "Amazon Rekognition Image",
+        "art": "4908279d169d1bdc"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-Rekognition_Video_48.svg",
+        "id": "aws.rekognitionVideo",
+        "name": "Amazon Rekognition Video",
+        "art": "54b451b96da35311"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-SageMaker-AI_Canvas_48.svg",
+        "id": "aws.sagemakerAICanvas",
+        "name": "Amazon SageMaker AI Canvas",
+        "art": "9748200b2249e8fa"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-SageMaker-AI_Geospatial-ML_48.svg",
+        "id": "aws.sagemakerAIGeospatialML",
+        "name": "Amazon SageMaker AI Geospatial ML",
+        "art": "267591f9605693ca"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-SageMaker-AI_Model_48.svg",
+        "id": "aws.sagemakerAIModel",
+        "name": "Amazon SageMaker AI Model",
+        "art": "18fb18ad7d32bfb3"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-SageMaker-AI_Notebook_48.svg",
+        "id": "aws.sagemakerAINotebook",
+        "name": "Amazon SageMaker AI Notebook",
+        "art": "5be2ab9dae28b334"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-SageMaker-AI_Shadow-Testing_48.svg",
+        "id": "aws.sagemakerAIShadowTesting",
+        "name": "Amazon SageMaker AI Shadow Testing",
+        "art": "8698a8f077b18b6f"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-SageMaker-AI_Train_48.svg",
+        "id": "aws.sagemakerAITrain",
+        "name": "Amazon SageMaker AI Train",
+        "art": "7dcf34714039ecc8"
+      },
+      {
+        "key": "Resource-Icons/Res_Artificial-Intelligence/Res_Amazon-Textract_Analyze-Lending_48.svg",
+        "id": "aws.textractAnalyzeLending",
+        "name": "Amazon Textract Analyze Lending",
+        "art": "45adbacb677ed537"
+      },
+      {
+        "key": "Resource-Icons/Res_Blockchain/Res_Amazon-Managed-Blockchain_Blockchain_48.svg",
+        "id": "aws.managedBlockchainBlockchain",
+        "name": "Amazon Managed Blockchain Blockchain",
+        "art": "aaf253d53ff56ee5"
+      },
+      {
+        "key": "Resource-Icons/Res_Business-Applications/Res_Amazon-Pinpoint_Journey_48.svg",
+        "id": "aws.pinpointJourney",
+        "name": "Amazon Pinpoint Journey",
+        "art": "aec9725052823e8e"
+      },
+      {
+        "key": "Resource-Icons/Res_Business-Applications/Res_Amazon-Simple-Email-Service_Email_48.svg",
+        "id": "aws.simpleEmailServiceEmail",
+        "name": "Amazon Simple Email Service Email",
+        "art": "c178a99ae0a46cc0"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_AWS-Elastic-Beanstalk_Application_48.svg",
+        "id": "aws.elasticBeanstalkApplication",
+        "name": "AWS Elastic Beanstalk Application",
+        "art": "3491c05104fc5dc3"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_AWS-Elastic-Beanstalk_Deployment_48.svg",
+        "id": "aws.elasticBeanstalkDeployment",
+        "name": "AWS Elastic Beanstalk Deployment",
+        "art": "c3fe1496b6715add"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_AWS-Lambda_Lambda-Function_48.svg",
+        "id": "aws.lambdaLambdaFunction",
+        "name": "AWS Lambda Lambda Function",
+        "art": "114355325ef723f3"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_AMI_48.svg",
+        "id": "aws.ec2AMI",
+        "name": "Amazon EC2 AMI",
+        "art": "6dc0d055bd0091e1"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_AWS-Microservice-Extractor-for-.NET_48.svg",
+        "id": "aws.ec2AWSMicroserviceExtractorForNET",
+        "name": "Amazon EC2 AWS Microservice Extractor for .NET",
+        "art": "de0783cc7110612d"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Auto-Scaling_48.svg",
+        "id": "aws.ec2AutoScaling2",
+        "name": "Amazon EC2 Auto Scaling",
+        "art": "e80d98f7b617b61f"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_DB-Instance_48.svg",
+        "id": "aws.ec2DBInstance",
+        "name": "Amazon EC2 DB Instance",
+        "art": "f2f9f68a3bf2767c"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Elastic-IP-Address_48.svg",
+        "id": "aws.ec2ElasticIPAddress",
+        "name": "Amazon EC2 Elastic IP Address",
+        "art": "9ac9617badeea169"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Instance-with-CloudWatch_48.svg",
+        "id": "aws.ec2InstanceWithCloudWatch",
+        "name": "Amazon EC2 Instance with CloudWatch",
+        "art": "f455e2f18eafc7ab"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Instance_48.svg",
+        "id": "aws.ec2Instance",
+        "name": "Amazon EC2 Instance",
+        "art": "d324be7a54b39c81"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Instances_48.svg",
+        "id": "aws.ec2Instances",
+        "name": "Amazon EC2 Instances",
+        "art": "6d9bd9fa99af550a"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Rescue_48.svg",
+        "id": "aws.ec2Rescue",
+        "name": "Amazon EC2 Rescue",
+        "art": "32d57627e7f2e0aa"
+      },
+      {
+        "key": "Resource-Icons/Res_Compute/Res_Amazon-EC2_Spot-Instance_48.svg",
+        "id": "aws.ec2SpotInstance",
+        "name": "Amazon EC2 Spot Instance",
+        "art": "4e7303addf80f7da"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Registry_Image_48.svg",
+        "id": "aws.elasticContainerRegistryImage",
+        "name": "Amazon Elastic Container Registry Image",
+        "art": "127ead35a61b5950"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Registry_Registry_48.svg",
+        "id": "aws.elasticContainerRegistryRegistry",
+        "name": "Amazon Elastic Container Registry Registry",
+        "art": "d5379f0ae72114cc"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_Container-1_48.svg",
+        "id": "aws.elasticContainerServiceContainer1",
+        "name": "Amazon Elastic Container Service Container 1",
+        "art": "9d3f7ee8c5edea2c"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_Container-2_48.svg",
+        "id": "aws.elasticContainerServiceContainer2",
+        "name": "Amazon Elastic Container Service Container 2",
+        "art": "458d2ed6db1e9e1c"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_Container-3_48.svg",
+        "id": "aws.elasticContainerServiceContainer3",
+        "name": "Amazon Elastic Container Service Container 3",
+        "art": "fff2da2f6238cb8d"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_CopiIoT-CLI_48.svg",
+        "id": "aws.elasticContainerServiceCopiIoTCLI",
+        "name": "Amazon Elastic Container Service CopiIoT CLI",
+        "art": "c127ca354c3ca31f"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_ECS-Service-Connect_48.svg",
+        "id": "aws.elasticContainerServiceECSServiceConnect",
+        "name": "Amazon Elastic Container Service ECS Service Connect",
+        "art": "d694b714ddf9bf39"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_Service_48.svg",
+        "id": "aws.elasticContainerServiceService",
+        "name": "Amazon Elastic Container Service Service",
+        "art": "a27c2d97cb1da7d6"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Container-Service_Task_48.svg",
+        "id": "aws.elasticContainerServiceTask",
+        "name": "Amazon Elastic Container Service Task",
+        "art": "bd6216b5a664b687"
+      },
+      {
+        "key": "Resource-Icons/Res_Containers/Res_Amazon-Elastic-Kubernetes-Service_EKS-on-Outposts_48.svg",
+        "id": "aws.elasticKubernetesServiceEKSOnOutposts",
+        "name": "Amazon Elastic Kubernetes Service EKS on Outposts",
+        "art": "0a2ee42d4358d9df"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_AWS-Database-Migration-Service_Database-migration-workflow-or-job_48.svg",
+        "id": "aws.databaseMigrationServiceDatabaseMigrationWorkflowOrJob",
+        "name": "AWS Database Migration Service Database migration workflow or job",
+        "art": "d49c55e7aeb06ac5"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-Instance_48.svg",
+        "id": "aws.auroraInstance",
+        "name": "Amazon Aurora Instance",
+        "art": "e313a9e221d94efa"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-MariaDB-Instance-Alternate_48.svg",
+        "id": "aws.auroraMariaDBInstanceAlternate",
+        "name": "Amazon Aurora MariaDB Instance Alternate",
+        "art": "a6bfc8fa100424c3"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-MariaDB-Instance_48.svg",
+        "id": "aws.auroraMariaDBInstance",
+        "name": "Amazon Aurora MariaDB Instance",
+        "art": "df96102e771ac5e6"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-MySQL-Instance-Alternate_48.svg",
+        "id": "aws.auroraMySQLInstanceAlternate",
+        "name": "Amazon Aurora MySQL Instance Alternate",
+        "art": "3e04fe9b98ab7450"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-MySQL-Instance_48.svg",
+        "id": "aws.auroraMySQLInstance",
+        "name": "Amazon Aurora MySQL Instance",
+        "art": "b13965c93fb31f71"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-Oracle-Instance-Alternate_48.svg",
+        "id": "aws.auroraOracleInstanceAlternate",
+        "name": "Amazon Aurora Oracle Instance Alternate",
+        "art": "9e31d74f62aa9d11"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-Oracle-Instance_48.svg",
+        "id": "aws.auroraOracleInstance",
+        "name": "Amazon Aurora Oracle Instance",
+        "art": "f20fdf2b786444b9"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-PIOPS-Instance_48.svg",
+        "id": "aws.auroraPIOPSInstance",
+        "name": "Amazon Aurora PIOPS Instance",
+        "art": "11b5bf5ab241cb90"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-PostgreSQL-Instance-Alternate_48.svg",
+        "id": "aws.auroraPostgreSQLInstanceAlternate",
+        "name": "Amazon Aurora PostgreSQL Instance Alternate",
+        "art": "9bd53f5f60e43e51"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-PostgreSQL-Instance_48.svg",
+        "id": "aws.auroraPostgreSQLInstance",
+        "name": "Amazon Aurora PostgreSQL Instance",
+        "art": "579b747cee2e2ec5"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-SQL-Server-Instance-Alternate_48.svg",
+        "id": "aws.auroraSQLServerInstanceAlternate",
+        "name": "Amazon Aurora SQL Server Instance Alternate",
+        "art": "7d28585a8ddac73b"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora-SQL-Server-Instance_48.svg",
+        "id": "aws.auroraSQLServerInstance",
+        "name": "Amazon Aurora SQL Server Instance",
+        "art": "30cb1bcae1bc6d6b"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora_Amazon-Aurora-Instance-alternate_48.svg",
+        "id": "aws.auroraAmazonAuroraInstanceAlternate",
+        "name": "Amazon Aurora Amazon Aurora Instance alternate",
+        "art": "402839e0c4aac97b"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora_Amazon-RDS-Instance-Aternate_48.svg",
+        "id": "aws.auroraAmazonRDSInstanceAternate",
+        "name": "Amazon Aurora Amazon RDS Instance Aternate",
+        "art": "aa67f57f060af438"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora_Amazon-RDS-Instance_48.svg",
+        "id": "aws.auroraAmazonRDSInstance",
+        "name": "Amazon Aurora Amazon RDS Instance",
+        "art": "0962c4c64f5a8369"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-Aurora_Trusted-Language-Extensions-for-PostgreSQL_48.svg",
+        "id": "aws.auroraTrustedLanguageExtensionsForPostgreSQL",
+        "name": "Amazon Aurora Trusted Language Extensions for PostgreSQL",
+        "art": "315d8d75e4590c31"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DocumentDB_Elastic-Clusters_48.svg",
+        "id": "aws.documentdbElasticClusters",
+        "name": "Amazon DocumentDB Elastic Clusters",
+        "art": "bf9a5429cad87d4f"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Amazon-DynamoDB-Accelerator_48.svg",
+        "id": "aws.dynamodbAmazonDynamoDBAccelerator",
+        "name": "Amazon DynamoDB Amazon DynamoDB Accelerator",
+        "art": "20157357968d8232"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Attribute_48.svg",
+        "id": "aws.dynamodbAttribute",
+        "name": "Amazon DynamoDB Attribute",
+        "art": "81045de0aa472daf"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Attributes_48.svg",
+        "id": "aws.dynamodbAttributes",
+        "name": "Amazon DynamoDB Attributes",
+        "art": "44bf5089c6907de3"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Global-secondary-index_48.svg",
+        "id": "aws.dynamodbGlobalSecondaryIndex",
+        "name": "Amazon DynamoDB Global secondary index",
+        "art": "653610c3c3d740bf"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Item_48.svg",
+        "id": "aws.dynamodbItem",
+        "name": "Amazon DynamoDB Item",
+        "art": "4aed2e0dd1560758"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Items_48.svg",
+        "id": "aws.dynamodbItems",
+        "name": "Amazon DynamoDB Items",
+        "art": "da6427b3778c1804"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Standard-Access-Table-Class_48.svg",
+        "id": "aws.dynamodbStandardAccessTableClass",
+        "name": "Amazon DynamoDB Standard Access Table Class",
+        "art": "04028d8279fd40c5"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Standard-Infrequent-Access-Table-Class_48.svg",
+        "id": "aws.dynamodbStandardInfrequentAccessTableClass",
+        "name": "Amazon DynamoDB Standard Infrequent Access Table Class",
+        "art": "26bfb211ee502dc7"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Stream_48.svg",
+        "id": "aws.dynamodbStream",
+        "name": "Amazon DynamoDB Stream",
+        "art": "406427c99d2a7ef4"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-DynamoDB_Table_48.svg",
+        "id": "aws.dynamodbTable",
+        "name": "Amazon DynamoDB Table",
+        "art": "8bae14342632a805"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-ElastiCache_Cache-Node_48.svg",
+        "id": "aws.elasticacheCacheNode",
+        "name": "Amazon ElastiCache Cache Node",
+        "art": "e197a1f804855da2"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-ElastiCache_ElastiCache-for-Memcached_48.svg",
+        "id": "aws.elasticacheElastiCacheForMemcached",
+        "name": "Amazon ElastiCache ElastiCache for Memcached",
+        "art": "efc9b8fc84798eff"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-ElastiCache_ElastiCache-for-Redis_48.svg",
+        "id": "aws.elasticacheElastiCacheForRedis",
+        "name": "Amazon ElastiCache ElastiCache for Redis",
+        "art": "32de75593d5ee112"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-ElastiCache_ElastiCache-for-Valkey_48.svg",
+        "id": "aws.elasticacheElastiCacheForValkey",
+        "name": "Amazon ElastiCache ElastiCache for Valkey",
+        "art": "b3d3e63dddab2559"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS-Proxy-Instance-Alternate_48.svg",
+        "id": "aws.rdsProxyInstanceAlternate",
+        "name": "Amazon RDS Proxy Instance Alternate",
+        "art": "9847eab41d63fa91"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS-Proxy-Instance_48.svg",
+        "id": "aws.rdsProxyInstance",
+        "name": "Amazon RDS Proxy Instance",
+        "art": "dfea1ceaa0062dfc"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS_Blue-Green-Deployments_48.svg",
+        "id": "aws.rdsBlueGreenDeployments",
+        "name": "Amazon RDS Blue Green Deployments",
+        "art": "a65759dfea2c81d9"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS_Multi-AZ-DB-Cluster_48.svg",
+        "id": "aws.rdsMultiAZDBCluster",
+        "name": "Amazon RDS Multi AZ DB Cluster",
+        "art": "200f24676e1fc672"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS_Multi-AZ_48.svg",
+        "id": "aws.rdsMultiAZ",
+        "name": "Amazon RDS Multi AZ",
+        "art": "a2d39a1d4808f1ba"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS_Optimized-Writes_48.svg",
+        "id": "aws.rdsOptimizedWrites",
+        "name": "Amazon RDS Optimized Writes",
+        "art": "4015eed0d79b49dc"
+      },
+      {
+        "key": "Resource-Icons/Res_Databases/Res_Amazon-RDS_Trusted-Language-Extensions-for-PostgreSQL_48.svg",
+        "id": "aws.rdsTrustedLanguageExtensionsForPostgreSQL",
+        "name": "Amazon RDS Trusted Language Extensions for PostgreSQL",
+        "art": "315d8d75e4590c31"
+      },
+      {
+        "key": "Resource-Icons/Res_Developer-Tools/Res_AWS-Cloud9_Cloud9_48.svg",
+        "id": "aws.cloud9Cloud9",
+        "name": "AWS Cloud9 Cloud9",
+        "art": "2b087695c2e555d2"
+      },
+      {
+        "key": "Resource-Icons/Res_Front-End-Web-Mobile/Res_AWS-Amplify_AWS-Amplify-Studio_48.svg",
+        "id": "aws.amplifyAWSAmplifyStudio",
+        "name": "AWS Amplify AWS Amplify Studio",
+        "art": "056964bb02908fe8"
+      },
+      {
+        "key": "Resource-Icons/Res_Front-End-Web-Mobile/Res_Amazon-Location-Service_Geofence_48.svg",
+        "id": "aws.locationServiceGeofence",
+        "name": "Amazon Location Service Geofence",
+        "art": "983e179ea5619b33"
+      },
+      {
+        "key": "Resource-Icons/Res_Front-End-Web-Mobile/Res_Amazon-Location-Service_Map _48.svg",
+        "id": "aws.locationServiceMap",
+        "name": "Amazon Location Service Map",
+        "art": "fd181569f7e1decd"
+      },
+      {
+        "key": "Resource-Icons/Res_Front-End-Web-Mobile/Res_Amazon-Location-Service_Place_48.svg",
+        "id": "aws.locationServicePlace",
+        "name": "Amazon Location Service Place",
+        "art": "6f84e67bc4fb16df"
+      },
+      {
+        "key": "Resource-Icons/Res_Front-End-Web-Mobile/Res_Amazon-Location-Service_Routes_48.svg",
+        "id": "aws.locationServiceRoutes",
+        "name": "Amazon Location Service Routes",
+        "art": "3e3b2c9144234df5"
+      },
+      {
+        "key": "Resource-Icons/Res_Front-End-Web-Mobile/Res_Amazon-Location-Service_Track _48.svg",
+        "id": "aws.locationServiceTrack",
+        "name": "Amazon Location Service Track",
+        "art": "9467a21058955c4c"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_AWS-Management-Console_48_Light.svg",
+        "id": "aws.managementConsole2",
+        "name": "AWS Management Console",
+        "art": "ca7c90ab5a0b0fb9"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Alert_48_Light.svg",
+        "id": "aws.alert",
+        "name": "Alert",
+        "art": "2c5d207bf8d38f4f"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Authenticated-User_48_Light.svg",
+        "id": "aws.authenticatedUser",
+        "name": "Authenticated User",
+        "art": "28c1e7e41e643ca4"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Camera_48_Light.svg",
+        "id": "aws.camera",
+        "name": "Camera",
+        "art": "5af4078766b11506"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Chat_48_Light.svg",
+        "id": "aws.chat",
+        "name": "Chat",
+        "art": "559d88432ae48668"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Client_48_Light.svg",
+        "id": "aws.client",
+        "name": "Client",
+        "art": "3fb9ade53967b1f9"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Cold-Storage_48_Light.svg",
+        "id": "aws.coldStorage",
+        "name": "Cold Storage",
+        "art": "381a0a0bdff0b6a0"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Credentials_48_Light.svg",
+        "id": "aws.credentials",
+        "name": "Credentials",
+        "art": "5c12617e71014610"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Data-Stream_48_Light.svg",
+        "id": "aws.dataStream",
+        "name": "Data Stream",
+        "art": "86e0480144c12d04"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Data-Table_48_Light.svg",
+        "id": "aws.dataTable",
+        "name": "Data Table",
+        "art": "2bbd3b8a82fc0c90"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Database_48_Light.svg",
+        "id": "aws.database",
+        "name": "Database",
+        "art": "41a3a944c9ac4447"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Disk_48_Light.svg",
+        "id": "aws.disk",
+        "name": "Disk",
+        "art": "3da5e38f8dc0cc1e"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Document_48_Light.svg",
+        "id": "aws.document",
+        "name": "Document",
+        "art": "821a865e2dc1d2d2"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Documents_48_Light.svg",
+        "id": "aws.documents",
+        "name": "Documents",
+        "art": "d50fc72d4dc9acf3"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Email_48_Light.svg",
+        "id": "aws.email",
+        "name": "Email",
+        "art": "af0b44e8e08b3161"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Firewall_48_Light.svg",
+        "id": "aws.firewall",
+        "name": "Firewall",
+        "art": "9e3e55dc3a910a73"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Folder_48_Light.svg",
+        "id": "aws.folder",
+        "name": "Folder",
+        "art": "774470e6b821cda8"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Folders_48_Light.svg",
+        "id": "aws.folders",
+        "name": "Folders",
+        "art": "6f0f88d31459b5cf"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Forums_48_Light.svg",
+        "id": "aws.forums",
+        "name": "Forums",
+        "art": "042d8697493fa323"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Gear_48_Light.svg",
+        "id": "aws.gear",
+        "name": "Gear",
+        "art": "fe82104e89a1c746"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Generic-Application_48_Light.svg",
+        "id": "aws.genericApplication",
+        "name": "Generic Application",
+        "art": "5959a2c9b446898f"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Git-Repository_48_Light.svg",
+        "id": "aws.gitRepository",
+        "name": "Git Repository",
+        "art": "3926cebaa7b7fdbf"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Globe_48_Light.svg",
+        "id": "aws.globe",
+        "name": "Globe",
+        "art": "2545a5f7ac13dca5"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Internet-alt1_48_Light.svg",
+        "id": "aws.internetAlt1",
+        "name": "Internet alt1",
+        "art": "1a898a402973c860"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Internet-alt2_48_Light.svg",
+        "id": "aws.internetAlt2",
+        "name": "Internet alt2",
+        "art": "18bb5e130eb19bb8"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Internet_48_Light.svg",
+        "id": "aws.internet",
+        "name": "Internet",
+        "art": "922c9cb5331f5a82"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_JSON-Script_48_Light.svg",
+        "id": "aws.jsonScript",
+        "name": "JSON Script",
+        "art": "77cf6dce1d73fa6a"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Logs_48_Light.svg",
+        "id": "aws.logs",
+        "name": "Logs",
+        "art": "987515eab01f6f07"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Magnifying-Glass_48_Light.svg",
+        "id": "aws.magnifyingGlass",
+        "name": "Magnifying Glass",
+        "art": "590cf316fe4a26b5"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Metrics_48_Light.svg",
+        "id": "aws.metrics",
+        "name": "Metrics",
+        "art": "b1b6e9590676c86f"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Mobile-client_48_Light.svg",
+        "id": "aws.mobileClient",
+        "name": "Mobile client",
+        "art": "cd45646a90056f90"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Multimedia_48_Light.svg",
+        "id": "aws.multimedia",
+        "name": "Multimedia",
+        "art": "38ac00d5ca6eb376"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Office-building_48_Light.svg",
+        "id": "aws.officeBuilding",
+        "name": "Office building",
+        "art": "ddd17ad6359246c9"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Programming-Language_48_Light.svg",
+        "id": "aws.programmingLanguage",
+        "name": "Programming Language",
+        "art": "f5f400b989e746fb"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Question_48_Light.svg",
+        "id": "aws.question",
+        "name": "Question",
+        "art": "3de0c79082f975ca"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Recover_48_Light.svg",
+        "id": "aws.recover",
+        "name": "Recover",
+        "art": "0ccc79c8e652c26c"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_SAML-token_48_Light.svg",
+        "id": "aws.samlToken",
+        "name": "SAML token",
+        "art": "425f237035f27d9c"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_SDK_48_Light.svg",
+        "id": "aws.sdk",
+        "name": "SDK",
+        "art": "e356ba214a5e0d5b"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_SSL-padlock_48_Light.svg",
+        "id": "aws.sslPadlock",
+        "name": "SSL padlock",
+        "art": "8247d5a071f3551a"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Server_48_Light.svg",
+        "id": "aws.server",
+        "name": "Server",
+        "art": "9b25ef79856ee1c6"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Servers_48_Light.svg",
+        "id": "aws.servers",
+        "name": "Servers",
+        "art": "66fcd1a6dcfddfc5"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Shield_48_Light.svg",
+        "id": "aws.shield2",
+        "name": "Shield",
+        "art": "a1b10721dcf8aa07"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Source-Code_48_Light.svg",
+        "id": "aws.sourceCode",
+        "name": "Source Code",
+        "art": "da305062cbe86509"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Tape-storage_48_Light.svg",
+        "id": "aws.tapeStorage",
+        "name": "Tape storage",
+        "art": "ef14f12da0d6c190"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Toolkit_48_Light.svg",
+        "id": "aws.toolkit",
+        "name": "Toolkit",
+        "art": "ef57962814eae714"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_User_48_Light.svg",
+        "id": "aws.user",
+        "name": "User",
+        "art": "463dd27dac1eb8a0"
+      },
+      {
+        "key": "Resource-Icons/Res_General-Icons/Res_48_Light/Res_Users_48_Light.svg",
+        "id": "aws.users",
+        "name": "Users",
+        "art": "e6f199c2341f8071"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Core_Device-Advisor_48.svg",
+        "id": "aws.iotCoreDeviceAdvisor",
+        "name": "AWS IoT Core Device Advisor",
+        "art": "be7881ead471dc6e"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Core_Device-Location_48.svg",
+        "id": "aws.iotCoreDeviceLocation",
+        "name": "AWS IoT Core Device Location",
+        "art": "d0296a31dfc85985"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Device-Defender_IoT-Device-Jobs_48.svg",
+        "id": "aws.iotDeviceDefenderIoTDeviceJobs",
+        "name": "AWS IoT Device Defender IoT Device Jobs",
+        "art": "50725a2ddc14bfdc"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Device-Management_Fleet-Hub_48.svg",
+        "id": "aws.iotDeviceManagementFleetHub",
+        "name": "AWS IoT Device Management Fleet Hub",
+        "art": "f3f3fbc8d380e0d9"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Device-Tester_48.svg",
+        "id": "aws.iotDeviceTester",
+        "name": "AWS IoT Device Tester",
+        "art": "926328502bb559d0"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Artifact_48.svg",
+        "id": "aws.iotGreengrassArtifact",
+        "name": "AWS IoT Greengrass Artifact",
+        "art": "10d9e3094937d5f2"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Component-Machine-Learning_48.svg",
+        "id": "aws.iotGreengrassComponentMachineLearning",
+        "name": "AWS IoT Greengrass Component Machine Learning",
+        "art": "f8987fa1c5f3a7f4"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Component-Nucleus_48.svg",
+        "id": "aws.iotGreengrassComponentNucleus",
+        "name": "AWS IoT Greengrass Component Nucleus",
+        "art": "4c7efc045703f5cd"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Component-Private_48.svg",
+        "id": "aws.iotGreengrassComponentPrivate",
+        "name": "AWS IoT Greengrass Component Private",
+        "art": "f8ff5a63cb36d6e5"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Component-Public_48.svg",
+        "id": "aws.iotGreengrassComponentPublic",
+        "name": "AWS IoT Greengrass Component Public",
+        "art": "7aa82f12a099b669"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Component_48.svg",
+        "id": "aws.iotGreengrassComponent",
+        "name": "AWS IoT Greengrass Component",
+        "art": "df8476944d62bc14"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Connector_48.svg",
+        "id": "aws.iotGreengrassConnector",
+        "name": "AWS IoT Greengrass Connector",
+        "art": "44208171d3f5b62c"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Interprocess-Communication_48.svg",
+        "id": "aws.iotGreengrassInterprocessCommunication",
+        "name": "AWS IoT Greengrass Interprocess Communication",
+        "art": "d5cab3927b94a4b0"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Protocol_48.svg",
+        "id": "aws.iotGreengrassProtocol",
+        "name": "AWS IoT Greengrass Protocol",
+        "art": "bb35181082c2e35b"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Recipe_48.svg",
+        "id": "aws.iotGreengrassRecipe",
+        "name": "AWS IoT Greengrass Recipe",
+        "art": "dccb1da5626f6a81"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Greengrass_Stream-Manager_48.svg",
+        "id": "aws.iotGreengrassStreamManager",
+        "name": "AWS IoT Greengrass Stream Manager",
+        "art": "9808923a6c0221d7"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Hardware-Board_48.svg",
+        "id": "aws.iotHardwareBoard",
+        "name": "AWS IoT Hardware Board",
+        "art": "6121751a191bda1e"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-Rule_48.svg",
+        "id": "aws.iotRule",
+        "name": "AWS IoT Rule",
+        "art": "86d7639fe5c9888a"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-SiteWise_Asset-Hierarchy_48.svg",
+        "id": "aws.iotSiteWiseAssetHierarchy",
+        "name": "AWS IoT SiteWise Asset Hierarchy",
+        "art": "78352ca42dbbcbe9"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-SiteWise_Asset-Model_48.svg",
+        "id": "aws.iotSiteWiseAssetModel",
+        "name": "AWS IoT SiteWise Asset Model",
+        "art": "cb6feda4ac58a1f9"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-SiteWise_Asset-Properties_48.svg",
+        "id": "aws.iotSiteWiseAssetProperties",
+        "name": "AWS IoT SiteWise Asset Properties",
+        "art": "bbc430bcf3f1f8af"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-SiteWise_Asset_48.svg",
+        "id": "aws.iotSiteWiseAsset",
+        "name": "AWS IoT SiteWise Asset",
+        "art": "44150f91d54bd007"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT-SiteWise_Data-Streams_48.svg",
+        "id": "aws.iotSiteWiseDataStreams",
+        "name": "AWS IoT SiteWise Data Streams",
+        "art": "f7fbba9a3c1e2929"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Action_48.svg",
+        "id": "aws.iotAction",
+        "name": "AWS IoT Action",
+        "art": "cf4380b78c88497d"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Actuator_48.svg",
+        "id": "aws.iotActuator",
+        "name": "AWS IoT Actuator",
+        "art": "71be97e4a1a58084"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Alexa_Enabled-Device_48.svg",
+        "id": "aws.iotAlexaEnabledDevice",
+        "name": "AWS IoT Alexa Enabled Device",
+        "art": "38a2a131d66e28b4"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Alexa_Skill_48.svg",
+        "id": "aws.iotAlexaSkill",
+        "name": "AWS IoT Alexa Skill",
+        "art": "38a2a131d66e28b4"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Alexa_Voice-Service_48.svg",
+        "id": "aws.iotAlexaVoiceService",
+        "name": "AWS IoT Alexa Voice Service",
+        "art": "b04570975ea4c330"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Certificate_48.svg",
+        "id": "aws.iotCertificate",
+        "name": "AWS IoT Certificate",
+        "art": "6324a4823d11fba9"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Desired-State_48.svg",
+        "id": "aws.iotDesiredState",
+        "name": "AWS IoT Desired State",
+        "art": "9759fb395a39b5bb"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Device-Gateway_48.svg",
+        "id": "aws.iotDeviceGateway",
+        "name": "AWS IoT Device Gateway",
+        "art": "86a0bc3e9b02f07b"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Echo_48.svg",
+        "id": "aws.iotEcho",
+        "name": "AWS IoT Echo",
+        "art": "accb067e1985ba62"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Fire-TV_Stick_48.svg",
+        "id": "aws.iotFireTVStick",
+        "name": "AWS IoT Fire TV Stick",
+        "art": "1ff3306103accb9d"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Fire_TV_48.svg",
+        "id": "aws.iotFireTV",
+        "name": "AWS IoT Fire TV",
+        "art": "314752d04ece0184"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_HTTP2-Protocol_48.svg",
+        "id": "aws.iotHTTP2Protocol",
+        "name": "AWS IoT HTTP2 Protocol",
+        "art": "631ed2dd5f43fcea"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_HTTP_Protocol_48.svg",
+        "id": "aws.iotHTTPProtocol",
+        "name": "AWS IoT HTTP Protocol",
+        "art": "0e17b068304f964d"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Lambda_Function_48.svg",
+        "id": "aws.iotLambdaFunction",
+        "name": "AWS IoT Lambda Function",
+        "art": "ad0c3a37f40f36bb"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_LoRaWAN-Protocol_48.svg",
+        "id": "aws.iotLoRaWANProtocol",
+        "name": "AWS IoT LoRaWAN Protocol",
+        "art": "e80401b04292037f"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_MQTT_Protocol_48.svg",
+        "id": "aws.iotMQTTProtocol",
+        "name": "AWS IoT MQTT Protocol",
+        "art": "e027fb7cb56ba865"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Over-Air-Update_48.svg",
+        "id": "aws.iotOverAirUpdate",
+        "name": "AWS IoT Over Air Update",
+        "art": "2ce1cb488dd07056"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Policy_48.svg",
+        "id": "aws.iotPolicy",
+        "name": "AWS IoT Policy",
+        "art": "d083311d35982030"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Reported-State_48.svg",
+        "id": "aws.iotReportedState",
+        "name": "AWS IoT Reported State",
+        "art": "6958e7d92be60ad2"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Sailboat_48.svg",
+        "id": "aws.iotSailboat",
+        "name": "AWS IoT Sailboat",
+        "art": "ed01cc3fbeb8923a"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Sensor_48.svg",
+        "id": "aws.iotSensor",
+        "name": "AWS IoT Sensor",
+        "art": "f1c224a58e768b63"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Servo_48.svg",
+        "id": "aws.iotServo",
+        "name": "AWS IoT Servo",
+        "art": "c0af7577c12e9d53"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Shadow_48.svg",
+        "id": "aws.iotShadow",
+        "name": "AWS IoT Shadow",
+        "art": "b83ca196cec6883f"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Simulator_48.svg",
+        "id": "aws.iotSimulator",
+        "name": "AWS IoT Simulator",
+        "art": "42cc74a4649d2f88"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Bank_48.svg",
+        "id": "aws.iotThingBank",
+        "name": "AWS IoT Thing Bank",
+        "art": "3154f799d2816f7d"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Bicycle_48.svg",
+        "id": "aws.iotThingBicycle",
+        "name": "AWS IoT Thing Bicycle",
+        "art": "89e438f30583337b"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Camera_48.svg",
+        "id": "aws.iotThingCamera",
+        "name": "AWS IoT Thing Camera",
+        "art": "efaade9aa799aed6"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Car_48.svg",
+        "id": "aws.iotThingCar",
+        "name": "AWS IoT Thing Car",
+        "art": "1f5b9d3bff35e7fe"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Cart_48.svg",
+        "id": "aws.iotThingCart",
+        "name": "AWS IoT Thing Cart",
+        "art": "c62f7da16a19bb24"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Coffee-Pot_48.svg",
+        "id": "aws.iotThingCoffeePot",
+        "name": "AWS IoT Thing Coffee Pot",
+        "art": "5ace53828b61e69f"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Door-Lock_48.svg",
+        "id": "aws.iotThingDoorLock",
+        "name": "AWS IoT Thing Door Lock",
+        "art": "bf3d16587c560163"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Factory_48.svg",
+        "id": "aws.iotThingFactory",
+        "name": "AWS IoT Thing Factory",
+        "art": "685a28a50531ff98"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_FreeRTOS-Device_48.svg",
+        "id": "aws.iotThingFreeRTOSDevice",
+        "name": "AWS IoT Thing FreeRTOS Device",
+        "art": "fc701f50d1138063"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Generic_48.svg",
+        "id": "aws.iotThingGeneric",
+        "name": "AWS IoT Thing Generic",
+        "art": "4aece431bd909aab"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_House_48.svg",
+        "id": "aws.iotThingHouse",
+        "name": "AWS IoT Thing House",
+        "art": "1aea4b83f81bcf96"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Humidity-Sensor_48.svg",
+        "id": "aws.iotThingHumiditySensor",
+        "name": "AWS IoT Thing Humidity Sensor",
+        "art": "a23b513888a5e718"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Industrial-PC_48.svg",
+        "id": "aws.iotThingIndustrialPC",
+        "name": "AWS IoT Thing Industrial PC",
+        "art": "fafd8adc1aa2df2c"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Lightbulb_48.svg",
+        "id": "aws.iotThingLightbulb",
+        "name": "AWS IoT Thing Lightbulb",
+        "art": "5a90eec12709bc38"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Medical-Emergency_48.svg",
+        "id": "aws.iotThingMedicalEmergency",
+        "name": "AWS IoT Thing Medical Emergency",
+        "art": "7a5f423583a27a49"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_PLC_48.svg",
+        "id": "aws.iotThingPLC",
+        "name": "AWS IoT Thing PLC",
+        "art": "0eb0699399de003e"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Police-Emergency_48.svg",
+        "id": "aws.iotThingPoliceEmergency",
+        "name": "AWS IoT Thing Police Emergency",
+        "art": "2cca931cd7264fdb"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Relay_48.svg",
+        "id": "aws.iotThingRelay",
+        "name": "AWS IoT Thing Relay",
+        "art": "1c379ca22d0649ad"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Stacklight_48.svg",
+        "id": "aws.iotThingStacklight",
+        "name": "AWS IoT Thing Stacklight",
+        "art": "0c02ca8277dc2123"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Temperature-Humidity-Sensor_48.svg",
+        "id": "aws.iotThingTemperatureHumiditySensor",
+        "name": "AWS IoT Thing Temperature Humidity Sensor",
+        "art": "d24505f9aa2ba8d3"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Temperature-Sensor_48.svg",
+        "id": "aws.iotThingTemperatureSensor",
+        "name": "AWS IoT Thing Temperature Sensor",
+        "art": "ead928bea97f7380"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Temperature-Vibration-Sensor_48.svg",
+        "id": "aws.iotThingTemperatureVibrationSensor",
+        "name": "AWS IoT Thing Temperature Vibration Sensor",
+        "art": "9e4ec9d058168b24"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Thermostat_48.svg",
+        "id": "aws.iotThingThermostat",
+        "name": "AWS IoT Thing Thermostat",
+        "art": "d031c1209585de8e"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Travel_48.svg",
+        "id": "aws.iotThingTravel",
+        "name": "AWS IoT Thing Travel",
+        "art": "e2968f8ce1411ba9"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Utility_48.svg",
+        "id": "aws.iotThingUtility",
+        "name": "AWS IoT Thing Utility",
+        "art": "457823d815361b4e"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Vibration-Sensor_48.svg",
+        "id": "aws.iotThingVibrationSensor",
+        "name": "AWS IoT Thing Vibration Sensor",
+        "art": "8e4714c58289d63e"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Thing_Windfarm_48.svg",
+        "id": "aws.iotThingWindfarm",
+        "name": "AWS IoT Thing Windfarm",
+        "art": "9a636a251282cf4f"
+      },
+      {
+        "key": "Resource-Icons/Res_IoT/Res_AWS-IoT_Topic_48.svg",
+        "id": "aws.iotTopic",
+        "name": "AWS IoT Topic",
+        "art": "3dbaced6ef95a60f"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-CloudFormation_Change-Set_48.svg",
+        "id": "aws.cloudformationChangeSet",
+        "name": "AWS CloudFormation Change Set",
+        "art": "38f1c506de2aed94"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-CloudFormation_Stack_48.svg",
+        "id": "aws.cloudformationStack",
+        "name": "AWS CloudFormation Stack",
+        "art": "5dd54ce16756994e"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-CloudFormation_Template_48.svg",
+        "id": "aws.cloudformationTemplate",
+        "name": "AWS CloudFormation Template",
+        "art": "85974db74db8a7de"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-CloudTrail_CloudTrail-Lake_48.svg",
+        "id": "aws.cloudtrailCloudTrailLake",
+        "name": "AWS CloudTrail CloudTrail Lake",
+        "art": "846e893d5ff21617"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-License-Manager_Application-Discovery_48.svg",
+        "id": "aws.licenseManagerApplicationDiscovery",
+        "name": "AWS License Manager Application Discovery",
+        "art": "9dbbd86182fdac1e"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-License-Manager_License-Blending_48.svg",
+        "id": "aws.licenseManagerLicenseBlending",
+        "name": "AWS License Manager License Blending",
+        "art": "ace00184b32b0c31"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Organizations_Account_48.svg",
+        "id": "aws.organizationsAccount",
+        "name": "AWS Organizations Account",
+        "art": "f74ebf6914cb5717"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Organizations_Management-Account_48.svg",
+        "id": "aws.organizationsManagementAccount",
+        "name": "AWS Organizations Management Account",
+        "art": "60f28c6de5c4c2be"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Organizations_Organizational-Unit_48.svg",
+        "id": "aws.organizationsOrganizationalUnit",
+        "name": "AWS Organizations Organizational Unit",
+        "art": "eb9b602e1acaa945"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Application-Manager_48.svg",
+        "id": "aws.systemsManagerApplicationManager",
+        "name": "AWS Systems Manager Application Manager",
+        "art": "58e2d37586ab57ad"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Automation_48.svg",
+        "id": "aws.systemsManagerAutomation",
+        "name": "AWS Systems Manager Automation",
+        "art": "a0c4371abed7938b"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Change-Calendar_48.svg",
+        "id": "aws.systemsManagerChangeCalendar",
+        "name": "AWS Systems Manager Change Calendar",
+        "art": "ea97da8e1a6a8a38"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Change-Manager_48.svg",
+        "id": "aws.systemsManagerChangeManager",
+        "name": "AWS Systems Manager Change Manager",
+        "art": "8ef45d9b831cab6c"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Compliance_48.svg",
+        "id": "aws.systemsManagerCompliance",
+        "name": "AWS Systems Manager Compliance",
+        "art": "33154bfdcca64729"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Distributor_48.svg",
+        "id": "aws.systemsManagerDistributor",
+        "name": "AWS Systems Manager Distributor",
+        "art": "a5ba7ee7caae56ef"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Documents_48.svg",
+        "id": "aws.systemsManagerDocuments",
+        "name": "AWS Systems Manager Documents",
+        "art": "7d5f075b4ade23ed"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Incident-Manager_48.svg",
+        "id": "aws.systemsManagerIncidentManager",
+        "name": "AWS Systems Manager Incident Manager",
+        "art": "0943e5575b9fdd2f"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Inventory_48.svg",
+        "id": "aws.systemsManagerInventory",
+        "name": "AWS Systems Manager Inventory",
+        "art": "3ad17d38cf78aae5"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Maintenance-Windows_48.svg",
+        "id": "aws.systemsManagerMaintenanceWindows",
+        "name": "AWS Systems Manager Maintenance Windows",
+        "art": "7f66395f1a0bf1ff"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_OpsCenter_48.svg",
+        "id": "aws.systemsManagerOpsCenter",
+        "name": "AWS Systems Manager OpsCenter",
+        "art": "e297d91ecd7f4696"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Parameter-Store_48.svg",
+        "id": "aws.systemsManagerParameterStore",
+        "name": "AWS Systems Manager Parameter Store",
+        "art": "0362b2cc46f939d7"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Patch-Manager_48.svg",
+        "id": "aws.systemsManagerPatchManager",
+        "name": "AWS Systems Manager Patch Manager",
+        "art": "e00152f377bc0aa0"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Run-Command_48.svg",
+        "id": "aws.systemsManagerRunCommand",
+        "name": "AWS Systems Manager Run Command",
+        "art": "a2915d680d4b16fe"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_Session-Manager_48.svg",
+        "id": "aws.systemsManagerSessionManager",
+        "name": "AWS Systems Manager Session Manager",
+        "art": "f4ba683632245445"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Systems-Manager_State-Manager_48.svg",
+        "id": "aws.systemsManagerStateManager",
+        "name": "AWS Systems Manager State Manager",
+        "art": "c7fdd171200e8f50"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Trusted-Advisor_Checklist-Cost_48.svg",
+        "id": "aws.trustedAdvisorChecklistCost",
+        "name": "AWS Trusted Advisor Checklist Cost",
+        "art": "5379037d1773f73d"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Trusted-Advisor_Checklist-Fault-Tolerant_48.svg",
+        "id": "aws.trustedAdvisorChecklistFaultTolerant",
+        "name": "AWS Trusted Advisor Checklist Fault Tolerant",
+        "art": "5d737e7e6873622f"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Trusted-Advisor_Checklist-Performance_48.svg",
+        "id": "aws.trustedAdvisorChecklistPerformance",
+        "name": "AWS Trusted Advisor Checklist Performance",
+        "art": "04a9160f1f328a82"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Trusted-Advisor_Checklist-Security_48.svg",
+        "id": "aws.trustedAdvisorChecklistSecurity",
+        "name": "AWS Trusted Advisor Checklist Security",
+        "art": "12a8a63db8dda9ee"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_AWS-Trusted-Advisor_Checklist_48.svg",
+        "id": "aws.trustedAdvisorChecklist",
+        "name": "AWS Trusted Advisor Checklist",
+        "art": "35852c7964f381bd"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Alarm_48.svg",
+        "id": "aws.cloudwatchAlarm",
+        "name": "Amazon CloudWatch Alarm",
+        "art": "6bba3b0783728396"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Cross-account-Observability_48.svg",
+        "id": "aws.cloudwatchCrossAccountObservability",
+        "name": "Amazon CloudWatch Cross account Observability",
+        "art": "427a64836971ba58"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Data-Protection_48.svg",
+        "id": "aws.cloudwatchDataProtection",
+        "name": "Amazon CloudWatch Data Protection",
+        "art": "2eb89b0891474cac"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Event-Event-Based_48.svg",
+        "id": "aws.cloudwatchEventEventBased",
+        "name": "Amazon CloudWatch Event Event Based",
+        "art": "1153d27c4b484a6b"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Event-Time-Based_48.svg",
+        "id": "aws.cloudwatchEventTimeBased",
+        "name": "Amazon CloudWatch Event Time Based",
+        "art": "0c33b076e04ca4e5"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Evidently_48.svg",
+        "id": "aws.cloudwatchEvidently",
+        "name": "Amazon CloudWatch Evidently",
+        "art": "286700abf0896bae"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Logs_48.svg",
+        "id": "aws.cloudwatchLogs",
+        "name": "Amazon CloudWatch Logs",
+        "art": "5d31d586dec8bb82"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Metrics-Insights_48.svg",
+        "id": "aws.cloudwatchMetricsInsights",
+        "name": "Amazon CloudWatch Metrics Insights",
+        "art": "cfa788fa85e748f4"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_RUM_48.svg",
+        "id": "aws.cloudwatchRUM",
+        "name": "Amazon CloudWatch RUM",
+        "art": "910afd35e43c18ab"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Rule_48.svg",
+        "id": "aws.cloudwatchRule",
+        "name": "Amazon CloudWatch Rule",
+        "art": "580bc6805f35e541"
+      },
+      {
+        "key": "Resource-Icons/Res_Management-Governance/Res_Amazon-CloudWatch_Synthetics_48.svg",
+        "id": "aws.cloudwatchSynthetics",
+        "name": "Amazon CloudWatch Synthetics",
+        "art": "0412ca53a0368616"
+      },
+      {
+        "key": "Resource-Icons/Res_Media-Services/Res_AWS-Cloud-Digital-Interface_48.svg",
+        "id": "aws.cloudDigitalInterface",
+        "name": "AWS Cloud Digital Interface",
+        "art": "d2dc2f119dfbdfe1"
+      },
+      {
+        "key": "Resource-Icons/Res_Media-Services/Res_AWS-Elemental-MediaConnect_MediaConnect-Gateway_48.svg",
+        "id": "aws.elementalMediaConnectMediaConnectGateway",
+        "name": "AWS Elemental MediaConnect MediaConnect Gateway",
+        "art": "85dc69530b5fe90a"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Application-Discovery-Service_AWS-Agentless-Collector_48.svg",
+        "id": "aws.applicationDiscoveryServiceAWSAgentlessCollector",
+        "name": "AWS Application Discovery Service AWS Agentless Collector",
+        "art": "cf1bb1a8a239888b"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Application-Discovery-Service_AWS-Discovery-Agent_48.svg",
+        "id": "aws.applicationDiscoveryServiceAWSDiscoveryAgent",
+        "name": "AWS Application Discovery Service AWS Discovery Agent",
+        "art": "a1e881ce527802fe"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Application-Discovery-Service_Migration-Evaluator-Collector_48.svg",
+        "id": "aws.applicationDiscoveryServiceMigrationEvaluatorCollector",
+        "name": "AWS Application Discovery Service Migration Evaluator Collector",
+        "art": "7a241afc9021b903"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-DataSync_Discovery_48.svg",
+        "id": "aws.datasyncDiscovery",
+        "name": "AWS DataSync Discovery",
+        "art": "36268ef98f17602c"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Datasync_Agent_48.svg",
+        "id": "aws.datasyncAgent",
+        "name": "AWS Datasync Agent",
+        "art": "842c9e7ba136509f"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Mainframe-Modernization_Analyzer_48.svg",
+        "id": "aws.mainframeModernizationAnalyzer",
+        "name": "AWS Mainframe Modernization Analyzer",
+        "art": "0259157b234c4fd7"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Mainframe-Modernization_Compiler_48.svg",
+        "id": "aws.mainframeModernizationCompiler",
+        "name": "AWS Mainframe Modernization Compiler",
+        "art": "da49f5432f8cd0af"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Mainframe-Modernization_Converter_48.svg",
+        "id": "aws.mainframeModernizationConverter",
+        "name": "AWS Mainframe Modernization Converter",
+        "art": "651242f490876d95"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Mainframe-Modernization_Developer_48.svg",
+        "id": "aws.mainframeModernizationDeveloper",
+        "name": "AWS Mainframe Modernization Developer",
+        "art": "c9b33197964fa33e"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Mainframe-Modernization_Runtime_48.svg",
+        "id": "aws.mainframeModernizationRuntime",
+        "name": "AWS Mainframe Modernization Runtime",
+        "art": "713963b394778e0d"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Transfer-Family_AWS-AS2_48.svg",
+        "id": "aws.transferFamilyAWSAS2",
+        "name": "AWS Transfer Family AWS AS2",
+        "art": "9ab1e836b06888f0"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Transfer-Family_AWS-FTPS_48.svg",
+        "id": "aws.transferFamilyAWSFTPS",
+        "name": "AWS Transfer Family AWS FTPS",
+        "art": "eb076b81cef44023"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Transfer-Family_AWS-FTP_48.svg",
+        "id": "aws.transferFamilyAWSFTP",
+        "name": "AWS Transfer Family AWS FTP",
+        "art": "f22cb2eace491ac0"
+      },
+      {
+        "key": "Resource-Icons/Res_Migration-Modernization/Res_AWS-Transfer-Family_AWS-SFTP_48.svg",
+        "id": "aws.transferFamilyAWSSFTP",
+        "name": "AWS Transfer Family AWS SFTP",
+        "art": "32de3d368172729d"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-App-Mesh_Mesh_48.svg",
+        "id": "aws.appMeshMesh",
+        "name": "AWS App Mesh Mesh",
+        "art": "ab029275f82c91ca"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-App-Mesh_Virtual-Gateway_48.svg",
+        "id": "aws.appMeshVirtualGateway",
+        "name": "AWS App Mesh Virtual Gateway",
+        "art": "a18e7b3f04af5fd6"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-App-Mesh_Virtual-Node_48.svg",
+        "id": "aws.appMeshVirtualNode",
+        "name": "AWS App Mesh Virtual Node",
+        "art": "b48b522093c591bf"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-App-Mesh_Virtual-Router_48.svg",
+        "id": "aws.appMeshVirtualRouter",
+        "name": "AWS App Mesh Virtual Router",
+        "art": "f02ecab50e4dee7b"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-App-Mesh_Virtual-Service_48.svg",
+        "id": "aws.appMeshVirtualService",
+        "name": "AWS App Mesh Virtual Service",
+        "art": "252111aa56bc2896"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Cloud-Map_Namespace_48.svg",
+        "id": "aws.cloudMapNamespace",
+        "name": "AWS Cloud Map Namespace",
+        "art": "4b47472d4c7cc8fe"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Cloud-Map_Resource_48.svg",
+        "id": "aws.cloudMapResource",
+        "name": "AWS Cloud Map Resource",
+        "art": "75da14b95b7e85b8"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Cloud-Map_Service_48.svg",
+        "id": "aws.cloudMapService",
+        "name": "AWS Cloud Map Service",
+        "art": "e3f967bb80b40396"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Cloud-WAN_Core-Network-Edge_48.svg",
+        "id": "aws.cloudWANCoreNetworkEdge",
+        "name": "AWS Cloud WAN Core Network Edge",
+        "art": "fd19be8b435e6cfd"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Cloud-WAN_Segment-Network_48.svg",
+        "id": "aws.cloudWANSegmentNetwork",
+        "name": "AWS Cloud WAN Segment Network",
+        "art": "6e392e598651b61b"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Cloud-WAN_Transit-Gateway-Route-Table-Attachment_48.svg",
+        "id": "aws.cloudWANTransitGatewayRouteTableAttachment",
+        "name": "AWS Cloud WAN Transit Gateway Route Table Attachment",
+        "art": "ce35b88353086fbd"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Direct-Connect_Gateway_48.svg",
+        "id": "aws.directConnectGateway",
+        "name": "AWS Direct Connect Gateway",
+        "art": "6bc53ce56a5b60a6"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_AWS-Transit-Gateway_Attachment_48.svg",
+        "id": "aws.transitGatewayAttachment",
+        "name": "AWS Transit Gateway Attachment",
+        "art": "37f2cd599c0ad89a"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-API-Gateway_Endpoint_48.svg",
+        "id": "aws.apiGatewayEndpoint",
+        "name": "Amazon API Gateway Endpoint",
+        "art": "f721917be7c35f2a"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-CloudFront_Download-Distribution_48.svg",
+        "id": "aws.cloudfrontDownloadDistribution",
+        "name": "Amazon CloudFront Download Distribution",
+        "art": "69166108caead4a9"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-CloudFront_Edge-Location_48.svg",
+        "id": "aws.cloudfrontEdgeLocation",
+        "name": "Amazon CloudFront Edge Location",
+        "art": "f1190bef17c3a329"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-CloudFront_Functions_48.svg",
+        "id": "aws.cloudfrontFunctions",
+        "name": "Amazon CloudFront Functions",
+        "art": "c1b0b0795fd5ca7f"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-CloudFront_Streaming-Distribution_48.svg",
+        "id": "aws.cloudfrontStreamingDistribution",
+        "name": "Amazon CloudFront Streaming Distribution",
+        "art": "c39004b9388dfe17"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53-Hosted-Zone_48.svg",
+        "id": "aws.route53HostedZone",
+        "name": "Amazon Route 53 Hosted Zone",
+        "art": "468ebf10ba50c9d4"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53_Readiness-Checks_48.svg",
+        "id": "aws.route53ReadinessChecks",
+        "name": "Amazon Route 53 Readiness Checks",
+        "art": "4118211ca8138d38"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53_Resolver-DNS-Firewall_48.svg",
+        "id": "aws.route53ResolverDNSFirewall",
+        "name": "Amazon Route 53 Resolver DNS Firewall",
+        "art": "7a97043a1050eb56"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53_Resolver-Query-Logging_48.svg",
+        "id": "aws.route53ResolverQueryLogging",
+        "name": "Amazon Route 53 Resolver Query Logging",
+        "art": "fe7aa577b8b23252"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53_Resolver_48.svg",
+        "id": "aws.route53Resolver",
+        "name": "Amazon Route 53 Resolver",
+        "art": "3f3be84ed03680d8"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53_Route-Table_48.svg",
+        "id": "aws.route53RouteTable",
+        "name": "Amazon Route 53 Route Table",
+        "art": "6cfbc96ca5594ec0"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-Route-53_Routing-Controls_48.svg",
+        "id": "aws.route53RoutingControls",
+        "name": "Amazon Route 53 Routing Controls",
+        "art": "21da46010a8562f6"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Carrier-Gateway_48.svg",
+        "id": "aws.vpcCarrierGateway",
+        "name": "Amazon VPC Carrier Gateway",
+        "art": "31671d1f60ef422c"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Customer-Gateway_48.svg",
+        "id": "aws.vpcCustomerGateway",
+        "name": "Amazon VPC Customer Gateway",
+        "art": "28591be94676465a"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Elastic-Network-Adapter_48.svg",
+        "id": "aws.vpcElasticNetworkAdapter",
+        "name": "Amazon VPC Elastic Network Adapter",
+        "art": "4f34f867f2abdb80"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Elastic-Network-Interface_48.svg",
+        "id": "aws.vpcElasticNetworkInterface",
+        "name": "Amazon VPC Elastic Network Interface",
+        "art": "94481d40be64ca7d"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Endpoints_48.svg",
+        "id": "aws.vpcEndpoints",
+        "name": "Amazon VPC Endpoints",
+        "art": "15aa70023107b5a6"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Flow-Logs_48.svg",
+        "id": "aws.vpcFlowLogs",
+        "name": "Amazon VPC Flow Logs",
+        "art": "4d71bd8682966183"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Internet-Gateway_48.svg",
+        "id": "aws.vpcInternetGateway",
+        "name": "Amazon VPC Internet Gateway",
+        "art": "3e16a6cb1fc6df4e"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_NAT-Gateway_48.svg",
+        "id": "aws.vpcNATGateway",
+        "name": "Amazon VPC NAT Gateway",
+        "art": "36aabf9f984a13e3"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Network-Access-Analyzer_48.svg",
+        "id": "aws.vpcNetworkAccessAnalyzer",
+        "name": "Amazon VPC Network Access Analyzer",
+        "art": "2b0329ae66980385"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Network-Access-Control-List_48.svg",
+        "id": "aws.vpcNetworkAccessControlList",
+        "name": "Amazon VPC Network Access Control List",
+        "art": "37ece8d63c1e20e0"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Peering-Connection_48.svg",
+        "id": "aws.vpcPeeringConnection",
+        "name": "Amazon VPC Peering Connection",
+        "art": "29b111c98572e6e3"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Reachability-Analyzer_48.svg",
+        "id": "aws.vpcReachabilityAnalyzer",
+        "name": "Amazon VPC Reachability Analyzer",
+        "art": "5c07d7c7ff39cb00"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Router_48.svg",
+        "id": "aws.vpcRouter",
+        "name": "Amazon VPC Router",
+        "art": "5af03e86d2f350f4"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Traffic-Mirroring_48.svg",
+        "id": "aws.vpcTrafficMirroring",
+        "name": "Amazon VPC Traffic Mirroring",
+        "art": "84c2caa552b2f15e"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_VPN-Connection_48.svg",
+        "id": "aws.vpcVPNConnection",
+        "name": "Amazon VPC VPN Connection",
+        "art": "196eac95fb3fc894"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_VPN-Gateway_48.svg",
+        "id": "aws.vpcVPNGateway",
+        "name": "Amazon VPC VPN Gateway",
+        "art": "a6079b39bae5c327"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Amazon-VPC_Virtual-private-cloud-VPC_48.svg",
+        "id": "aws.vpcVirtualPrivateCloudVPC",
+        "name": "Amazon VPC Virtual private cloud VPC",
+        "art": "d3fc2dabb66f14e9"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Elastic-Load-Balancing_Application-Load-Balancer_48.svg",
+        "id": "aws.elasticLoadBalancingApplicationLoadBalancer",
+        "name": "Elastic Load Balancing Application Load Balancer",
+        "art": "c91d66d80b7eb0ea"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Elastic-Load-Balancing_Classic-Load-Balancer_48.svg",
+        "id": "aws.elasticLoadBalancingClassicLoadBalancer",
+        "name": "Elastic Load Balancing Classic Load Balancer",
+        "art": "b379e6953da1c8bb"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Elastic-Load-Balancing_Gateway-Load-Balancer_48.svg",
+        "id": "aws.elasticLoadBalancingGatewayLoadBalancer",
+        "name": "Elastic Load Balancing Gateway Load Balancer",
+        "art": "26c62a210c4d8193"
+      },
+      {
+        "key": "Resource-Icons/Res_Networking-Content-Delivery/Res_Elastic-Load-Balancing_Network-Load-Balancer_48.svg",
+        "id": "aws.elasticLoadBalancingNetworkLoadBalancer",
+        "name": "Elastic Load Balancing Network Load Balancer",
+        "art": "6836d80701a876fd"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Chandelier_48.svg",
+        "id": "aws.braketChandelier",
+        "name": "Amazon Braket Chandelier",
+        "art": "fe55a624e66003d6"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Chip_48.svg",
+        "id": "aws.braketChip",
+        "name": "Amazon Braket Chip",
+        "art": "916eac6bab18d74a"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Embedded-Simulator_48.svg",
+        "id": "aws.braketEmbeddedSimulator",
+        "name": "Amazon Braket Embedded Simulator",
+        "art": "cdc645230f2af752"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Managed-Simulator_48.svg",
+        "id": "aws.braketManagedSimulator",
+        "name": "Amazon Braket Managed Simulator",
+        "art": "843c47f3d711aaac"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Noise-Simulator_48.svg",
+        "id": "aws.braketNoiseSimulator",
+        "name": "Amazon Braket Noise Simulator",
+        "art": "868bcedab86835e7"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_QPU_48.svg",
+        "id": "aws.braketQPU",
+        "name": "Amazon Braket QPU",
+        "art": "aeb0ba96d7844087"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Simulator-1_48.svg",
+        "id": "aws.braketSimulator1",
+        "name": "Amazon Braket Simulator 1",
+        "art": "12e00cde2d17fbf1"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Simulator-2_48.svg",
+        "id": "aws.braketSimulator2",
+        "name": "Amazon Braket Simulator 2",
+        "art": "ece3975bbb5fb387"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Simulator-3_48.svg",
+        "id": "aws.braketSimulator3",
+        "name": "Amazon Braket Simulator 3",
+        "art": "c4daafa42aaef9d1"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Simulator-4_48.svg",
+        "id": "aws.braketSimulator4",
+        "name": "Amazon Braket Simulator 4",
+        "art": "2194ffc903446c25"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Simulator_48.svg",
+        "id": "aws.braketSimulator",
+        "name": "Amazon Braket Simulator",
+        "art": "c152b57db0513d1b"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_State-Vector_48.svg",
+        "id": "aws.braketStateVector",
+        "name": "Amazon Braket State Vector",
+        "art": "52dcb3e1123ca55b"
+      },
+      {
+        "key": "Resource-Icons/Res_Quantum-Technologies/Res_Amazon-Braket_Tensor-Network_48.svg",
+        "id": "aws.braketTensorNetwork",
+        "name": "Amazon Braket Tensor Network",
+        "art": "dc1299ac6b49d26c"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Certificate-Manager_Certificate-Authority_48.svg",
+        "id": "aws.certificateManagerCertificateAuthority",
+        "name": "AWS Certificate Manager Certificate Authority",
+        "art": "9a60648e37a33b4f"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Directory-Service_AD-Connector_48.svg",
+        "id": "aws.directoryServiceADConnector",
+        "name": "AWS Directory Service AD Connector",
+        "art": "ad868bff71cb2efb"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Directory-Service_AWS-Managed-Microsoft-AD_48.svg",
+        "id": "aws.directoryServiceAWSManagedMicrosoftAD",
+        "name": "AWS Directory Service AWS Managed Microsoft AD",
+        "art": "089bf6ac9c168c74"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Directory-Service_Simple-AD_48.svg",
+        "id": "aws.directoryServiceSimpleAD",
+        "name": "AWS Directory Service Simple AD",
+        "art": "e12d11429d6fb171"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_AWS-STS-Alternate_48.svg",
+        "id": "aws.identityAccessManagementAWSSTSAlternate",
+        "name": "AWS Identity Access Management AWS STS Alternate",
+        "art": "84b1b2531f468f80"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_AWS-STS_48.svg",
+        "id": "aws.identityAccessManagementAWSSTS",
+        "name": "AWS Identity Access Management AWS STS",
+        "art": "92f3c1ade109e8cc"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Add-on_48.svg",
+        "id": "aws.identityAccessManagementAddOn",
+        "name": "AWS Identity Access Management Add on",
+        "art": "a9a05ad25119283b"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Data-Encryption-Key_48.svg",
+        "id": "aws.identityAccessManagementDataEncryptionKey",
+        "name": "AWS Identity Access Management Data Encryption Key",
+        "art": "4c61e9270d54a9cd"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Encrypted-Data_48.svg",
+        "id": "aws.identityAccessManagementEncryptedData",
+        "name": "AWS Identity Access Management Encrypted Data",
+        "art": "73e59fff0d8ee912"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_IAM-Access-Analyzer_48.svg",
+        "id": "aws.identityAccessManagementIAMAccessAnalyzer",
+        "name": "AWS Identity Access Management IAM Access Analyzer",
+        "art": "8a6e1d655f82090b"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_IAM-Roles-Anywhere_48.svg",
+        "id": "aws.identityAccessManagementIAMRolesAnywhere",
+        "name": "AWS Identity Access Management IAM Roles Anywhere",
+        "art": "e6eb881374d1f7c2"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Long-Term-Security-Credential_48.svg",
+        "id": "aws.identityAccessManagementLongTermSecurityCredential",
+        "name": "AWS Identity Access Management Long Term Security Credential",
+        "art": "ad569a981fb5e789"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_MFA-Token_48.svg",
+        "id": "aws.identityAccessManagementMFAToken",
+        "name": "AWS Identity Access Management MFA Token",
+        "art": "ce44eb763891fcfe"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Permissions_48.svg",
+        "id": "aws.identityAccessManagementPermissions",
+        "name": "AWS Identity Access Management Permissions",
+        "art": "d233537647a4d73a"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Role_48.svg",
+        "id": "aws.identityAccessManagementRole",
+        "name": "AWS Identity Access Management Role",
+        "art": "8d70f8d5b8f3d612"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Identity-Access-Management_Temporary-Security-Credential_48.svg",
+        "id": "aws.identityAccessManagementTemporarySecurityCredential",
+        "name": "AWS Identity Access Management Temporary Security Credential",
+        "art": "29bb2fff7638c03d"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Key-Management-Service_External-Key-Store_48.svg",
+        "id": "aws.keyManagementServiceExternalKeyStore",
+        "name": "AWS Key Management Service External Key Store",
+        "art": "a14275af1476dc1c"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Network-Firewall_Endpoints_48.svg",
+        "id": "aws.networkFirewallEndpoints",
+        "name": "AWS Network Firewall Endpoints",
+        "art": "904b9fb595036f25"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Security-Hub_Finding_48.svg",
+        "id": "aws.securityHubFinding",
+        "name": "AWS Security Hub Finding",
+        "art": "b22e15dd04b51e14"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-Shield_AWS-Shield-Advanced_48.svg",
+        "id": "aws.shieldAWSShieldAdvanced",
+        "name": "AWS Shield AWS Shield Advanced",
+        "art": "fd064e61fab9059f"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Bad-Bot_48.svg",
+        "id": "aws.wafBadBot",
+        "name": "AWS WAF Bad Bot",
+        "art": "4fd108c6c90082c9"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Bot-Control_48.svg",
+        "id": "aws.wafBotControl",
+        "name": "AWS WAF Bot Control",
+        "art": "71c2035ba095e29f"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Bot_48.svg",
+        "id": "aws.wafBot",
+        "name": "AWS WAF Bot",
+        "art": "5ff6f172504d007a"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Filtering-Rule_48.svg",
+        "id": "aws.wafFilteringRule",
+        "name": "AWS WAF Filtering Rule",
+        "art": "f5236b83e122128e"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Labels_48.svg",
+        "id": "aws.wafLabels",
+        "name": "AWS WAF Labels",
+        "art": "f3c9f531c7d52f79"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Managed-Rule_48.svg",
+        "id": "aws.wafManagedRule",
+        "name": "AWS WAF Managed Rule",
+        "art": "c3431e6dcfb0acfd"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_AWS-WAF_Rule_48.svg",
+        "id": "aws.wafRule",
+        "name": "AWS WAF Rule",
+        "art": "f5fe7f2fee8b3459"
+      },
+      {
+        "key": "Resource-Icons/Res_Security-Identity/Res_Amazon-Inspector_Agent_48.svg",
+        "id": "aws.inspectorAgent",
+        "name": "Amazon Inspector Agent",
+        "art": "41319601304c8844"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_AWS-Backup-Support-for-VMware-Workloads_48.svg",
+        "id": "aws.backupAWSBackupSupportForVMwareWorkloads",
+        "name": "AWS Backup AWS Backup Support for VMware Workloads",
+        "art": "a785cc85e7089f1d"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_AWS-Backup-for-AWS-CloudFormation_48.svg",
+        "id": "aws.backupAWSBackupForAWSCloudFormation",
+        "name": "AWS Backup AWS Backup for AWS CloudFormation",
+        "art": "571b92d722970696"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_AWS-Backup-support-for-Amazon-FSx-for-NetApp-ONTAP_48.svg",
+        "id": "aws.backupAWSBackupSupportForAmazonFSxForNetAppONTAP",
+        "name": "AWS Backup AWS Backup support for Amazon FSx for NetApp ONTAP",
+        "art": "a023922ef6e01e09"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_AWS-Backup-support-for-Amazon-S3_48.svg",
+        "id": "aws.backupAWSBackupSupportForAmazonS3",
+        "name": "AWS Backup AWS Backup support for Amazon S3",
+        "art": "29e09a363070dfea"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Audit-Manager_48.svg",
+        "id": "aws.backupAuditManager",
+        "name": "AWS Backup Audit Manager",
+        "art": "fbf482dfdc5deeba"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Backup-Plan_48.svg",
+        "id": "aws.backupBackupPlan",
+        "name": "AWS Backup Backup Plan",
+        "art": "b6e7f8dc58c3f80b"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Backup-Restore_48.svg",
+        "id": "aws.backupBackupRestore",
+        "name": "AWS Backup Backup Restore",
+        "art": "a5133812a62950ae"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Backup-Vault_48.svg",
+        "id": "aws.backupBackupVault",
+        "name": "AWS Backup Backup Vault",
+        "art": "90e5dea707b9b21a"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Compliance-Reporting_48.svg",
+        "id": "aws.backupComplianceReporting",
+        "name": "AWS Backup Compliance Reporting",
+        "art": "d1b9258761419285"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Compute_48.svg",
+        "id": "aws.backupCompute",
+        "name": "AWS Backup Compute",
+        "art": "098829a91671cc9a"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Database_48.svg",
+        "id": "aws.backupDatabase",
+        "name": "AWS Backup Database",
+        "art": "94d22dc43df5ebea"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Gateway_48.svg",
+        "id": "aws.backupGateway",
+        "name": "AWS Backup Gateway",
+        "art": "d8d372f2dbf25a28"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Legal-Hold_48.svg",
+        "id": "aws.backupLegalHold",
+        "name": "AWS Backup Legal Hold",
+        "art": "08f2c2c83b4579f7"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Recovery-Point-Objective_48.svg",
+        "id": "aws.backupRecoveryPointObjective",
+        "name": "AWS Backup Recovery Point Objective",
+        "art": "5acb068514068c49"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Recovery-Time-Objective_48.svg",
+        "id": "aws.backupRecoveryTimeObjective",
+        "name": "AWS Backup Recovery Time Objective",
+        "art": "41e333e357789980"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Storage_48.svg",
+        "id": "aws.backupStorage",
+        "name": "AWS Backup Storage",
+        "art": "24c2d926568fd265"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Vault-Lock_48.svg",
+        "id": "aws.backupVaultLock",
+        "name": "AWS Backup Vault Lock",
+        "art": "94fe8b0cc4054754"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Virtual-Machine-Monitor_48.svg",
+        "id": "aws.backupVirtualMachineMonitor",
+        "name": "AWS Backup Virtual Machine Monitor",
+        "art": "2cb6ee517abc1d07"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Backup_Virtual-Machine_48.svg",
+        "id": "aws.backupVirtualMachine",
+        "name": "AWS Backup Virtual Machine",
+        "art": "aefd3d2f713f7ad7"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Snowball_Snowball-Import-Export_48.svg",
+        "id": "aws.snowballSnowballImportExport",
+        "name": "AWS Snowball Snowball Import Export",
+        "art": "9d31c4afe71cf625"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Amazon-FSx-File-Gateway_48.svg",
+        "id": "aws.storageGatewayAmazonFSxFileGateway",
+        "name": "AWS Storage Gateway Amazon FSx File Gateway",
+        "art": "12d9d2b6ad71d509"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Amazon-S3-File-Gateway_48.svg",
+        "id": "aws.storageGatewayAmazonS3FileGateway",
+        "name": "AWS Storage Gateway Amazon S3 File Gateway",
+        "art": "4b1a2dd894aaa0a3"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Cached-Volume_48.svg",
+        "id": "aws.storageGatewayCachedVolume",
+        "name": "AWS Storage Gateway Cached Volume",
+        "art": "d2f8640ebd5a8697"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_File-Gateway_48.svg",
+        "id": "aws.storageGatewayFileGateway",
+        "name": "AWS Storage Gateway File Gateway",
+        "art": "edfae0610cbf06ec"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Noncached-Volume_48.svg",
+        "id": "aws.storageGatewayNoncachedVolume",
+        "name": "AWS Storage Gateway Noncached Volume",
+        "art": "1f7f029bd6ed998e"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Tape-Gateway_48.svg",
+        "id": "aws.storageGatewayTapeGateway",
+        "name": "AWS Storage Gateway Tape Gateway",
+        "art": "97f9656d529805f8"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Virtual-Tape-Library_48.svg",
+        "id": "aws.storageGatewayVirtualTapeLibrary",
+        "name": "AWS Storage Gateway Virtual Tape Library",
+        "art": "6e283a595579f4fc"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_AWS-Storage-Gateway_Volume-Gateway_48.svg",
+        "id": "aws.storageGatewayVolumeGateway",
+        "name": "AWS Storage Gateway Volume Gateway",
+        "art": "0acc89a32283b1f3"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-Block-Store_Amazon-Data-Lifecycle-Manager_48.svg",
+        "id": "aws.elasticBlockStoreAmazonDataLifecycleManager",
+        "name": "Amazon Elastic Block Store Amazon Data Lifecycle Manager",
+        "art": "39430a364d9d09a9"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-Block-Store_Multiple-Volumes_48.svg",
+        "id": "aws.elasticBlockStoreMultipleVolumes",
+        "name": "Amazon Elastic Block Store Multiple Volumes",
+        "art": "8c425a6df582fca8"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-Block-Store_Snapshot_48.svg",
+        "id": "aws.elasticBlockStoreSnapshot",
+        "name": "Amazon Elastic Block Store Snapshot",
+        "art": "3c5de8b6ef388351"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-Block-Store_Volume-gp3_48.svg",
+        "id": "aws.elasticBlockStoreVolumeGp3",
+        "name": "Amazon Elastic Block Store Volume gp3",
+        "art": "e35d3c73cc286a29"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-Block-Store_Volume_48.svg",
+        "id": "aws.elasticBlockStoreVolume",
+        "name": "Amazon Elastic Block Store Volume",
+        "art": "f6ab3824925875ac"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_EFS-Intelligent-Tiering_48.svg",
+        "id": "aws.elasticFileSystemEFSIntelligentTiering",
+        "name": "Amazon Elastic File System EFS Intelligent Tiering",
+        "art": "554637caa15acffe"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_EFS-One-Zone-Infrequent-Access_48.svg",
+        "id": "aws.elasticFileSystemEFSOneZoneInfrequentAccess",
+        "name": "Amazon Elastic File System EFS One Zone Infrequent Access",
+        "art": "cf7339bf2983f087"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_EFS-One-Zone_48.svg",
+        "id": "aws.elasticFileSystemEFSOneZone",
+        "name": "Amazon Elastic File System EFS One Zone",
+        "art": "678ff3d447242f6a"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_EFS-Standard-Infrequent-Access_48.svg",
+        "id": "aws.elasticFileSystemEFSStandardInfrequentAccess",
+        "name": "Amazon Elastic File System EFS Standard Infrequent Access",
+        "art": "230c5d430a3b16af"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_EFS-Standard_48.svg",
+        "id": "aws.elasticFileSystemEFSStandard",
+        "name": "Amazon Elastic File System EFS Standard",
+        "art": "1c9bd0a305d60c76"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_Elastic-Throughput_48.svg",
+        "id": "aws.elasticFileSystemElasticThroughput",
+        "name": "Amazon Elastic File System Elastic Throughput",
+        "art": "cb76c2c7682c614d"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Elastic-File-System_File-System_48.svg",
+        "id": "aws.elasticFileSystemFileSystem",
+        "name": "Amazon Elastic File System File System",
+        "art": "0cee5528324a78b3"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-File-Cache_Hybrid-NFS-linked-datasets_48.svg",
+        "id": "aws.fileCacheHybridNFSLinkedDatasets",
+        "name": "Amazon File Cache Hybrid NFS linked datasets",
+        "art": "51a4a630293b3596"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-File-Cache_On-premises-NFS-linked-datasets_48.svg",
+        "id": "aws.fileCacheOnPremisesNFSLinkedDatasets",
+        "name": "Amazon File Cache On premises NFS linked datasets",
+        "art": "9277f66045c41ac0"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-File-Cache_S3-linked-datasets_48.svg",
+        "id": "aws.fileCacheS3LinkedDatasets",
+        "name": "Amazon File Cache S3 linked datasets",
+        "art": "965ccc82f08a3b84"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service-Glacier_Archive_48.svg",
+        "id": "aws.simpleStorageServiceGlacierArchive",
+        "name": "Amazon Simple Storage Service Glacier Archive",
+        "art": "eb09c49786031b60"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service-Glacier_Vault_48.svg",
+        "id": "aws.simpleStorageServiceGlacierVault",
+        "name": "Amazon Simple Storage Service Glacier Vault",
+        "art": "c5d749a1d3c555a6"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_Bucket-With-Objects_48.svg",
+        "id": "aws.simpleStorageServiceBucketWithObjects",
+        "name": "Amazon Simple Storage Service Bucket With Objects",
+        "art": "2c4086a8bbecfdc8"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_Bucket_48.svg",
+        "id": "aws.simpleStorageServiceBucket",
+        "name": "Amazon Simple Storage Service Bucket",
+        "art": "a92d18284072cf9a"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_Directory-bucket_48.svg",
+        "id": "aws.simpleStorageServiceDirectoryBucket",
+        "name": "Amazon Simple Storage Service Directory bucket",
+        "art": "3317546b6906ccc2"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_General-Access-Points_48.svg",
+        "id": "aws.simpleStorageServiceGeneralAccessPoints",
+        "name": "Amazon Simple Storage Service General Access Points",
+        "art": "ee4ffc7a0f076bca"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_Object_48.svg",
+        "id": "aws.simpleStorageServiceObject",
+        "name": "Amazon Simple Storage Service Object",
+        "art": "d0ca58d96f965a39"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Batch-Operations_48.svg",
+        "id": "aws.simpleStorageServiceS3BatchOperations",
+        "name": "Amazon Simple Storage Service S3 Batch Operations",
+        "art": "ce7485d75c8eab4e"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Express-One-Zone_48.svg",
+        "id": "aws.simpleStorageServiceS3ExpressOneZone",
+        "name": "Amazon Simple Storage Service S3 Express One Zone",
+        "art": "c65e05ae948c7223"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Files_48.svg",
+        "id": "aws.simpleStorageServiceS3Files",
+        "name": "Amazon Simple Storage Service S3 Files",
+        "art": "c5d26e316561abe6"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Glacier-Deep-Archive_48.svg",
+        "id": "aws.simpleStorageServiceS3GlacierDeepArchive",
+        "name": "Amazon Simple Storage Service S3 Glacier Deep Archive",
+        "art": "016e86b8c036f0c9"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Glacier-Flexible-Retrieval_48.svg",
+        "id": "aws.simpleStorageServiceS3GlacierFlexibleRetrieval",
+        "name": "Amazon Simple Storage Service S3 Glacier Flexible Retrieval",
+        "art": "3a2b5663534c505a"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Glacier-Instant-Retrieval_48.svg",
+        "id": "aws.simpleStorageServiceS3GlacierInstantRetrieval",
+        "name": "Amazon Simple Storage Service S3 Glacier Instant Retrieval",
+        "art": "a71f82024083f44a"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Intelligent-Tiering_48.svg",
+        "id": "aws.simpleStorageServiceS3IntelligentTiering",
+        "name": "Amazon Simple Storage Service S3 Intelligent Tiering",
+        "art": "46c342e94352a5f4"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Multi-Region-Access-Points_48.svg",
+        "id": "aws.simpleStorageServiceS3MultiRegionAccessPoints",
+        "name": "Amazon Simple Storage Service S3 Multi Region Access Points",
+        "art": "278fe2e9c7e6e946"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Object-Lambda-Access-Points_48.svg",
+        "id": "aws.simpleStorageServiceS3ObjectLambdaAccessPoints",
+        "name": "Amazon Simple Storage Service S3 Object Lambda Access Points",
+        "art": "a9fcad47b6c14d31"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Object-Lambda_48.svg",
+        "id": "aws.simpleStorageServiceS3ObjectLambda",
+        "name": "Amazon Simple Storage Service S3 Object Lambda",
+        "art": "d0d24051582decc2"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Object-Lock_48.svg",
+        "id": "aws.simpleStorageServiceS3ObjectLock",
+        "name": "Amazon Simple Storage Service S3 Object Lock",
+        "art": "4244173e41ff98eb"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-On-Outposts_48.svg",
+        "id": "aws.simpleStorageServiceS3OnOutposts",
+        "name": "Amazon Simple Storage Service S3 On Outposts",
+        "art": "ced5b287d0be1255"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-One-Zone-IA_48.svg",
+        "id": "aws.simpleStorageServiceS3OneZoneIA",
+        "name": "Amazon Simple Storage Service S3 One Zone IA",
+        "art": "4761629f6181a959"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Replication-Time-Control_48.svg",
+        "id": "aws.simpleStorageServiceS3ReplicationTimeControl",
+        "name": "Amazon Simple Storage Service S3 Replication Time Control",
+        "art": "d07ca586d2d77ab0"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Replication_48.svg",
+        "id": "aws.simpleStorageServiceS3Replication",
+        "name": "Amazon Simple Storage Service S3 Replication",
+        "art": "bc49cabf5e7fb9f7"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Select_48.svg",
+        "id": "aws.simpleStorageServiceS3Select",
+        "name": "Amazon Simple Storage Service S3 Select",
+        "art": "cb2289a1ae7a26c4"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Standard-IA_48.svg",
+        "id": "aws.simpleStorageServiceS3StandardIA",
+        "name": "Amazon Simple Storage Service S3 Standard IA",
+        "art": "5236c6909c517ab8"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Standard_48.svg",
+        "id": "aws.simpleStorageServiceS3Standard",
+        "name": "Amazon Simple Storage Service S3 Standard",
+        "art": "a2b8b1aad5c1b580"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Storage-Lens_48.svg",
+        "id": "aws.simpleStorageServiceS3StorageLens",
+        "name": "Amazon Simple Storage Service S3 Storage Lens",
+        "art": "8e091d85fa96eade"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Tables_48.svg",
+        "id": "aws.simpleStorageServiceS3Tables",
+        "name": "Amazon Simple Storage Service S3 Tables",
+        "art": "e105cabfee8b8da5"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_S3-Vectors_48.svg",
+        "id": "aws.simpleStorageServiceS3Vectors",
+        "name": "Amazon Simple Storage Service S3 Vectors",
+        "art": "f8ef7f2e1a42f2e9"
+      },
+      {
+        "key": "Resource-Icons/Res_Storage/Res_Amazon-Simple-Storage-Service_VPC-Access-Points_48.svg",
+        "id": "aws.simpleStorageServiceVPCAccessPoints",
+        "name": "Amazon Simple Storage Service VPC Access Points",
+        "art": "9a5701c713abd417"
+      }
+    ],
+    "legacy": [],
+    "aliases": {}
+  }
+}

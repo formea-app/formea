@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "forms": {
+        "text/html": {"text": "<table><tr><td>Item</td><td>Cost</td></tr><tr><td>Server</td><td>40</td></tr><tr><td>Storage</td><td>12</td></tr></table>"},
+        "text/plain": {"text": "Item\tCost\r\nServer\t40\r\nStorage\t12\r\n"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="hand" version="1">
+  <diagram id="p1" name="Overview">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" background="#FFF8E7">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="start" value="Start" style="whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="check" value="&lt;b&gt;Bold&lt;/b&gt; and &lt;i&gt;italic&lt;/i&gt;&lt;br&gt;line &amp;amp; two" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="60" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="done" value="Done" style="ellipse;dashed=1;opacity=50;" vertex="1" parent="1">
+          <mxGeometry x="440" y="40" width="80" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1-label" value="go" style="edgeLabel;html=1;" vertex="1" connectable="0" parent="e1">
+          <mxGeometry x="-0.6" relative="1" as="geometry">
+            <mxPoint as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="next" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=30;endArrow=classic;" edge="1" parent="1" source="check" target="done">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="90"/>
+              <mxPoint x="400" y="160"/>
+              <mxPoint x="480" y="160"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" style="dashed=1;dashPattern=8 4 1 4;startArrow=oval;startFill=0;endArrow=open;curved=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="300" as="sourcePoint"/>
+            <mxPoint x="240" y="300" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lambda" value="Lambda" style="shape=mxgraph.aws4.lambda;fillColor=#ff9900;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <UserObject label="Docs" link="https://example.com/docs" owner="team-a" id="docs">
+          <mxCell style="rounded=0;" vertex="1" parent="1">
+            <mxGeometry x="240" y="400" width="100" height="40" as="geometry"/>
+          </mxCell>
+        </UserObject>
+        <UserObject label="Bad" link="javascript:alert(1)" id="bad">
+          <mxCell style="" vertex="1" parent="1">
+            <mxGeometry x="400" y="400" width="100" height="40" as="geometry"/>
+          </mxCell>
+        </UserObject>
+        <mxCell id="turned" value="Turned" style="rotation=30;flipH=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="400" width="100" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p2" name="Details">
+    <mxGraphModel grid="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" value="Background" parent="0"/>
+        <mxCell id="2" value="Notes" style="locked=1;" parent="0" visible="0"/>
+        <mxCell id="a" value="On layer one" style="" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="80" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="b" value="On layer two" style="text;" vertex="1" parent="2">
+          <mxGeometry x="100" y="0" width="80" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

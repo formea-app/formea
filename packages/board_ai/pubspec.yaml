@@ -1,0 +1,17 @@
+name: board_ai
+description: "Pure-Dart: what an assistant describes (a diagram as elements and links) turned into laid-out shapes and connectors."
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  board_core: any
+  board_editor: any
+
+dev_dependencies:
+  board_shapes: any
+  lints: any
+  test: any

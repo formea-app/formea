@@ -1,0 +1,76 @@
+# (folder icons/svg). Licensed under a choice of Apache-2.0 or CC-BY-4.0;
+id: k8s
+name: Kubernetes
+group: Cloud
+notice: >-
+  Kubernetes Icons Set, Copyright The Kubernetes Authors, licensed under
+  Apache-2.0. Kubernetes is a registered trademark of The Linux Foundation.
+source:
+  name: Kubernetes Icons Set
+  url: https://github.com/kubernetes/community/tree/master/icons
+
+keys:
+  - ['^.*?(icons/svg/)', '$1']
+
+categories:
+  resources: Resources
+  control_plane_components: Control plane
+  infrastructure_components: Infrastructure
+
+files:
+  - match: '(?:^|/)icons/svg/(resources|infrastructure_components)/unlabeled/([^/]+)\.svg$'
+    category: '$1'
+    name: '$2'
+    keywords: ['$2', 'kubernetes', 'k8s']
+  - match: '(?:^|/)icons/svg/(control_plane_components)/labeled/([^/]+)\.svg$'
+    category: '$1'
+    name: '$2'
+    keywords: ['$2', 'kubernetes', 'k8s']
+  - match: '(?:^|/)icons/svg/[^/]+/labeled/[^/]+\.svg$'
+    skip: true
+
+names:
+  - ['^api$', 'API server']
+  - ['^c-c-m$', 'Cloud controller manager']
+  - ['^c-m$', 'Controller manager']
+  - ['^k-proxy$', 'kube-proxy']
+  - ['^kubelet$', 'kubelet']
+  - ['^sched$', 'Scheduler']
+  - ['^ca$', 'Certificate authority']
+  - ['^control-plane$', 'Control plane']
+  - ['^etcd$', 'etcd']
+  - ['^node$', 'Node']
+  - ['^c-role$', 'ClusterRole']
+  - ['^cm$', 'ConfigMap']
+  - ['^crb$', 'ClusterRoleBinding']
+  - ['^crd$', 'CustomResourceDefinition']
+  - ['^cronjob$', 'CronJob']
+  - ['^deploy$', 'Deployment']
+  - ['^ds$', 'DaemonSet']
+  - ['^ep$', 'Endpoints']
+  - ['^group$', 'Group']
+  - ['^hpa$', 'HorizontalPodAutoscaler']
+  - ['^ing$', 'Ingress']
+  - ['^job$', 'Job']
+  - ['^limits$', 'LimitRange']
+  - ['^netpol$', 'NetworkPolicy']
+  - ['^ns$', 'Namespace']
+  - ['^pod$', 'Pod']
+  - ['^psp$', 'PodSecurityPolicy']
+  - ['^pv$', 'PersistentVolume']
+  - ['^pvc$', 'PersistentVolumeClaim']
+  - ['^quota$', 'ResourceQuota']
+  - ['^rb$', 'RoleBinding']
+  - ['^role$', 'Role']
+  - ['^rs$', 'ReplicaSet']
+  - ['^sa$', 'ServiceAccount']
+  - ['^sc$', 'StorageClass']
+  - ['^secret$', 'Secret']
+  - ['^sts$', 'StatefulSet']
+  - ['^svc$', 'Service']
+  - ['^user$', 'User']
+  - ['^vol$', 'Volume']
+  - ['^vpa$', 'VerticalPodAutoscaler']
+
+ids:
+  - ['([a-z])([A-Z])', '$1 $2']
