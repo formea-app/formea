@@ -168,8 +168,11 @@ final class OverlayPainter extends CustomPainter {
   }
 
   void _lasso(ui.Canvas canvas, List<Vec2> loop, double px) {
-    final path = ui.Path()
-      ..addPolygon([for (final p in loop) toUiOffset(p)], true);
+    final path = ui.Path();
+    for (final (i, p) in loop.indexed) {
+      i == 0 ? path.moveTo(p.x, p.y) : path.lineTo(p.x, p.y);
+    }
+    path.close();
     _fill.color = theme.accent.withValues(alpha: marqueeFillOpacity);
     canvas.drawPath(path, _fill);
     _dashed(canvas, path, previewDash, px);

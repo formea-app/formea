@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:board_core/board_core.dart';
@@ -127,4 +128,34 @@ void main() {
     expect(grid.shouldRepaint(GridPainter(view: view)), isFalse);
     expect(grid.shouldRepaint(GridPainter(view: view, spacing: 10)), isTrue);
   });
+
+  test('a zoomed-out page draws its dots in small batches, none missing', () {
+    final canvas = _DotCanvas();
+    GridPainter(
+      view: ValueNotifier(const ViewTransform(zoom: 0.4)),
+    ).paint(canvas, const ui.Size(1920, 1080));
+    expect(canvas.dots.length, 241 * 136);
+    expect(canvas.dots.toSet().length, canvas.dots.length);
+    expect(canvas.largest, lessThanOrEqualTo(GridPainter.maxDotsPerCall));
+  });
+}
+
+final class _DotCanvas implements ui.Canvas {
+  final List<(double, double)> dots = [];
+  int largest = 0;
+
+  @override
+  void drawRawPoints(
+    ui.PointMode pointMode,
+    Float32List points,
+    ui.Paint paint,
+  ) {
+    largest = math.max(largest, points.length ~/ 2);
+    for (var i = 0; i < points.length; i += 2) {
+      dots.add((points[i], points[i + 1]));
+    }
+  }
+
+  @override
+  Object? noSuchMethod(Invocation invocation) => null;
 }

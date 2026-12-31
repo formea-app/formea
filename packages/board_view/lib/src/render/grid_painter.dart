@@ -30,6 +30,8 @@ final class GridPainter extends CustomPainter {
 
   static const int maxPrimitives = 250000;
 
+  static const int maxDotsPerCall = 1024;
+
   final ValueListenable<ViewTransform> view;
 
   final GridKind kind;
@@ -138,17 +140,29 @@ final class GridPainter extends CustomPainter {
       ..strokeWidth = dotSize
       ..strokeCap = ui.StrokeCap.round;
     if (n > 0) {
-      canvas.drawRawPoints(
-        ui.PointMode.points,
-        Float32List.sublistView(_points, 0, n),
-        paint..color = minor,
-      );
+      _drawDots(canvas, _points, n, paint..color = minor);
     }
     if (m > 0) {
+      _drawDots(canvas, _majorPoints, m, paint..color = major);
+    }
+  }
+
+  static void _drawDots(
+    ui.Canvas canvas,
+    Float32List points,
+    int length,
+    ui.Paint paint,
+  ) {
+    const batch = maxDotsPerCall * 2;
+    for (var from = 0; from < length; from += batch) {
       canvas.drawRawPoints(
         ui.PointMode.points,
-        Float32List.sublistView(_majorPoints, 0, m),
-        paint..color = major,
+        Float32List.sublistView(
+          points,
+          from,
+          from + batch < length ? from + batch : length,
+        ),
+        paint,
       );
     }
   }
