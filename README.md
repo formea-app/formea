@@ -4,7 +4,12 @@ Handwritten notebooks, engineering diagrams and an infinite whiteboard in one
 app. Formea runs on the web, Android, iPhone, iPad and Mac from a single
 Flutter codebase, with Windows and Linux projects included.
 
-**Live app:** https://www.formea.io
+**[Open the app](https://www.formea.io)** (no account needed) ·
+**[What it does](https://www.formea.io/home/)** ·
+**[Watch the demo](https://youtu.be/3xMFXkyMZU4)**
+
+Built for the **AWS Amplify your Ideas Competition**, category
+`#personal-expression`.
 
 ![A UML class diagram in Formea, with the shape libraries on the left](images/diagram.webp)
 
@@ -20,8 +25,44 @@ Flutter codebase, with Windows and Linux projects included.
   route themselves around shapes.
 - **Whiteboard**: sticky notes, ink, images and loose shapes on an infinite canvas.
 - **Import and export**: draw.io and Mermaid in; PNG, SVG, PDF and draw.io out.
+- **MCP server**: your own AI assistant can read, create and edit Formea files.
 - **Works offline**: documents live on the device. An account is optional.
 - **Formea+** (paid): cloud copy, sharing by link and AI actions.
+
+## How it runs on AWS
+
+![The browser opens the app from Amplify Hosting, signs in, reads and saves in Postgres, asks the API routes for AI and uploads files to Amazon S3](images/architecture.webp)
+
+Writing, drawing and exporting happen in the browser. AWS Amplify delivers the
+app, signs people in, stores cloud projects in Postgres and runs the API routes.
+Pictures and PDFs go straight from the browser to Amazon S3 with presigned URLs.
+Secret keys never reach the browser.
+
+The **AWS Amplify skill from the AWS Agent Toolkit** guided the work of
+connecting the web app to this backend:
+
+| Decision | Where it ended up |
+|---|---|
+| How a browser signs in to a backend on another host | `app/lib/cloud/cloud_account.dart`, `app/lib/cloud/web_social_sign_in.dart` |
+| Which origins the API routes trust | `cloud/lib/cors.ts`, tested in `cloud/test/cors.test.ts` |
+| Which values are safe to ship to a browser | `app/lib/cloud/cloud_config.dart` |
+| Security headers for the whole site | `cloud/lib/csp.ts`, tested in `cloud/test/csp.test.ts` |
+| Browser uploads to a private bucket | `cloud/lib/assets_handler.ts`, `cloud/s3` |
+
+## Where to look
+
+| To see | Open |
+|---|---|
+| How a described diagram becomes editable shapes | `packages/board_ai/lib/src/ai_diagram.dart`, then `ai_layout.dart` beside it |
+| What the server asks the AI model, and its limits | `cloud/lib/ai_handler.ts`, `cloud/migrations/20261212200000_ai_limits.sql` |
+| How connectors find their way around shapes | `packages/board_core/lib/src/routing` |
+| Handwriting, from the pen to the screen | `packages/board_core/lib/src/ink`, `packages/board_view/lib/src/render/stroke_paint.dart` |
+| The dotted background, drawn in batches | `packages/board_view/lib/src/render/grid_painter.dart` |
+| Import and export of draw.io files | `packages/board_io/lib/src/drawio` |
+| Reading Mermaid text | `packages/board_ai/lib/src/mermaid` |
+| One tab writes at a time | `app/lib/platform/tab_guard_web.dart` |
+| The database: tables, limits and row level security | `cloud/migrations` |
+| Every API route | `cloud/app/api`, with its logic in `cloud/lib` |
 
 ## Repository layout
 
@@ -54,7 +95,38 @@ flutter run -d chrome    # or macos, windows, linux, or a connected device
 Without any configuration the app runs fully on the device, with every cloud
 feature hidden.
 
+## Connect your AI assistant (MCP)
+
+`tools/board_mcp` is a local MCP server. It gives an assistant such as Claude
+tools to read, create and edit the `.formea` files of one folder. It needs no
+account, touches nothing outside that folder, and keeps the previous version of
+a document before every change.
+
+```sh
+cd tools/board_mcp
+mkdir -p build
+dart compile exe bin/board_mcp.dart -o build/formea-mcp
+```
+
+Add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "formea": {
+      "command": "/absolute/path/to/formea-mcp",
+      "args": ["--dir", "/absolute/path/to/your/folder"]
+    }
+  }
+}
+```
+
+Then ask: "Draw the checkout of an online store in Formea", and open the file at
+https://www.formea.io with File, Open.
+
 ## Tests
+
+More than 5,000 automated tests cover the packages, the app and the backend.
 
 ```sh
 cd packages/board_core && dart test     # same for the other pure Dart packages
